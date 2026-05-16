@@ -1,0 +1,24 @@
+# Core (always required)
+numpy>=1.24
+scipy>=1.11
+scikit-learn>=1.4
+networkx>=3.2
+tenacity>=8.2
+python-dotenv>=1.0
+openai>=1.40
+
+# Optional: LLM SDKs (for Sonnet / Opus comparisons in the shootout experiments)
+anthropic>=0.39
+claude-agent-sdk>=0.1
+
+# Optional: encoder classifier + distilled-classifier training
+sentence-transformers>=2.5
+joblib>=1.3
+
+# Optional: SOTA prompt-compressor baseline
+llmlingua>=0.2.2
+
+# Optional: corpora and benchmarks (LongMemEval, BEIR, tau-bench)
+datasets>=2.18
+huggingface_hub>=0.20
+beir>=2.0

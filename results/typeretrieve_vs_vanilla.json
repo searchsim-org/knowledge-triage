@@ -1,0 +1,38 @@
+{
+  "name": "v4_typeretrieve_vs_vanilla",
+  "per_strategy": {
+    "TypeRetrieve_dense": {
+      "recall@5": 0.3973,
+      "recall@10": 0.5745,
+      "recall@20": 0.9645,
+      "recall@50": 1.0,
+      "elapsed_sec_per_query": 0.001,
+      "llm_tokens_per_query": 0
+    },
+    "vanilla__openai:gpt-5.4-nano": {
+      "recall@5": 0.3373,
+      "recall@10": 0.4291,
+      "recall@20": 0.51,
+      "recall@50": 0.5273,
+      "elapsed_sec_per_query": 0.963,
+      "llm_tokens_per_query": 5776.0
+    },
+    "vanilla__openai:gpt-5.4-mini": {
+      "recall@5": 0.3418,
+      "recall@10": 0.4645,
+      "recall@20": 0.6436,
+      "recall@50": 0.7045,
+      "elapsed_sec_per_query": 1.162,
+      "llm_tokens_per_query": 5800.0
+    },
+    "vanilla__claude_code:claude-sonnet-4-6": {
+      "recall@5": 0.34,
+      "recall@10": 0.4709,
+      "recall@20": 0.6136,
+      "recall@50": 0.7255,
+      "elapsed_sec_per_query": 5.932,
+      "llm_tokens_per_query": 6741.0
+    }
+  },
+  "status": "ok"
+}

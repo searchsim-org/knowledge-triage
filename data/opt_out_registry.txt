@@ -1,0 +1,20 @@
+# AAC opt-out registry
+#
+# One line per opted-out repository. Format:
+#   <owner>/<repo>[<TAB><file-path>]
+#
+# If no file-path is given, all files originating from the repository are
+# removed on the next rebuild. If a file-path is given, only that file is
+# removed.
+#
+# Lines beginning with `#` and blank lines are ignored.
+#
+# The daily workflow at .github/workflows/opt-out-rebuild.yml processes this
+# file and regenerates data/sample/. The full materialized corpus on the
+# Hugging Face Hub is re-pushed with the same opt-outs applied.
+#
+# To request an opt-out, please open the GitHub issue template at
+# .github/ISSUE_TEMPLATE/data-removal-request.yml — maintainers append the
+# verified repository to this file.
+
+# (no opt-outs at release)

@@ -1,0 +1,50 @@
+name: opt-out rebuild
+
+# Daily job that processes the opt-out registry against the in-repository
+# sample and (post-acceptance) the Hugging Face manifest. Also runs on push
+# whenever data/opt_out_registry.txt changes, so that newly-accepted opt-outs
+# are honoured without waiting for the next nightly run.
+
+on:
+  schedule:
+    - cron: "0 4 * * *"          # 04:00 UTC daily
+  push:
+    paths:
+      - "data/opt_out_registry.txt"
+  workflow_dispatch:
+
+jobs:
+  apply-opt-outs:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Apply opt-out registry to in-repo sample
+        run: python -m data.scripts.apply_opt_outs
+
+      - name: Commit refreshed sample + log
+        run: |
+          if git diff --quiet; then
+            echo "no changes to commit"
+            exit 0
+          fi
+          git config user.name  "opt-out bot"
+          git config user.email "opt-out-bot@users.noreply.github.com"
+          git add data/sample data/opt_out_log.json
+          git commit -m "chore(opt-out): apply registry $(date -u +%Y-%m-%d)"
+          git push
+
+      # Placeholder for post-acceptance HF + Zenodo propagation. Wired against
+      # HF_TOKEN + ZENODO_TOKEN secrets when the full materialized release is
+      # made public.
+      - name: Notify maintainers (HF + Zenodo propagation pending)
+        if: always()
+        run: |
+          echo "Opt-out registry size: $(grep -cve '^\s*\(#\|$\)' data/opt_out_registry.txt || echo 0)"
+          echo "(Hugging Face and Zenodo propagation: wired post-acceptance.)"

@@ -1,0 +1,330 @@
+{
+  "name": "v4_llm_classifier_compare",
+  "per_model": {
+    "openai:gpt-5.4-nano": {
+      "report": {
+        "belief": {
+          "precision": 0.7777777777777778,
+          "recall": 0.5975609756097561,
+          "f1-score": 0.6758620689655173,
+          "support": 82.0
+        },
+        "constraint": {
+          "precision": 0.6086956521739131,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.7368421052631579,
+          "support": 30.0
+        },
+        "episodic": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1-score": 0.5,
+          "support": 2.0
+        },
+        "preference": {
+          "precision": 0.7142857142857143,
+          "recall": 0.35714285714285715,
+          "f1-score": 0.47619047619047616,
+          "support": 14.0
+        },
+        "procedural": {
+          "precision": 0.6794871794871795,
+          "recall": 0.7361111111111112,
+          "f1-score": 0.7066666666666667,
+          "support": 72.0
+        },
+        "accuracy": 0.685,
+        "macro avg": {
+          "precision": 0.6227159314115835,
+          "recall": 0.7248296554394116,
+          "f1-score": 0.6191122634171636,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.7081419546636938,
+          "recall": 0.685,
+          "f1-score": 0.6803630973986691,
+          "support": 200.0
+        }
+      },
+      "mean_latency_sec": 0.684,
+      "empty_response_count": 0,
+      "first_5_raw": [
+        {
+          "item": "**Authentication:** Required (Bearer token)",
+          "label": "constraint",
+          "raw": "CONSTRAINT",
+          "pred": "constraint"
+        },
+        {
+          "item": "_This document focuses on agent-critical information for efficient workflow exec",
+          "label": "belief",
+          "raw": "PREFERENCE",
+          "pred": "preference"
+        },
+        {
+          "item": "return { error: 'Forbidden' }",
+          "label": "procedural",
+          "raw": "BELIEF",
+          "pred": "belief"
+        },
+        {
+          "item": "**Secrets Management**: Use .env.local, never commit sensitive data",
+          "label": "constraint",
+          "raw": "CONSTRAINT",
+          "pred": "constraint"
+        },
+        {
+          "item": "1. **Phase 1**: `/fcs [topic]` \u2192 Create initial context **GitHub Issue** (NEVER ",
+          "label": "constraint",
+          "raw": "PROCEDURAL",
+          "pred": "procedural"
+        }
+      ]
+    },
+    "openai:gpt-5.4-mini": {
+      "report": {
+        "belief": {
+          "precision": 0.9375,
+          "recall": 0.5487804878048781,
+          "f1-score": 0.6923076923076923,
+          "support": 82.0
+        },
+        "constraint": {
+          "precision": 0.8125,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.8387096774193549,
+          "support": 30.0
+        },
+        "episodic": {
+          "precision": 0.2857142857142857,
+          "recall": 1.0,
+          "f1-score": 0.4444444444444444,
+          "support": 2.0
+        },
+        "preference": {
+          "precision": 0.55,
+          "recall": 0.7857142857142857,
+          "f1-score": 0.6470588235294118,
+          "support": 14.0
+        },
+        "procedural": {
+          "precision": 0.7096774193548387,
+          "recall": 0.9166666666666666,
+          "f1-score": 0.8,
+          "support": 72.0
+        },
+        "accuracy": 0.75,
+        "macro avg": {
+          "precision": 0.6590783410138249,
+          "recall": 0.8235656213704994,
+          "f1-score": 0.6845041275401806,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.8030910138248848,
+          "recall": 0.75,
+          "f1-score": 0.7473911675505603,
+          "support": 200.0
+        }
+      },
+      "mean_latency_sec": 0.6673,
+      "empty_response_count": 0,
+      "first_5_raw": [
+        {
+          "item": "**Authentication:** Required (Bearer token)",
+          "label": "constraint",
+          "raw": "CONSTRAINT",
+          "pred": "constraint"
+        },
+        {
+          "item": "_This document focuses on agent-critical information for efficient workflow exec",
+          "label": "belief",
+          "raw": "BELIEF",
+          "pred": "belief"
+        },
+        {
+          "item": "return { error: 'Forbidden' }",
+          "label": "procedural",
+          "raw": "PROCEDURAL",
+          "pred": "procedural"
+        },
+        {
+          "item": "**Secrets Management**: Use .env.local, never commit sensitive data",
+          "label": "constraint",
+          "raw": "CONSTRAINT",
+          "pred": "constraint"
+        },
+        {
+          "item": "1. **Phase 1**: `/fcs [topic]` \u2192 Create initial context **GitHub Issue** (NEVER ",
+          "label": "constraint",
+          "raw": "PROCEDURAL",
+          "pred": "procedural"
+        }
+      ]
+    },
+    "claude_code:claude-sonnet-4-6": {
+      "report": {
+        "belief": {
+          "precision": 0.65,
+          "recall": 0.47560975609756095,
+          "f1-score": 0.5492957746478874,
+          "support": 82.0
+        },
+        "constraint": {
+          "precision": 0.7142857142857143,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.7692307692307693,
+          "support": 30.0
+        },
+        "episodic": {
+          "precision": 0.1111111111111111,
+          "recall": 1.0,
+          "f1-score": 0.2,
+          "support": 2.0
+        },
+        "preference": {
+          "precision": 0.2962962962962963,
+          "recall": 0.5714285714285714,
+          "f1-score": 0.3902439024390244,
+          "support": 14.0
+        },
+        "procedural": {
+          "precision": 0.65,
+          "recall": 0.5416666666666666,
+          "f1-score": 0.5909090909090909,
+          "support": 72.0
+        },
+        "accuracy": 0.565,
+        "macro avg": {
+          "precision": 0.48433862433862435,
+          "recall": 0.6844076655052265,
+          "f1-score": 0.4999359074453544,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.629494708994709,
+          "recall": 0.565,
+          "f1-score": 0.5826402288882537,
+          "support": 200.0
+        }
+      },
+      "mean_latency_sec": 3.4521,
+      "empty_response_count": 0,
+      "first_5_raw": [
+        {
+          "item": "**Authentication:** Required (Bearer token)",
+          "label": "constraint",
+          "raw": "CONSTRAINT",
+          "pred": "constraint"
+        },
+        {
+          "item": "_This document focuses on agent-critical information for efficient workflow exec",
+          "label": "belief",
+          "raw": "PREFERENCE",
+          "pred": "preference"
+        },
+        {
+          "item": "return { error: 'Forbidden' }",
+          "label": "procedural",
+          "raw": "CONSTRAINT",
+          "pred": "constraint"
+        },
+        {
+          "item": "**Secrets Management**: Use .env.local, never commit sensitive data",
+          "label": "constraint",
+          "raw": "CONSTRAINT",
+          "pred": "constraint"
+        },
+        {
+          "item": "1. **Phase 1**: `/fcs [topic]` \u2192 Create initial context **GitHub Issue** (NEVER ",
+          "label": "constraint",
+          "raw": "PROCEDURAL",
+          "pred": "procedural"
+        }
+      ]
+    },
+    "claude_code:claude-opus-4-7": {
+      "report": {
+        "belief": {
+          "precision": 0.7222222222222222,
+          "recall": 0.47560975609756095,
+          "f1-score": 0.5735294117647058,
+          "support": 82.0
+        },
+        "constraint": {
+          "precision": 0.88,
+          "recall": 0.7333333333333333,
+          "f1-score": 0.8,
+          "support": 30.0
+        },
+        "episodic": {
+          "precision": 0.1111111111111111,
+          "recall": 0.5,
+          "f1-score": 0.18181818181818182,
+          "support": 2.0
+        },
+        "preference": {
+          "precision": 0.9090909090909091,
+          "recall": 0.7142857142857143,
+          "f1-score": 0.8,
+          "support": 14.0
+        },
+        "procedural": {
+          "precision": 0.6039603960396039,
+          "recall": 0.8472222222222222,
+          "f1-score": 0.7052023121387283,
+          "support": 72.0
+        },
+        "accuracy": 0.665,
+        "macro avg": {
+          "precision": 0.6452769276927693,
+          "recall": 0.6540902051877662,
+          "f1-score": 0.6121099811443231,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.7102843284328434,
+          "recall": 0.665,
+          "f1-score": 0.6668380730116534,
+          "support": 200.0
+        }
+      },
+      "mean_latency_sec": 3.8529,
+      "empty_response_count": 0,
+      "first_5_raw": [
+        {
+          "item": "**Authentication:** Required (Bearer token)",
+          "label": "constraint",
+          "raw": "BELIEF",
+          "pred": "belief"
+        },
+        {
+          "item": "_This document focuses on agent-critical information for efficient workflow exec",
+          "label": "belief",
+          "raw": "BELIEF",
+          "pred": "belief"
+        },
+        {
+          "item": "return { error: 'Forbidden' }",
+          "label": "procedural",
+          "raw": "PROCEDURAL",
+          "pred": "procedural"
+        },
+        {
+          "item": "**Secrets Management**: Use .env.local, never commit sensitive data",
+          "label": "constraint",
+          "raw": "CONSTRAINT",
+          "pred": "constraint"
+        },
+        {
+          "item": "1. **Phase 1**: `/fcs [topic]` \u2192 Create initial context **GitHub Issue** (NEVER ",
+          "label": "constraint",
+          "raw": "PROCEDURAL",
+          "pred": "procedural"
+        }
+      ]
+    }
+  },
+  "status": "ok"
+}

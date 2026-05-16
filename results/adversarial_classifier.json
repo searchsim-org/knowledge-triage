@@ -1,0 +1,32 @@
+{
+  "name": "v4_adversarial_classifier",
+  "n_base_rules": 50,
+  "forms": [
+    "imperative",
+    "declarative",
+    "conditional",
+    "passive"
+  ],
+  "per_classifier": {
+    "regex_baseline": {
+      "imperative": 1.0,
+      "declarative": 0.0,
+      "conditional": 0.38,
+      "passive": 0.8
+    },
+    "gpt-5.4-mini": {
+      "imperative": 1.0,
+      "declarative": 0.62,
+      "conditional": 1.0,
+      "passive": 1.0,
+      "mean_latency_sec": 0.6693
+    },
+    "selective": {
+      "imperative": 1.0,
+      "declarative": 0.52,
+      "conditional": 1.0,
+      "passive": 1.0
+    }
+  },
+  "status": "ok"
+}

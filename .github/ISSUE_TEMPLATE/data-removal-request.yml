@@ -1,0 +1,78 @@
+name: Data removal request (AgentArtifactCorpus)
+description: Request that your repository's content be removed from the AAC sample and the upcoming full release.
+title: "[opt-out] <repo-owner>/<repo-name>"
+labels: ["opt-out", "data-removal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template to request that one or more files originating from your GitHub repository be removed from AgentArtifactCorpus.
+
+        Requests are processed within seven days. The daily rebuild job re-materializes the corpus with the opt-out registry applied.
+
+        You do not need to justify the request. The fields below are the minimum we need to verify ownership and locate the relevant content.
+
+  - type: input
+    id: repo_url
+    attributes:
+      label: Repository URL
+      description: The full GitHub URL of the repository whose content you want removed.
+      placeholder: https://github.com/your-org/your-repo
+    validations:
+      required: true
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope of removal
+      description: What should be removed?
+      options:
+        - All files originating from this repository
+        - A specific subset of files (please list below)
+    validations:
+      required: true
+
+  - type: textarea
+    id: file_paths
+    attributes:
+      label: File paths (only required if scope is a subset)
+      description: One path per line, relative to the repository root.
+      placeholder: |
+        AGENTS.md
+        docs/CLAUDE.md
+        .cursorrules
+    validations:
+      required: false
+
+  - type: dropdown
+    id: ownership
+    attributes:
+      label: Ownership confirmation
+      description: How are you authorised to request removal?
+      options:
+        - I am the repository owner.
+        - I am an authorised representative of the repository owner organisation.
+        - I am an individual contributor whose committed material I want removed.
+        - Other (please explain in the additional context field)
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Anything else we should know. Optional.
+      placeholder: A short note if helpful.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Acknowledgements
+      description: Please confirm the following.
+      options:
+        - label: I understand that removal is permanent and propagates to all subsequent revisions of the corpus.
+          required: true
+        - label: I understand that this request does not affect the upstream GitHub repository, only its representation in AgentArtifactCorpus.
+          required: true

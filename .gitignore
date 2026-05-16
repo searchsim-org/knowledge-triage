@@ -1,0 +1,28 @@
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# OS / IDE
+.DS_Store
+.venv/
+.ruff_cache/
+.pytest_cache/
+.idea/
+.vscode/
+
+# Python build / install artefacts
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+
+# Project caches (recreated lazily by experiments)
+data_cache/
+data/artifacts/
+results/spend.jsonl
+
+# Anonymous-review staging (do not commit zips intended for anonymous.4open.science)
+*.review.zip
+.anonymized/

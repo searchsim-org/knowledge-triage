@@ -1,0 +1,48 @@
+{
+  "name": "v4_llmlingua_curves",
+  "n": 20,
+  "ratios": [
+    0.5,
+    0.25,
+    0.1
+  ],
+  "per_ratio": {
+    "0.5": {
+      "per_type_mean": {
+        "constraint": 0.2139,
+        "procedural": 0.7217,
+        "belief": 0.708,
+        "preference": 0.6319,
+        "episodic": 0.8676
+      },
+      "overall_macro": 0.6286,
+      "elapsed_mean": 0.506,
+      "n_completed": 20
+    },
+    "0.25": {
+      "per_type_mean": {
+        "constraint": 0.0754,
+        "procedural": 0.6129,
+        "belief": 0.4409,
+        "preference": 0.463,
+        "episodic": 0.721
+      },
+      "overall_macro": 0.4626,
+      "elapsed_mean": 0.457,
+      "n_completed": 20
+    },
+    "0.1": {
+      "per_type_mean": {
+        "constraint": 0.0132,
+        "procedural": 0.2672,
+        "belief": 0.0938,
+        "preference": 0.1016,
+        "episodic": 0.2276
+      },
+      "overall_macro": 0.1407,
+      "elapsed_mean": 0.454,
+      "n_completed": 20
+    }
+  },
+  "status": "ok"
+}
