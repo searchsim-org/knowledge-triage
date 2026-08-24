@@ -61,6 +61,7 @@ def main():
         ("openai:gpt-5.4-mini", 1024, False),
         ("claude_code:claude-sonnet-4-6", 256, True),
         ("claude_code:claude-opus-4-7",   256, True),
+        ("passau:qwen3-next-80b-a3b-instruct",  256, False),   # open-weight via custom endpoint
     ]
 
     out["per_model"] = {}

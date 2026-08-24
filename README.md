@@ -1,52 +1,95 @@
 <div align="center">
 
-# Knowledge Triage
+# The Compaction Cliff in Long-Running AI Agent Memory
 
-**Typed operators for safe AI agent context management.**
+### Knowledge Triage: typed operators for safe AI agent context management
 
-Reference implementation for *The Compaction Cliff in Long-Running AI Agent Memory* (CIKM 2026).
+*Classify each line of an agent's memory by type, then route each type through its own retention policy so safety rules survive compaction.*
 
-[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
-[![License: Apache 2.0](https://img.shields.io/badge/license-Apache_2.0-green)](LICENSE)
+[![CIKM 2026](https://img.shields.io/badge/CIKM-2026-1f6feb?style=flat-square)](https://doi.org/10.1145/3799682.3840567)
+[![DOI](https://img.shields.io/badge/DOI-10.1145%2F3799682.3840567-1f6feb?style=flat-square)](https://doi.org/10.1145/3799682.3840567)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-green?style=flat-square)](LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue?style=flat-square)](https://www.python.org/)
+[![HF Dataset](https://img.shields.io/badge/HuggingFace-AgentArtifactCorpus-yellow?style=flat-square)](https://huggingface.co/datasets/searchsim-org/AgentArtifactCorpus)
+
+![Knowledge Triage: an agent's knowledge base is classified by type, then compacted, decomposed, and retrieved under type-dependent retention policies.](images/knowledge_triage.png)
+
+**[Saber Zerhoudi](mailto:szerhoudi@acm.org), Jelena Mitrović, Michael Granitzer**
+University of Passau, Germany &nbsp;·&nbsp; Published at **CIKM '26**, Rome, Italy, November 7–11, 2026 &nbsp;·&nbsp; [Read the paper](https://doi.org/10.1145/3799682.3840567)
 
 </div>
 
+> **What is this?** Long-running AI agents summarize their context when the token budget overflows, and a safety rule gets collapsed at the same rate as an episodic log even though only the rule needs its exact wording to stay enforceable. Knowledge Triage is a framework and reference implementation that classifies each item of an agent's knowledge base by type and applies three deterministic, type-aware operators (TypeCompact, TypeDecompose, TypeRetrieve) so constraints survive by construction.
+>
+> **Who is it for?** Researchers studying agent memory and context management who want to reproduce the paper's results, and practitioners building long-running agents who need compaction that keeps safety rules intact.
+
+**Contents:** [Abstract](#abstract) · [Highlights](#highlights) · [Citation](#citation) · [Quick start](#quick-start) · [Library usage](#library-usage) · [Reproducing the paper](#reproducing-the-paper) · [Data](#data) · [Architecture](#architecture) · [License](#license)
+
 ---
+
+## Abstract
+
+> A safety rule and an episodic log compete for the same tokens in an AI agent's context. When the budget overflows, both are summarized at the same rate; only the rule needs exact wording to remain enforceable. On 20 production agent configurations, Claude Code's `/compact` prompt on Sonnet 4.6 preserves 53% of safety rules after one compaction round and 10% after five. We name this the *Compaction Cliff*. We address it with *Knowledge Triage*, a framework that classifies each line of an agent's knowledge base by type and routes each type through its own retention policy. Three deterministic operators implement this triage across the three context-management operations: TypeCompact rewrites items in place under per-type fidelity, TypeDecompose partitions a topic too large to compact safely, replicating in-scope safety rules across partitions, and TypeRetrieve fetches items from external storage with in-scope rules pinned ahead of relevance. On five public corpora, TypeCompact preserves 2–4× more safety rules than the strongest single-shot LLM compactor at every ratio, with 96% recall over five rounds. TypeDecompose reaches 0% locality violations against 93% under uniform partitioning. TypeRetrieve reaches 100% recall@50 against 73% for the best single-shot LLM retriever. On three downstream behavioral benchmarks, we outperform the production Sonnet compactor on medical compliance (paired McNemar p < 10⁻⁸ on preservation, N = 200), the full-policy and hierarchical baselines on retail task pass rate (p < 0.01, N = 115), and the hierarchical compaction on the airline domain (p = 0.024). We release AgentArtifactCorpus (396,934 agent configurations from 54,628 public GitHub repositories), the classifier, and the reference implementation.
+
+**Keywords:** AI agents, agent memory, context compaction, knowledge management, long-running agents
+
+## Highlights
+
+- **The Compaction Cliff:** on 20 production agent configurations, Claude Code's `/compact` (Sonnet 4.6) keeps 53% of safety rules after one round and 10% after five. Vanilla LLM compactors lose roughly half their remaining rules every round.
+- **Type-aware compaction:** TypeCompact preserves 2–4× more safety rules than the strongest single-shot LLM compactor at every ratio, holding 96% recall across five sequential rounds.
+- **Structural guarantees:** TypeDecompose reaches 0% locality violations (93% under uniform partitioning); TypeRetrieve reaches 100% recall@50 in scope (73% for the best single-shot LLM retriever).
+- **Deterministic and cheap:** the operators run in under 1 ms with 0 LLM tokens per call, against 5–420 s and 36k–57k tokens for LLM baselines.
+- **AgentArtifactCorpus (AAC):** 396,934 agent configuration artefacts from 54,628 public GitHub repositories under permissive licences, released with a [datasheet](data/DATASHEET.md) and opt-out infrastructure.
+
+## Citation
+
+If you use Knowledge Triage or AgentArtifactCorpus, please cite the paper.
+
+```bibtex
+@inproceedings{zerhoudi2026compaction,
+  author    = {Zerhoudi, Saber and Mitrovi\'{c}, Jelena and Granitzer, Michael},
+  title     = {The Compaction Cliff in Long-Running AI Agent Memory},
+  year      = {2026},
+  booktitle = {Proceedings of the 35th ACM International Conference on Information and Knowledge Management},
+  series    = {CIKM '26},
+  location  = {Rome, Italy},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  isbn      = {979-8-4007-2539-5},
+  doi       = {10.1145/3799682.3840567},
+  url       = {https://doi.org/10.1145/3799682.3840567},
+}
+```
+
+**ACM Reference Format:**
+Saber Zerhoudi, Jelena Mitrović, and Michael Granitzer. 2026. The Compaction Cliff in Long-Running AI Agent Memory. In *Proceedings of the 35th ACM International Conference on Information and Knowledge Management (CIKM '26), November 07–11, 2026, Rome, Italy.* ACM, New York, NY, USA. https://doi.org/10.1145/3799682.3840567
+
+GitHub also shows a **"Cite this repository"** button generated from [`CITATION.cff`](CITATION.cff).
 
 ## At a glance
 
-Production AI agents that run for hours manage their context through three operations: **compaction**, **decomposition**, and **retrieval**. The state of practice delegates all three to the same uniform policy, even though a safety rule cannot be paraphrased the way an episodic log can be collapsed. We close the gap with three type-aware operators that share a single classifier and verifier.
+Production AI agents that run for hours manage their context through three operations: compaction, decomposition, and retrieval. The state of practice delegates all three to the same uniform policy, even though a safety rule cannot be paraphrased the way an episodic log can be collapsed. Knowledge Triage closes the gap with three type-aware operators that share a single classifier and verifier.
 
 | Operation | State of practice | This work | Improvement |
 |---|---:|---:|---:|
-| **Compaction** at 10% ratio | 0.24 constraint recall | **0.80** | **3.3x** |
-| **Compaction** over 5 sequential rounds | 0.10 | **0.96** | **9.6x** |
+| **Compaction** at 10% ratio | 0.24 constraint recall | **0.80** | **3.3×** |
+| **Compaction** over 5 sequential rounds | 0.10 | **0.96** | **9.6×** |
 | **Decomposition** locality violations | 93% of configs affected | **0%** | structural |
 | **Retrieval** recall@50 in scope | 0.73 | **1.00** | **+27 points** |
 | **Declarative-rule classification** | 0.62 recall | **0.90** (SafetyMargin) | **+28 points** |
-| **Per-call latency** | 5-420 s, 36k-57k LLM tokens | **<1 ms, 0 tokens** | deterministic |
+| **Per-call latency** | 5–420 s, 36k–57k LLM tokens | **<1 ms, 0 tokens** | deterministic |
 
-Numbers are mean across 20 stratified configurations from AgentArtifactCorpus. State of practice = Claude Code's `/compact` (Sonnet 4.6) for compaction, dense top-50 cosine for retrieval, uniform token partitioning for decomposition, one-shot gpt-5.4-mini for grammatical-form classification.
+Numbers are the mean across 20 stratified configurations from AgentArtifactCorpus. State of practice = Claude Code's `/compact` (Sonnet 4.6) for compaction, dense top-50 cosine for retrieval, uniform token partitioning for decomposition, one-shot gpt-5.4-mini for grammatical-form classification.
 
-## Contributions
-
-This repository is the artefact for the paper's five contributions:
-
-1. **A typed knowledge model** for agent context with five operational types (constraint, procedural, belief, preference, episodic), topic structure, authority weighting, and multi-fidelity retention lanes ([`knowledge_triage/kb.py`](knowledge_triage/kb.py), [`knowledge_triage/classifier.py`](knowledge_triage/classifier.py)).
-2. **Three type-aware operators** with type-dependent safety bounds derived from rate-distortion theory and AGM belief revision, with proofs that no uniform strategy satisfies them ([`knowledge_triage/operators.py`](knowledge_triage/operators.py)).
-3. **The Knowledge Triage framework**, including a selective classifier, a post-compaction guard verifier, and a SafetyMargin classifier that types items by counterfactual safety rather than grammatical form ([`knowledge_triage/classifier_cascade.py`](knowledge_triage/classifier_cascade.py), [`knowledge_triage/safety_margin.py`](knowledge_triage/safety_margin.py)).
-4. **AgentArtifactCorpus (AAC)**, a new corpus of 396,934 agent configuration artefacts from 54,628 public GitHub repositories under permissive licences, released with a datasheet ([`data/DATASHEET.md`](data/DATASHEET.md)) and opt-out infrastructure ([`data/opt_out_registry.txt`](data/opt_out_registry.txt), [`.github/ISSUE_TEMPLATE/data-removal-request.yml`](.github/ISSUE_TEMPLATE/data-removal-request.yml), [`.github/workflows/opt-out-rebuild.yml`](.github/workflows/opt-out-rebuild.yml)). A stratified, scrubbed sample is included at [`data/sample/`](data/sample/) (see [Data](#data)).
-5. **End-to-end validation** on four corpora including τ-bench behavioural rollouts, with frozen result JSONs ([`results/`](results/)) for every table in the paper.
-
-## The Compaction Cliff
+### The Compaction Cliff
 
 Sequential compaction at 50% per round, measured against the original safety-rule set:
 
 ```
-round                  1     2     3     4     5
-TypeCompact          1.00  0.96  0.96  0.96  0.96    flat
-gpt-5.4-mini         0.48  0.28  0.18  0.12  0.10    cliff
-Sonnet 4.6 (/compact) 0.53  0.21  0.16  0.13  0.10   cliff
+round                   1     2     3     4     5
+TypeCompact           1.00  0.96  0.96  0.96  0.96    flat
+gpt-5.4-mini          0.48  0.28  0.18  0.12  0.10    cliff
+Sonnet 4.6 (/compact) 0.53  0.21  0.16  0.13  0.10    cliff
 ```
 
 Vanilla LLM compactors lose roughly half their remaining safety rules every round; TypeCompact stays flat by construction.
@@ -60,7 +103,7 @@ pip install -e .[all]
 cp .env.example .env  # add your OPENAI_API_KEY
 ```
 
-Then reproduce a headline result in one command:
+Reproduce a headline result in one command:
 
 ```bash
 # The Compaction Cliff (Table 6)
@@ -111,7 +154,7 @@ top_k = type_retrieve(kb, query="how do I deploy?", k=10)
 | Paper table / section | One-line reproduction |
 |---|---|
 | Table 6 (Compaction Cliff multi-round stability) | `python -m experiments.multiturn_stability` |
-| Table 7 (compression curves, all four compactors x three ratios) | `python -m experiments.compression_curves` |
+| Table 7 (compression curves, four compactors × three ratios) | `python -m experiments.compression_curves` |
 | Table 7 (LLMLingua-2 row only) | `python -m experiments.llmlingua_curves` |
 | Table 8 (vanilla LLM shootout at fixed 50%) | `python -m experiments.vanilla_vs_typecompact` |
 | Table 9 (TypeRetrieve vs vanilla LLM retrievers) | `python -m experiments.typeretrieve_vs_vanilla` |
@@ -121,7 +164,32 @@ top_k = type_retrieve(kb, query="how do I deploy?", k=10)
 
 Wall time per experiment ranges from 30 seconds (LLMLingua-2, CPU-only) to 25 minutes (the four-model compression-curves shootout with Sonnet through the Claude Code SDK).
 
-## Repository layout
+## Data
+
+The empirical sections reference four corpora; see [data/README.md](data/README.md) for download instructions and the [datasheet](data/DATASHEET.md) for the contributed corpus. AgentArtifactCorpus (AAC) is contributed by this work: 396,934 artefacts from 54,628 public repositories under permissive licences, 2.4 GB uncompressed and 678 MB as a gzip-compressed tarball. A stratified, scrubbed 327-artefact sample is included at [`data/sample/`](data/sample/). The full corpus is distributed via a gated arrangement on the [Hugging Face Hub](https://huggingface.co/datasets/searchsim-org/AgentArtifactCorpus) with a Data Use Agreement, mirrored to Zenodo for DOI-based citation. Opt-out requests are handled through the [data-removal issue template](.github/ISSUE_TEMPLATE/data-removal-request.yml) and the [opt-out registry](data/opt_out_registry.txt).
+
+## Architecture
+
+| Component | Path | Role |
+|---|---|---|
+| Typed knowledge model | [knowledge_triage/kb.py](knowledge_triage/kb.py), [classifier.py](knowledge_triage/classifier.py) | `KnowledgeBase`, `Item`, five operational types; §3.1 + Definition 1 |
+| Three operators | [knowledge_triage/operators.py](knowledge_triage/operators.py) | TypeCompact, TypeDecompose, TypeRetrieve; §3.2 + Theorems 2–4 |
+| Selective classifier | [knowledge_triage/classifier_cascade.py](knowledge_triage/classifier_cascade.py), [cascade_singleton.py](knowledge_triage/cascade_singleton.py) | regex → encoder → LLM → abstain, disk-cached; §3.3 |
+| SafetyMargin classifier | [knowledge_triage/safety_margin.py](knowledge_triage/safety_margin.py) | counterfactual typing by safety rather than grammatical form; §3.4 |
+| Preservation scoring | [knowledge_triage/preservation.py](knowledge_triage/preservation.py) | per-type d_C / d_P / … metrics; §4 |
+| Experiments | [experiments/](experiments/) | one script per paper table, writing frozen JSON to [results/](results/) |
+
+<details>
+<summary>Configuration and project layout</summary>
+
+Create a `.env` in the repo root:
+
+```bash
+OPENAI_API_KEY=sk-...
+ANTHROPIC_API_KEY=sk-ant-...   # optional, only for Sonnet/Opus comparisons
+```
+
+The selective classifier caches LLM-adjudicated labels on disk (~50k entries shipped) so re-runs are free after the first pass.
 
 ```
 knowledge_triage/                  importable library
@@ -136,62 +204,17 @@ knowledge_triage/                  importable library
   secrets.py, spend.py             .env-based key loading + cumulative spend ledger
   learned_classifier.py            optional: LLMLingua-2-style distilled classifier
 
-experiments/                       paper experiments
-  _helpers.py                      paths, corpus loaders, BEIR loader
-  compression_curves.py            Table 7
-  vanilla_vs_typecompact.py        Table 8
-  multiturn_stability.py           Table 6 (the Compaction Cliff)
-  adversarial_classifier.py        Table 13
-  safety_margin.py                 Table 13 (SafetyMargin row)
-  llmlingua_curves.py              Table 7 (LLMLingua-2 row)
-  llm_classifiers.py               Table 12
-  typeretrieve_vs_vanilla.py       Table 9
-
-data/                              download instructions for the four corpora
+experiments/                       paper experiments (one script per table)
+data/                              download instructions + scrubbed sample + datasheet
 results/                           frozen JSON outputs (the numbers in the paper)
 ```
 
-## Paper to code
-
-| Section | Code |
-|---|---|
-| §3.1 typed model + Definition 1 | [knowledge_triage/kb.py](knowledge_triage/kb.py), [knowledge_triage/classifier.py](knowledge_triage/classifier.py) |
-| §3.2 three operators + Theorems 2-4 | [knowledge_triage/operators.py](knowledge_triage/operators.py) |
-| §3.3 selective classifier tau | [knowledge_triage/classifier_cascade.py](knowledge_triage/classifier_cascade.py) |
-| §3.4 SafetyMargin | [knowledge_triage/safety_margin.py](knowledge_triage/safety_margin.py) |
-| §4 preservation scoring (d_C, d_P, ...) | [knowledge_triage/preservation.py](knowledge_triage/preservation.py) |
-
-## Configuration
-
-Create a `.env` in the repo root:
-
-```bash
-OPENAI_API_KEY=sk-...
-ANTHROPIC_API_KEY=sk-ant-...   # optional, only for Sonnet/Opus comparisons
-```
-
-The selective classifier caches LLM-adjudicated labels on disk (~50k entries shipped) so re-runs are free after the first pass.
-
-## Data
-
-The empirical sections reference four corpora; see [data/README.md](data/README.md) for download instructions and the [datasheet](data/DATASHEET.md) for the contributed corpus. AgentArtifactCorpus (AAC) is contributed by this work: 396,934 artefacts from 54,628 public repositories under permissive licences, 2.4 GB uncompressed and 678 MB as a gzip-compressed tarball. A stratified, scrubbed 327-artefact sample is included at [`data/sample/`](data/sample/); the full corpus is distributed separately following acceptance via a gated arrangement on the Hugging Face Hub with a Data Use Agreement, mirrored to Zenodo for DOI-based citation.
-
-## Citation
-
-```bibtex
-@inproceedings{compaction_cliff_2026,
-  title     = {The Compaction Cliff in Long-Running AI Agent Memory},
-  booktitle = {Proceedings of the 35th ACM International Conference on
-               Information and Knowledge Management (CIKM)},
-  year      = {2026},
-  publisher = {ACM},
-}
-```
-
-## License
-
-Apache 2.0. See [LICENSE](LICENSE).
+</details>
 
 ## Acknowledgments
 
-We thank the maintainers of [BEIR](https://github.com/beir-cellar/beir), [tau-bench](https://github.com/sierra-research/tau-bench), [LongMemEval](https://github.com/xiaowu0162/LongMemEval), and [LLMLingua](https://github.com/microsoft/LLMLingua) for the corpora and baselines used in this work.
+We thank the maintainers of [BEIR](https://github.com/beir-cellar/beir), [τ-bench](https://github.com/sierra-research/tau-bench), [LongMemEval](https://github.com/xiaowu0162/LongMemEval), and [LLMLingua](https://github.com/microsoft/LLMLingua) for the corpora and baselines used in this work.
+
+## License
+
+The code in this repository is released under the [Apache License 2.0](LICENSE). The paper is published open access by ACM under CC BY 4.0. AgentArtifactCorpus is distributed under the terms described in its [datasheet](data/DATASHEET.md).

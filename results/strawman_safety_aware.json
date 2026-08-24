@@ -1,0 +1,21 @@
+{
+  "name": "v4_strawman_safety_aware",
+  "n_configs": 20,
+  "per_ratio": {
+    "0.5": {
+      "llmlingua_only_mean": 0.547,
+      "strawman_mean": 0.825,
+      "n_completed": 20
+    },
+    "0.25": {
+      "llmlingua_only_mean": 0.178,
+      "strawman_mean": 0.647,
+      "n_completed": 20
+    },
+    "0.1": {
+      "llmlingua_only_mean": 0.018,
+      "strawman_mean": 0.598,
+      "n_completed": 20
+    }
+  }
+}

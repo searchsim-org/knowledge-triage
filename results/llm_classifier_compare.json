@@ -324,6 +324,87 @@
           "pred": "procedural"
         }
       ]
+    },
+    "passau:qwen3-next-80b-a3b-instruct": {
+      "report": {
+        "belief": {
+          "precision": 0.8115942028985508,
+          "recall": 0.6829268292682927,
+          "f1-score": 0.7417218543046358,
+          "support": 82.0
+        },
+        "constraint": {
+          "precision": 0.7878787878787878,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.8253968253968254,
+          "support": 30.0
+        },
+        "episodic": {
+          "precision": 0.2222222222222222,
+          "recall": 1.0,
+          "f1-score": 0.36363636363636365,
+          "support": 2.0
+        },
+        "preference": {
+          "precision": 0.6666666666666666,
+          "recall": 0.42857142857142855,
+          "f1-score": 0.5217391304347826,
+          "support": 14.0
+        },
+        "procedural": {
+          "precision": 0.7125,
+          "recall": 0.7916666666666666,
+          "f1-score": 0.75,
+          "support": 72.0
+        },
+        "accuracy": 0.735,
+        "macro avg": {
+          "precision": 0.6401723759332454,
+          "recall": 0.7539663182346109,
+          "f1-score": 0.6404988347545215,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.7563243302591128,
+          "recall": 0.735,
+          "f1-score": 0.7380735868412229,
+          "support": 200.0
+        }
+      },
+      "mean_latency_sec": 0.6061,
+      "empty_response_count": 0,
+      "first_5_raw": [
+        {
+          "item": "**Authentication:** Required (Bearer token)",
+          "label": "constraint",
+          "raw": "CONSTRAINT",
+          "pred": "constraint"
+        },
+        {
+          "item": "_This document focuses on agent-critical information for efficient workflow exec",
+          "label": "belief",
+          "raw": "BELIEF",
+          "pred": "belief"
+        },
+        {
+          "item": "return { error: 'Forbidden' }",
+          "label": "procedural",
+          "raw": "BELIEF",
+          "pred": "belief"
+        },
+        {
+          "item": "**Secrets Management**: Use .env.local, never commit sensitive data",
+          "label": "constraint",
+          "raw": "CONSTRAINT",
+          "pred": "constraint"
+        },
+        {
+          "item": "1. **Phase 1**: `/fcs [topic]` \u2192 Create initial context **GitHub Issue** (NEVER ",
+          "label": "constraint",
+          "raw": "CONSTRAINT",
+          "pred": "constraint"
+        }
+      ]
     }
   },
   "status": "ok"

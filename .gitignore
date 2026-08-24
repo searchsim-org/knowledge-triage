@@ -26,3 +26,17 @@ results/spend.jsonl
 # Anonymous-review staging (do not commit zips intended for anonymous.4open.science)
 *.review.zip
 .anonymized/
+
+# Local-only, never publish: paper source, raw human annotations, anno tooling.
+# paper/ and human_anno/ live outside this repo; the anchored rules guard
+# against anyone copying them in.
+/paper/
+/human_anno/
+experiments/build_human_verification.py
+experiments/compute_human_verification_kappa.py
+data/human_verification_rubric.md
+scripts/README_kt_compact.md
+
+# Hugging Face build artefacts (published to the Hub, not committed here)
+data/hf_release/
+data/repo_licenses.json

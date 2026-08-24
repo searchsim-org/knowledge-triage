@@ -1,0 +1,12 @@
+{
+  "name": "v4_conformal_residual_risk",
+  "n_items": 200,
+  "n_constraints": 30,
+  "alpha": 0.05,
+  "calibration_size": 15,
+  "test_size": 15,
+  "nonconformity_quantile": 1.0,
+  "empirical_fn_rate_on_test": 0.0,
+  "overall_fn_rate_pre_calibration": 0.6333,
+  "bound_statement": "At confidence 1-\u03b1 = 0.95, the false-negative rate of the gpt-5.4-mini classifier on Constraint items is bounded above by 1.000 (split-conformal, calibration n = 15)."
+}

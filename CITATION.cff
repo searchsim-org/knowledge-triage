@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use Knowledge Triage or AgentArtifactCorpus in your research, please cite our paper."
+title: "Knowledge Triage"
+abstract: "Reference implementation and the AgentArtifactCorpus dataset for the CIKM 2026 paper 'The Compaction Cliff in Long-Running AI Agent Memory'. Typed operators (TypeCompact, TypeDecompose, TypeRetrieve) for safe context management in long-running AI agents."
+type: software
+authors:
+  - family-names: Zerhoudi
+    given-names: Saber
+    orcid: "https://orcid.org/0000-0003-2259-0462"
+    affiliation: "University of Passau"
+    email: szerhoudi@acm.org
+  - family-names: Mitrović
+    given-names: Jelena
+    orcid: "https://orcid.org/0000-0003-3220-8749"
+    affiliation: "University of Passau"
+  - family-names: Granitzer
+    given-names: Michael
+    orcid: "https://orcid.org/0000-0003-3566-5507"
+    affiliation: "University of Passau"
+repository-code: "https://github.com/searchsim-org/knowledge-triage"
+license: Apache-2.0
+keywords:
+  - AI agents
+  - agent memory
+  - context compaction
+  - knowledge management
+  - long-running agents
+preferred-citation:
+  type: conference-paper
+  title: "The Compaction Cliff in Long-Running AI Agent Memory"
+  authors:
+    - family-names: Zerhoudi
+      given-names: Saber
+      orcid: "https://orcid.org/0000-0003-2259-0462"
+    - family-names: Mitrović
+      given-names: Jelena
+      orcid: "https://orcid.org/0000-0003-3220-8749"
+    - family-names: Granitzer
+      given-names: Michael
+      orcid: "https://orcid.org/0000-0003-3566-5507"
+  collection-title: "Proceedings of the 35th ACM International Conference on Information and Knowledge Management (CIKM '26)"
+  conference:
+    name: "35th ACM International Conference on Information and Knowledge Management"
+    location: "Rome, Italy"
+  year: 2026
+  month: 11
+  publisher:
+    name: "Association for Computing Machinery"
+  isbn: "979-8-4007-2539-5"
+  doi: "10.1145/3799682.3840567"
+  url: "https://doi.org/10.1145/3799682.3840567"

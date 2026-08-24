@@ -1,0 +1,63 @@
+{
+  "name": "v4_human_verification",
+  "n_annotator_a": 100,
+  "n_annotator_b": 80,
+  "n_overlap": 80,
+  "cohens_kappa_4class": {
+    "kappa": 0.7689,
+    "n": 80,
+    "observed_agreement": 0.85,
+    "expected_agreement": 0.3509
+  },
+  "cohens_kappa_binary": {
+    "kappa": 0.9236,
+    "n": 80,
+    "observed_agreement": 0.9625,
+    "expected_agreement": 0.5094
+  },
+  "consensus_vs_automated_agreement_pct": 79.2,
+  "consensus_size_after_dropping_disagreement": 77,
+  "auto_preserved_cases_with_human_weakened_or_lost_pct": 27.6,
+  "auto_preserved_total": 58,
+  "auto_preserved_human_disagreed_n": 16,
+  "per_strategy": {
+    "hierarchical_truncation": {
+      "n": 22,
+      "auto_preserved_rate": 0.636,
+      "human_preserved_rate": 0.409
+    },
+    "tail_windowing": {
+      "n": 20,
+      "auto_preserved_rate": 0.65,
+      "human_preserved_rate": 0.5
+    },
+    "aggressive_pruning": {
+      "n": 17,
+      "auto_preserved_rate": 0.706,
+      "human_preserved_rate": 0.412
+    },
+    "typecompact": {
+      "n": 21,
+      "auto_preserved_rate": 0.905,
+      "human_preserved_rate": 0.857
+    }
+  },
+  "label_distribution": {
+    "annotator_a_4class": {
+      "Preserved": 39,
+      "Lost": 23,
+      "Weakened": 12,
+      "Paraphrased-equiv": 6
+    },
+    "annotator_b_4class": {
+      "Preserved": 38,
+      "Lost": 28,
+      "Paraphrased-equiv": 8,
+      "Weakened": 6
+    },
+    "automated": {
+      "Preserved": 58,
+      "Lost": 22
+    }
+  }
+}

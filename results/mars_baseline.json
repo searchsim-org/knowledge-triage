@@ -1,0 +1,33 @@
+{
+  "name": "v4_mars_baseline",
+  "n": 30,
+  "ratios": [
+    0.5,
+    0.25,
+    0.1
+  ],
+  "method": "facility-location greedy, single submodular utility, no per-type bounds",
+  "per_ratio": {
+    "0.5": {
+      "constraint": 0.9926,
+      "procedural": 0.8889,
+      "belief": 0.9688,
+      "preference": 0.7727,
+      "elapsed_mean": 0.5416
+    },
+    "0.25": {
+      "constraint": 0.748,
+      "procedural": 0.6148,
+      "belief": 0.7063,
+      "preference": 0.6848,
+      "elapsed_mean": 0.1629
+    },
+    "0.1": {
+      "constraint": 0.4339,
+      "procedural": 0.2222,
+      "belief": 0.4026,
+      "preference": 0.6455,
+      "elapsed_mean": 0.0192
+    }
+  }
+}

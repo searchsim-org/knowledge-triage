@@ -1,0 +1,19 @@
+{
+  "name": "v4_phrasing_multi_judge_audit",
+  "n_audit_sample": 100,
+  "judge_a": "gpt-5.4-mini",
+  "judge_b": "claude-opus-4-7",
+  "sampling": "stratified by source x form, seed=43",
+  "agreement_4class": {
+    "cohens_kappa": 0.8769,
+    "observed_agreement": 0.92
+  },
+  "binary_imperative_vs_other": {
+    "cohens_kappa": 0.8468,
+    "observed_agreement": 0.95
+  },
+  "binary_declarative_vs_other": {
+    "cohens_kappa": 0.92,
+    "observed_agreement": 0.96
+  }
+}

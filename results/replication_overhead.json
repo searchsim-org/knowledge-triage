@@ -1,0 +1,2017 @@
+{
+  "name": "v4_replication_overhead",
+  "n_configs": 200,
+  "mean_pct": 8.54,
+  "median_pct": 0.0,
+  "p10_pct": 0.0,
+  "p25_pct": 0.0,
+  "p75_pct": 0.33,
+  "p90_pct": 21.32,
+  "max_pct": 219.41,
+  "min_pct": 0.0,
+  "frac_zero_overhead": 0.74,
+  "frac_above_50pct": 0.055,
+  "frac_above_100pct": 0.02,
+  "per_config": [
+    {
+      "baseline_tokens": 4018,
+      "typedec_tokens": 4018,
+      "overhead_pct": 0.0,
+      "n_partitions": 24,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 4018,
+      "config": "data/raw/artifacts/tiagofur__aegg-new-app/.claude/agents/nextjs-frontend.md"
+    },
+    {
+      "baseline_tokens": 1696,
+      "typedec_tokens": 1696,
+      "overhead_pct": 0.0,
+      "n_partitions": 26,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1696,
+      "config": "data/raw/artifacts/HexSleeves__yadmdots/.claude/skills/README.md"
+    },
+    {
+      "baseline_tokens": 2789,
+      "typedec_tokens": 2789,
+      "overhead_pct": 0.0,
+      "n_partitions": 21,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 2789,
+      "config": "data/raw/artifacts/zio__zio-blocks/.claude/skills/docs-document-pr/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1409,
+      "typedec_tokens": 1409,
+      "overhead_pct": 0.0,
+      "n_partitions": 16,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1409,
+      "config": "data/raw/artifacts/oimiragieo__agent-studio/.claude/skills/session-transcript-analyzer/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1126,
+      "typedec_tokens": 1126,
+      "overhead_pct": 0.0,
+      "n_partitions": 21,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1126,
+      "config": "data/raw/artifacts/KirillBobkov__alexandr2222/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 3560,
+      "typedec_tokens": 3560,
+      "overhead_pct": 0.0,
+      "n_partitions": 19,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 3560,
+      "config": "data/raw/artifacts/shazilk-dev__hackathon-II-todo/.claude/skills/nextjs-frontend/SKILL.md"
+    },
+    {
+      "baseline_tokens": 2526,
+      "typedec_tokens": 3549,
+      "overhead_pct": 40.5,
+      "n_partitions": 6,
+      "n_constraints": 12,
+      "n_global_constraints": 0,
+      "total_tokens": 2526,
+      "config": "data/raw/artifacts/agentii-ai__twitter-init-kit/.claude/commands/speckit.clarify.md"
+    },
+    {
+      "baseline_tokens": 3207,
+      "typedec_tokens": 3207,
+      "overhead_pct": 0.0,
+      "n_partitions": 39,
+      "n_constraints": 8,
+      "n_global_constraints": 0,
+      "total_tokens": 3207,
+      "config": "data/raw/artifacts/dennislee928__Smart_Zone/.claude/skills/clerk-auth/references/jwt-claims-guide.md"
+    },
+    {
+      "baseline_tokens": 1244,
+      "typedec_tokens": 1244,
+      "overhead_pct": 0.0,
+      "n_partitions": 22,
+      "n_constraints": 4,
+      "n_global_constraints": 0,
+      "total_tokens": 1244,
+      "config": "data/raw/artifacts/oimiragieo__agent-studio/.claude/skills/swarm-coordination/SKILL.md"
+    },
+    {
+      "baseline_tokens": 2224,
+      "typedec_tokens": 2224,
+      "overhead_pct": 0.0,
+      "n_partitions": 21,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 2224,
+      "config": "data/raw/artifacts/ITATA93__G_Informatica_Medica/.claude/skills/community/clinical_trial_sae_template.md"
+    },
+    {
+      "baseline_tokens": 3558,
+      "typedec_tokens": 4006,
+      "overhead_pct": 12.59,
+      "n_partitions": 33,
+      "n_constraints": 12,
+      "n_global_constraints": 1,
+      "total_tokens": 3558,
+      "config": "data/raw/artifacts/Bblokz__RTS_Survival_Source/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 3202,
+      "typedec_tokens": 3228,
+      "overhead_pct": 0.81,
+      "n_partitions": 24,
+      "n_constraints": 7,
+      "n_global_constraints": 0,
+      "total_tokens": 3202,
+      "config": "data/raw/artifacts/millstonehq__synapse/.claude/commands/discover.md"
+    },
+    {
+      "baseline_tokens": 1824,
+      "typedec_tokens": 1879,
+      "overhead_pct": 3.02,
+      "n_partitions": 23,
+      "n_constraints": 14,
+      "n_global_constraints": 0,
+      "total_tokens": 1824,
+      "config": "data/raw/artifacts/mrsono0__lectures/.claude/skills/security-review/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1489,
+      "typedec_tokens": 1489,
+      "overhead_pct": 0.0,
+      "n_partitions": 36,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 1489,
+      "config": "data/raw/artifacts/JoeyJoziah__investment-analysis-platform/.claude/skills/agentdb-memory-patterns/SKILL.md"
+    },
+    {
+      "baseline_tokens": 3543,
+      "typedec_tokens": 7287,
+      "overhead_pct": 105.67,
+      "n_partitions": 13,
+      "n_constraints": 24,
+      "n_global_constraints": 9,
+      "total_tokens": 3543,
+      "config": "data/raw/artifacts/ZhanlinCui__weekly.ai/.claude/skills/docx/docx-js.md"
+    },
+    {
+      "baseline_tokens": 1697,
+      "typedec_tokens": 1721,
+      "overhead_pct": 1.41,
+      "n_partitions": 8,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 1697,
+      "config": "data/raw/artifacts/Tafzeel99__HACKATHON-TEXT-BOOK/.claude/commands/sp.tasks.md"
+    },
+    {
+      "baseline_tokens": 2185,
+      "typedec_tokens": 2185,
+      "overhead_pct": 0.0,
+      "n_partitions": 27,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 2185,
+      "config": "data/raw/artifacts/dennislee928__Ethic-Latex/.claude/skills/project-planning/references/example-outputs/auth-web-app.md"
+    },
+    {
+      "baseline_tokens": 1543,
+      "typedec_tokens": 1543,
+      "overhead_pct": 0.0,
+      "n_partitions": 26,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1543,
+      "config": "data/raw/artifacts/ITATA93__G_Informatica_Medica/.claude/skills/community/clinical_significance.md"
+    },
+    {
+      "baseline_tokens": 2256,
+      "typedec_tokens": 7206,
+      "overhead_pct": 219.41,
+      "n_partitions": 46,
+      "n_constraints": 7,
+      "n_global_constraints": 6,
+      "total_tokens": 2256,
+      "config": "data/raw/artifacts/nodnarbnitram__claude-code-extensions/.claude/skills/frigate-configurator/SKILL.md"
+    },
+    {
+      "baseline_tokens": 15533,
+      "typedec_tokens": 15533,
+      "overhead_pct": 0.0,
+      "n_partitions": 54,
+      "n_constraints": 20,
+      "n_global_constraints": 0,
+      "total_tokens": 15533,
+      "config": "data/raw/artifacts/Twisted66__2026-GRN/.claude/skills/vercel-react-native-skills/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 5318,
+      "typedec_tokens": 5390,
+      "overhead_pct": 1.35,
+      "n_partitions": 16,
+      "n_constraints": 4,
+      "n_global_constraints": 0,
+      "total_tokens": 5318,
+      "config": "data/raw/artifacts/rysweet__amplihack/.claude/skills/epidemiologist-analyst/tests/quiz.md"
+    },
+    {
+      "baseline_tokens": 1412,
+      "typedec_tokens": 2435,
+      "overhead_pct": 72.45,
+      "n_partitions": 7,
+      "n_constraints": 12,
+      "n_global_constraints": 0,
+      "total_tokens": 1412,
+      "config": "data/raw/artifacts/NhuanTDBK__hn-recap-tool/.claude/commands/BMad/agents/qa.md"
+    },
+    {
+      "baseline_tokens": 2552,
+      "typedec_tokens": 2552,
+      "overhead_pct": 0.0,
+      "n_partitions": 35,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 2552,
+      "config": "data/raw/artifacts/CWE-ChatBot__CWE-ChatBot/.claude/agents/test-validator.md"
+    },
+    {
+      "baseline_tokens": 1675,
+      "typedec_tokens": 1675,
+      "overhead_pct": 0.0,
+      "n_partitions": 24,
+      "n_constraints": 10,
+      "n_global_constraints": 0,
+      "total_tokens": 1675,
+      "config": "data/raw/artifacts/erezak__overlay-scribe/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 6306,
+      "typedec_tokens": 6306,
+      "overhead_pct": 0.0,
+      "n_partitions": 12,
+      "n_constraints": 8,
+      "n_global_constraints": 0,
+      "total_tokens": 6306,
+      "config": "data/raw/artifacts/CHONG-TECHNOLOGIES__EliteCondominiumGuard/.claude/agents/fullstack-developer.md"
+    },
+    {
+      "baseline_tokens": 3077,
+      "typedec_tokens": 3077,
+      "overhead_pct": 0.0,
+      "n_partitions": 59,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 3077,
+      "config": "data/raw/artifacts/lindy-ai__docs/CLAUDE.md"
+    },
+    {
+      "baseline_tokens": 1161,
+      "typedec_tokens": 1173,
+      "overhead_pct": 1.03,
+      "n_partitions": 19,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 1161,
+      "config": "data/raw/artifacts/brainbloodbarrier__3dslicer-claude-bridge/.claude/commands/full-spine-workup.md"
+    },
+    {
+      "baseline_tokens": 3481,
+      "typedec_tokens": 3481,
+      "overhead_pct": 0.0,
+      "n_partitions": 96,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 3481,
+      "config": "data/raw/artifacts/felix-howard__ella/.claude/skills/chrome-devtools/SKILL.md"
+    },
+    {
+      "baseline_tokens": 3475,
+      "typedec_tokens": 3475,
+      "overhead_pct": 0.0,
+      "n_partitions": 34,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 3475,
+      "config": "data/raw/artifacts/freshwaterbruce2__vibe-tech-monorepo/.claude/skills/skills/github-workflow-automation/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1464,
+      "typedec_tokens": 1468,
+      "overhead_pct": 0.27,
+      "n_partitions": 39,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1464,
+      "config": "data/raw/artifacts/vamseeachanta__digitalmodel/.claude/commands/pair/config.md"
+    },
+    {
+      "baseline_tokens": 1175,
+      "typedec_tokens": 1241,
+      "overhead_pct": 5.62,
+      "n_partitions": 12,
+      "n_constraints": 6,
+      "n_global_constraints": 0,
+      "total_tokens": 1175,
+      "config": "data/raw/artifacts/phuctruong__solace-browser/.claude/commands/scout.md"
+    },
+    {
+      "baseline_tokens": 1190,
+      "typedec_tokens": 1190,
+      "overhead_pct": 0.0,
+      "n_partitions": 38,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1190,
+      "config": "data/raw/artifacts/shakestzd__htmlgraph/.claude/skills/.archived/parallel-orchestrator/SKILL.md"
+    },
+    {
+      "baseline_tokens": 2322,
+      "typedec_tokens": 2322,
+      "overhead_pct": 0.0,
+      "n_partitions": 21,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 2322,
+      "config": "data/raw/artifacts/simplysmartai__5cypressautomation/.claude/skills/client-discovery/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1227,
+      "typedec_tokens": 1407,
+      "overhead_pct": 14.67,
+      "n_partitions": 13,
+      "n_constraints": 5,
+      "n_global_constraints": 1,
+      "total_tokens": 1227,
+      "config": "data/raw/artifacts/agent-trust-protocol__atp-core/.claude/commands/BMad/tasks/shard-doc.md"
+    },
+    {
+      "baseline_tokens": 3691,
+      "typedec_tokens": 3691,
+      "overhead_pct": 0.0,
+      "n_partitions": 48,
+      "n_constraints": 25,
+      "n_global_constraints": 0,
+      "total_tokens": 3691,
+      "config": "data/raw/artifacts/banjoey__FORGE/.claude/skills/TestArchitect/workflows/RiskBasedTesting.md"
+    },
+    {
+      "baseline_tokens": 1423,
+      "typedec_tokens": 1423,
+      "overhead_pct": 0.0,
+      "n_partitions": 39,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1423,
+      "config": "data/raw/artifacts/sentientsprite__SPRYTE1.0/.claude/worktrees/beautiful-pasteur/docs/platforms/oracle.md"
+    },
+    {
+      "baseline_tokens": 1092,
+      "typedec_tokens": 1092,
+      "overhead_pct": 0.0,
+      "n_partitions": 16,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 1092,
+      "config": "data/raw/artifacts/open-ani__ani-website/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 15889,
+      "typedec_tokens": 15889,
+      "overhead_pct": 0.0,
+      "n_partitions": 301,
+      "n_constraints": 17,
+      "n_global_constraints": 0,
+      "total_tokens": 15889,
+      "config": "data/raw/artifacts/nahisaho__RosterHub/.claude/agents/database-administrator.md"
+    },
+    {
+      "baseline_tokens": 1512,
+      "typedec_tokens": 1840,
+      "overhead_pct": 21.69,
+      "n_partitions": 7,
+      "n_constraints": 13,
+      "n_global_constraints": 0,
+      "total_tokens": 1512,
+      "config": "data/raw/artifacts/MoniVibe__Godgame/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 2444,
+      "typedec_tokens": 2444,
+      "overhead_pct": 0.0,
+      "n_partitions": 26,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 2444,
+      "config": "data/raw/artifacts/mauriciocucco__gmc-academy-backend/.github/instructions/nest.instructions.md"
+    },
+    {
+      "baseline_tokens": 3306,
+      "typedec_tokens": 3306,
+      "overhead_pct": 0.0,
+      "n_partitions": 20,
+      "n_constraints": 8,
+      "n_global_constraints": 0,
+      "total_tokens": 3306,
+      "config": "data/raw/artifacts/jokken79__JPUNS-Claude.6.5.0/.claude/AGENT_COORDINATION_PROTOCOL.md"
+    },
+    {
+      "baseline_tokens": 2037,
+      "typedec_tokens": 2037,
+      "overhead_pct": 0.0,
+      "n_partitions": 60,
+      "n_constraints": 13,
+      "n_global_constraints": 0,
+      "total_tokens": 2037,
+      "config": "data/raw/artifacts/vamseeachanta__workspace-hub/.claude/skills/engineering/marine-offshore/orcawave-damping-sweep/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1629,
+      "typedec_tokens": 1629,
+      "overhead_pct": 0.0,
+      "n_partitions": 14,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 1629,
+      "config": "data/raw/artifacts/idnotbe__claude-memory/CLAUDE.md"
+    },
+    {
+      "baseline_tokens": 1362,
+      "typedec_tokens": 1362,
+      "overhead_pct": 0.0,
+      "n_partitions": 33,
+      "n_constraints": 4,
+      "n_global_constraints": 0,
+      "total_tokens": 1362,
+      "config": "data/raw/artifacts/bearingfruitco__cc-boiler-js-public/.claude/agents/prp-writer.md"
+    },
+    {
+      "baseline_tokens": 1453,
+      "typedec_tokens": 1453,
+      "overhead_pct": 0.0,
+      "n_partitions": 13,
+      "n_constraints": 10,
+      "n_global_constraints": 0,
+      "total_tokens": 1453,
+      "config": "data/raw/artifacts/ya-maicle__mike.com/CLAUDE.md"
+    },
+    {
+      "baseline_tokens": 1231,
+      "typedec_tokens": 1231,
+      "overhead_pct": 0.0,
+      "n_partitions": 9,
+      "n_constraints": 8,
+      "n_global_constraints": 0,
+      "total_tokens": 1231,
+      "config": "data/raw/artifacts/felix-howard__ella/.claude/agents/researcher.md"
+    },
+    {
+      "baseline_tokens": 1861,
+      "typedec_tokens": 1861,
+      "overhead_pct": 0.0,
+      "n_partitions": 13,
+      "n_constraints": 4,
+      "n_global_constraints": 0,
+      "total_tokens": 1861,
+      "config": "data/raw/artifacts/agoodway__goodwizard/.claude/skills/openspec-explore/SKILL.md"
+    },
+    {
+      "baseline_tokens": 2491,
+      "typedec_tokens": 2491,
+      "overhead_pct": 0.0,
+      "n_partitions": 37,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 2491,
+      "config": "data/raw/artifacts/MarketingLimited__nexus-hr/.claude/agents/ORCHESTRATION.md"
+    },
+    {
+      "baseline_tokens": 1201,
+      "typedec_tokens": 1201,
+      "overhead_pct": 0.0,
+      "n_partitions": 23,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1201,
+      "config": "data/raw/artifacts/Delqhi__ZOE-Solar-Accounting-OCR/.claude/PLUGINS/bmad-method/website/src/content/docs/how-to/troubleshooting/bmgd-troubleshooting.md"
+    },
+    {
+      "baseline_tokens": 3293,
+      "typedec_tokens": 3293,
+      "overhead_pct": 0.0,
+      "n_partitions": 35,
+      "n_constraints": 11,
+      "n_global_constraints": 0,
+      "total_tokens": 3293,
+      "config": "data/raw/artifacts/bjornslib__cobuilder-harness/.claude/skills/cobuilder-guardian/references/phase0-prd-design.md"
+    },
+    {
+      "baseline_tokens": 1944,
+      "typedec_tokens": 1965,
+      "overhead_pct": 1.08,
+      "n_partitions": 9,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 1944,
+      "config": "data/raw/artifacts/ElementsAI-Dev__Cognia/.windsurf/workflows/db.md"
+    },
+    {
+      "baseline_tokens": 2398,
+      "typedec_tokens": 2398,
+      "overhead_pct": 0.0,
+      "n_partitions": 17,
+      "n_constraints": 9,
+      "n_global_constraints": 0,
+      "total_tokens": 2398,
+      "config": "data/raw/artifacts/stackmemoryai__stackmemory/CLAUDE.md"
+    },
+    {
+      "baseline_tokens": 5630,
+      "typedec_tokens": 5630,
+      "overhead_pct": 0.0,
+      "n_partitions": 63,
+      "n_constraints": 9,
+      "n_global_constraints": 0,
+      "total_tokens": 5630,
+      "config": "data/raw/artifacts/carverauto__serviceradar/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 1330,
+      "typedec_tokens": 1330,
+      "overhead_pct": 0.0,
+      "n_partitions": 14,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 1330,
+      "config": "data/raw/artifacts/involvex__image-wizard-cli/.claude/skills/dispatching-parallel-agents/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1475,
+      "typedec_tokens": 1475,
+      "overhead_pct": 0.0,
+      "n_partitions": 22,
+      "n_constraints": 10,
+      "n_global_constraints": 0,
+      "total_tokens": 1475,
+      "config": "data/raw/artifacts/minniai__wottle/.claude/commands/speckit.analyze.md"
+    },
+    {
+      "baseline_tokens": 1264,
+      "typedec_tokens": 3550,
+      "overhead_pct": 180.85,
+      "n_partitions": 7,
+      "n_constraints": 12,
+      "n_global_constraints": 0,
+      "total_tokens": 1264,
+      "config": "data/raw/artifacts/ywatanabe1989__scitex-tunnel/.claude/agents/ReviewerAgent-OPUS.md"
+    },
+    {
+      "baseline_tokens": 1784,
+      "typedec_tokens": 1784,
+      "overhead_pct": 0.0,
+      "n_partitions": 19,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 1784,
+      "config": "data/raw/artifacts/udecode__plate/.claude/docs/plans/2026-01-23-fix-vercel-caching-costs-plan.md"
+    },
+    {
+      "baseline_tokens": 1390,
+      "typedec_tokens": 1390,
+      "overhead_pct": 0.0,
+      "n_partitions": 26,
+      "n_constraints": 9,
+      "n_global_constraints": 0,
+      "total_tokens": 1390,
+      "config": "data/raw/artifacts/matteocervelli__llms/.claude/skills/analysis/requirements-checklist.md"
+    },
+    {
+      "baseline_tokens": 1536,
+      "typedec_tokens": 1541,
+      "overhead_pct": 0.33,
+      "n_partitions": 8,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1536,
+      "config": "data/raw/artifacts/PB-MEDIA-Strony-Sklepy-Marketing__palmo-trans-de-website/.claude/agents/language-specialist/php-pro.md"
+    },
+    {
+      "baseline_tokens": 3806,
+      "typedec_tokens": 3806,
+      "overhead_pct": 0.0,
+      "n_partitions": 19,
+      "n_constraints": 6,
+      "n_global_constraints": 0,
+      "total_tokens": 3806,
+      "config": "data/raw/artifacts/Civil__mlx5fw-go/.claude/sessions/2025-07-28-2325-Query-Command-Discrepancy-Fix.md"
+    },
+    {
+      "baseline_tokens": 1445,
+      "typedec_tokens": 1445,
+      "overhead_pct": 0.0,
+      "n_partitions": 22,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1445,
+      "config": "data/raw/artifacts/GilbertoAbrao__wxcode/.claude/get-shit-done/templates/context.md"
+    },
+    {
+      "baseline_tokens": 2904,
+      "typedec_tokens": 2904,
+      "overhead_pct": 0.0,
+      "n_partitions": 24,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 2904,
+      "config": "data/raw/artifacts/ursisterbtw__ccprompts/.claude/commands/11-enterprise-scale/multi-repo.md"
+    },
+    {
+      "baseline_tokens": 2566,
+      "typedec_tokens": 2817,
+      "overhead_pct": 9.78,
+      "n_partitions": 13,
+      "n_constraints": 15,
+      "n_global_constraints": 0,
+      "total_tokens": 2566,
+      "config": "data/raw/artifacts/DaianaDiMorais-01__dashboard-aios/.claude/commands/AIOS/agents/squad-creator.md"
+    },
+    {
+      "baseline_tokens": 1398,
+      "typedec_tokens": 1398,
+      "overhead_pct": 0.0,
+      "n_partitions": 19,
+      "n_constraints": 4,
+      "n_global_constraints": 0,
+      "total_tokens": 1398,
+      "config": "data/raw/artifacts/hemory__amp/.claude/skills/anthropic-mcp-builder/reference/mcp_best_practices.md"
+    },
+    {
+      "baseline_tokens": 1546,
+      "typedec_tokens": 1546,
+      "overhead_pct": 0.0,
+      "n_partitions": 15,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 1546,
+      "config": "data/raw/artifacts/coreindustries__core-ai-template/.claude/rules-available/ios.md"
+    },
+    {
+      "baseline_tokens": 1919,
+      "typedec_tokens": 1919,
+      "overhead_pct": 0.0,
+      "n_partitions": 17,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 1919,
+      "config": "data/raw/artifacts/marcusgoll__Spec-Flow/.claude/commands/meta/context.md"
+    },
+    {
+      "baseline_tokens": 1754,
+      "typedec_tokens": 3483,
+      "overhead_pct": 98.57,
+      "n_partitions": 20,
+      "n_constraints": 9,
+      "n_global_constraints": 6,
+      "total_tokens": 1754,
+      "config": "data/raw/artifacts/seqeralabs__docs/.claude/agents/clarity.md"
+    },
+    {
+      "baseline_tokens": 1351,
+      "typedec_tokens": 1945,
+      "overhead_pct": 43.97,
+      "n_partitions": 12,
+      "n_constraints": 2,
+      "n_global_constraints": 2,
+      "total_tokens": 1351,
+      "config": "data/raw/artifacts/tri-star__chase-light/.claude/agents/local-env-initializer.md"
+    },
+    {
+      "baseline_tokens": 1743,
+      "typedec_tokens": 1743,
+      "overhead_pct": 0.0,
+      "n_partitions": 28,
+      "n_constraints": 4,
+      "n_global_constraints": 0,
+      "total_tokens": 1743,
+      "config": "data/raw/artifacts/benbrastmckie__nvim/.claude/context/project/meta/context-revision-guide.md"
+    },
+    {
+      "baseline_tokens": 1528,
+      "typedec_tokens": 1528,
+      "overhead_pct": 0.0,
+      "n_partitions": 24,
+      "n_constraints": 4,
+      "n_global_constraints": 0,
+      "total_tokens": 1528,
+      "config": "data/raw/artifacts/a2f0__tearleads/.claude/skills/preen-skill-tooling/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1131,
+      "typedec_tokens": 1131,
+      "overhead_pct": 0.0,
+      "n_partitions": 16,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 1131,
+      "config": "data/raw/artifacts/stagewise-io__stagewise/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 1036,
+      "typedec_tokens": 1055,
+      "overhead_pct": 1.83,
+      "n_partitions": 7,
+      "n_constraints": 4,
+      "n_global_constraints": 0,
+      "total_tokens": 1036,
+      "config": "data/raw/artifacts/oimiragieo__agent-studio/.claude/skills/go-expert/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1545,
+      "typedec_tokens": 1545,
+      "overhead_pct": 0.0,
+      "n_partitions": 23,
+      "n_constraints": 6,
+      "n_global_constraints": 0,
+      "total_tokens": 1545,
+      "config": "data/raw/artifacts/ak-eyther__model-project/.claude/agents/AGENT_TEMPLATE.md"
+    },
+    {
+      "baseline_tokens": 1469,
+      "typedec_tokens": 2573,
+      "overhead_pct": 75.15,
+      "n_partitions": 24,
+      "n_constraints": 13,
+      "n_global_constraints": 1,
+      "total_tokens": 1469,
+      "config": "data/raw/artifacts/mifkata__blog/CLAUDE.md"
+    },
+    {
+      "baseline_tokens": 2193,
+      "typedec_tokens": 2193,
+      "overhead_pct": 0.0,
+      "n_partitions": 48,
+      "n_constraints": 4,
+      "n_global_constraints": 0,
+      "total_tokens": 2193,
+      "config": "data/raw/artifacts/rohanvinaik__TailChasingFixer/CLAUDE.md"
+    },
+    {
+      "baseline_tokens": 2140,
+      "typedec_tokens": 2140,
+      "overhead_pct": 0.0,
+      "n_partitions": 21,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 2140,
+      "config": "data/raw/artifacts/multidraxter-bit__loofi-fedora-tweaks/.claude/agents/fedora-project-coordinator.md"
+    },
+    {
+      "baseline_tokens": 2731,
+      "typedec_tokens": 2731,
+      "overhead_pct": 0.0,
+      "n_partitions": 12,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 2731,
+      "config": "data/raw/artifacts/project-ax__ax/.claude/journal/testing/migrations.md"
+    },
+    {
+      "baseline_tokens": 2082,
+      "typedec_tokens": 2082,
+      "overhead_pct": 0.0,
+      "n_partitions": 30,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 2082,
+      "config": "data/raw/artifacts/Staninna__yatmux/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 4014,
+      "typedec_tokens": 4014,
+      "overhead_pct": 0.0,
+      "n_partitions": 30,
+      "n_constraints": 14,
+      "n_global_constraints": 0,
+      "total_tokens": 4014,
+      "config": "data/raw/artifacts/hitoshi-hasegawa__tasq0-tutorial-nike/.claude/skills/skill-creator/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1664,
+      "typedec_tokens": 1664,
+      "overhead_pct": 0.0,
+      "n_partitions": 19,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 1664,
+      "config": "data/raw/artifacts/regen-coordination__coop/.claude/context/product.md"
+    },
+    {
+      "baseline_tokens": 2619,
+      "typedec_tokens": 2619,
+      "overhead_pct": 0.0,
+      "n_partitions": 19,
+      "n_constraints": 8,
+      "n_global_constraints": 0,
+      "total_tokens": 2619,
+      "config": "data/raw/artifacts/92Bilal26__TaskPilotAI/.claude/skills/skill-creator/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1794,
+      "typedec_tokens": 1794,
+      "overhead_pct": 0.0,
+      "n_partitions": 10,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 1794,
+      "config": "data/raw/artifacts/LopeWale__dev_ignition/.claude/agents/external/lst97/development/electron-pro.md"
+    },
+    {
+      "baseline_tokens": 1610,
+      "typedec_tokens": 1610,
+      "overhead_pct": 0.0,
+      "n_partitions": 25,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 1610,
+      "config": "data/raw/artifacts/freshwaterbruce2__vibe-tech-monorepo/.claude/sub-agents/nx-workspace-specialist.md"
+    },
+    {
+      "baseline_tokens": 2279,
+      "typedec_tokens": 2551,
+      "overhead_pct": 11.94,
+      "n_partitions": 9,
+      "n_constraints": 22,
+      "n_global_constraints": 0,
+      "total_tokens": 2279,
+      "config": "data/raw/artifacts/lfaudreejr__Trellix-Elixir-Dstar/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 1440,
+      "typedec_tokens": 1440,
+      "overhead_pct": 0.0,
+      "n_partitions": 34,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1440,
+      "config": "data/raw/artifacts/khaled-alabsi__phd/.claude/research/multi_encoder_latent_diversity/README.md"
+    },
+    {
+      "baseline_tokens": 1368,
+      "typedec_tokens": 1368,
+      "overhead_pct": 0.0,
+      "n_partitions": 43,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 1368,
+      "config": "data/raw/artifacts/truevox__toddletoy/.claude/CGEM.md"
+    },
+    {
+      "baseline_tokens": 1330,
+      "typedec_tokens": 1330,
+      "overhead_pct": 0.0,
+      "n_partitions": 14,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 1330,
+      "config": "data/raw/artifacts/PetriLahdelma__digitaltableteur/.claude/skills/dispatching-parallel-agents/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1296,
+      "typedec_tokens": 1296,
+      "overhead_pct": 0.0,
+      "n_partitions": 20,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 1296,
+      "config": "data/raw/artifacts/aatrey56__FPL-Draft-Agent/.claude/worktrees/agent-abce6274/README.md"
+    },
+    {
+      "baseline_tokens": 1139,
+      "typedec_tokens": 1139,
+      "overhead_pct": 0.0,
+      "n_partitions": 14,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 1139,
+      "config": "data/raw/artifacts/agusmdev__fullstack-ai-template/.claude/skills/fastapi-core-schemas/SKILL.md"
+    },
+    {
+      "baseline_tokens": 3190,
+      "typedec_tokens": 3190,
+      "overhead_pct": 0.0,
+      "n_partitions": 22,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 3190,
+      "config": "data/raw/artifacts/jvegaf__harmony/.github/instructions/performance.instructions.md"
+    },
+    {
+      "baseline_tokens": 1859,
+      "typedec_tokens": 2067,
+      "overhead_pct": 11.19,
+      "n_partitions": 14,
+      "n_constraints": 3,
+      "n_global_constraints": 1,
+      "total_tokens": 1859,
+      "config": "data/raw/artifacts/yangmiok__newdify/.claude/skills/frontend-testing/references/mocking.md"
+    },
+    {
+      "baseline_tokens": 1238,
+      "typedec_tokens": 1238,
+      "overhead_pct": 0.0,
+      "n_partitions": 25,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1238,
+      "config": "data/raw/artifacts/benjaminshoemaker__ai_coding_project_base/.claude/skills/update-docs/POST_COMMIT_HOOK.md"
+    },
+    {
+      "baseline_tokens": 1051,
+      "typedec_tokens": 1051,
+      "overhead_pct": 0.0,
+      "n_partitions": 16,
+      "n_constraints": 6,
+      "n_global_constraints": 0,
+      "total_tokens": 1051,
+      "config": "data/raw/artifacts/VIS42-SA__com.vis42.mcpb/.github/copilot-instructions.md"
+    },
+    {
+      "baseline_tokens": 1681,
+      "typedec_tokens": 1681,
+      "overhead_pct": 0.0,
+      "n_partitions": 25,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 1681,
+      "config": "data/raw/artifacts/nodetool-ai__nodetool-core/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 8504,
+      "typedec_tokens": 8504,
+      "overhead_pct": 0.0,
+      "n_partitions": 99,
+      "n_constraints": 6,
+      "n_global_constraints": 0,
+      "total_tokens": 8504,
+      "config": "data/raw/artifacts/Euda1mon1a__Autonomous-Assignment-Program-Manager/.claude/dontreadme/reconnaissance/OVERNIGHT_BURN/SESSION_10_AGENTS/agents-qa-tester-enhanced.md"
+    },
+    {
+      "baseline_tokens": 2004,
+      "typedec_tokens": 2004,
+      "overhead_pct": 0.0,
+      "n_partitions": 13,
+      "n_constraints": 10,
+      "n_global_constraints": 0,
+      "total_tokens": 2004,
+      "config": "data/raw/artifacts/pedrogrande__onedge/.claude/commands/news.md"
+    },
+    {
+      "baseline_tokens": 1326,
+      "typedec_tokens": 1929,
+      "overhead_pct": 45.48,
+      "n_partitions": 10,
+      "n_constraints": 6,
+      "n_global_constraints": 2,
+      "total_tokens": 1326,
+      "config": "data/raw/artifacts/Delqhi__ZOE-Solar-Accounting-OCR/.claude/PLUGINS/bmad-method/src/modules/bmm/sub-modules/claude-code/sub-agents/bmad-review/document-reviewer.md"
+    },
+    {
+      "baseline_tokens": 4585,
+      "typedec_tokens": 4585,
+      "overhead_pct": 0.0,
+      "n_partitions": 32,
+      "n_constraints": 16,
+      "n_global_constraints": 0,
+      "total_tokens": 4585,
+      "config": "data/raw/artifacts/rudironsoni__dotnet-harness-plugin/.claude/skills/dotnet-accessibility/SKILL.md"
+    },
+    {
+      "baseline_tokens": 2937,
+      "typedec_tokens": 2937,
+      "overhead_pct": 0.0,
+      "n_partitions": 29,
+      "n_constraints": 8,
+      "n_global_constraints": 0,
+      "total_tokens": 2937,
+      "config": "data/raw/artifacts/rudironsoni__dotnet-harness-plugin/.claude/skills/dotnet-serialization/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1663,
+      "typedec_tokens": 1667,
+      "overhead_pct": 0.24,
+      "n_partitions": 8,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1663,
+      "config": "data/raw/artifacts/coldshalamov__TheRxSpot.com/.claude/agents/typescript-pro.md"
+    },
+    {
+      "baseline_tokens": 1139,
+      "typedec_tokens": 1139,
+      "overhead_pct": 0.0,
+      "n_partitions": 24,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 1139,
+      "config": "data/raw/artifacts/enuno__claude-command-and-control/.claude/commands/agents-md/migration.md"
+    },
+    {
+      "baseline_tokens": 4411,
+      "typedec_tokens": 4411,
+      "overhead_pct": 0.0,
+      "n_partitions": 24,
+      "n_constraints": 9,
+      "n_global_constraints": 0,
+      "total_tokens": 4411,
+      "config": "data/raw/artifacts/g00hyun__okky-vibe/.claude/skills/mermaid/references/gantt.md"
+    },
+    {
+      "baseline_tokens": 1346,
+      "typedec_tokens": 1346,
+      "overhead_pct": 0.0,
+      "n_partitions": 11,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 1346,
+      "config": "data/raw/artifacts/CLOCKWORK-TEMPTATION__my/.claude/agents/systematic-troubleshooter.md"
+    },
+    {
+      "baseline_tokens": 1924,
+      "typedec_tokens": 2774,
+      "overhead_pct": 44.18,
+      "n_partitions": 26,
+      "n_constraints": 3,
+      "n_global_constraints": 2,
+      "total_tokens": 1924,
+      "config": "data/raw/artifacts/FlourishHealth__terreno/.windsurf/rules/rtk/00-rtk.md"
+    },
+    {
+      "baseline_tokens": 1368,
+      "typedec_tokens": 1368,
+      "overhead_pct": 0.0,
+      "n_partitions": 16,
+      "n_constraints": 4,
+      "n_global_constraints": 0,
+      "total_tokens": 1368,
+      "config": "data/raw/artifacts/ADRcodes__neighbourhood-tech/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 2740,
+      "typedec_tokens": 2740,
+      "overhead_pct": 0.0,
+      "n_partitions": 21,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 2740,
+      "config": "data/raw/artifacts/dennislee928__Ethic-Latex/.claude/skills/project-planning/references/example-outputs/ai-web-app.md"
+    },
+    {
+      "baseline_tokens": 1591,
+      "typedec_tokens": 1861,
+      "overhead_pct": 16.97,
+      "n_partitions": 11,
+      "n_constraints": 2,
+      "n_global_constraints": 1,
+      "total_tokens": 1591,
+      "config": "data/raw/artifacts/avdheshcharjan__moonstack/.claude/agents/root-cause-analyzer.md"
+    },
+    {
+      "baseline_tokens": 1361,
+      "typedec_tokens": 1361,
+      "overhead_pct": 0.0,
+      "n_partitions": 13,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1361,
+      "config": "data/raw/artifacts/mrgoonie__vidcap-mcp-server/.claude/agents/docs-manager.md"
+    },
+    {
+      "baseline_tokens": 2414,
+      "typedec_tokens": 2414,
+      "overhead_pct": 0.0,
+      "n_partitions": 32,
+      "n_constraints": 4,
+      "n_global_constraints": 0,
+      "total_tokens": 2414,
+      "config": "data/raw/artifacts/tonysantana1492__portfolio/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 4053,
+      "typedec_tokens": 4053,
+      "overhead_pct": 0.0,
+      "n_partitions": 56,
+      "n_constraints": 9,
+      "n_global_constraints": 0,
+      "total_tokens": 4053,
+      "config": "data/raw/artifacts/johannesfritz__autonomous-orchestration/.claude/agents/ux-researcher.md"
+    },
+    {
+      "baseline_tokens": 1409,
+      "typedec_tokens": 2432,
+      "overhead_pct": 72.6,
+      "n_partitions": 7,
+      "n_constraints": 12,
+      "n_global_constraints": 0,
+      "total_tokens": 1409,
+      "config": "data/raw/artifacts/mrdth__Asteroids---Neon-Shards/.claude/commands/BMad/agents/qa.md"
+    },
+    {
+      "baseline_tokens": 1478,
+      "typedec_tokens": 1478,
+      "overhead_pct": 0.0,
+      "n_partitions": 28,
+      "n_constraints": 4,
+      "n_global_constraints": 0,
+      "total_tokens": 1478,
+      "config": "data/raw/artifacts/gpt-cmdr__ras-commander/.claude/rules/python/static-classes.md"
+    },
+    {
+      "baseline_tokens": 1919,
+      "typedec_tokens": 1919,
+      "overhead_pct": 0.0,
+      "n_partitions": 24,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1919,
+      "config": "data/raw/artifacts/Stonelukas__Mouse-on-Numpad/.claude/skills/shopify/references/themes.md"
+    },
+    {
+      "baseline_tokens": 1278,
+      "typedec_tokens": 1409,
+      "overhead_pct": 10.25,
+      "n_partitions": 10,
+      "n_constraints": 5,
+      "n_global_constraints": 0,
+      "total_tokens": 1278,
+      "config": "data/raw/artifacts/LukeRenton__explore-claude-code/.claude/skills/build-agent/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1590,
+      "typedec_tokens": 1590,
+      "overhead_pct": 0.0,
+      "n_partitions": 17,
+      "n_constraints": 6,
+      "n_global_constraints": 0,
+      "total_tokens": 1590,
+      "config": "data/raw/artifacts/datasciencemonkey__coding-agents-databricks-apps/.claude/skills/databricks-metric-views/yaml-reference.md"
+    },
+    {
+      "baseline_tokens": 2049,
+      "typedec_tokens": 2049,
+      "overhead_pct": 0.0,
+      "n_partitions": 13,
+      "n_constraints": 5,
+      "n_global_constraints": 0,
+      "total_tokens": 2049,
+      "config": "data/raw/artifacts/lyh970817__nf-gwas-new/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 4759,
+      "typedec_tokens": 4759,
+      "overhead_pct": 0.0,
+      "n_partitions": 39,
+      "n_constraints": 7,
+      "n_global_constraints": 0,
+      "total_tokens": 4759,
+      "config": "data/raw/artifacts/HyperionWave-AI__hyper/.claude/agents/infrastructure-automation-specialist.md"
+    },
+    {
+      "baseline_tokens": 2010,
+      "typedec_tokens": 2010,
+      "overhead_pct": 0.0,
+      "n_partitions": 24,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 2010,
+      "config": "data/raw/artifacts/ArvinH16__yc_hackathon/.claude/commands/validate-docs.md"
+    },
+    {
+      "baseline_tokens": 3997,
+      "typedec_tokens": 4451,
+      "overhead_pct": 11.36,
+      "n_partitions": 17,
+      "n_constraints": 16,
+      "n_global_constraints": 0,
+      "total_tokens": 3997,
+      "config": "data/raw/artifacts/ismetkarakus__coziyoo-v2/.claude/agents/gsd-executor.md"
+    },
+    {
+      "baseline_tokens": 5022,
+      "typedec_tokens": 5022,
+      "overhead_pct": 0.0,
+      "n_partitions": 22,
+      "n_constraints": 7,
+      "n_global_constraints": 0,
+      "total_tokens": 5022,
+      "config": "data/raw/artifacts/DuveSalo__app/.claude/skills/nodejs-backend-patterns/SKILL.md"
+    },
+    {
+      "baseline_tokens": 3981,
+      "typedec_tokens": 3981,
+      "overhead_pct": 0.0,
+      "n_partitions": 48,
+      "n_constraints": 30,
+      "n_global_constraints": 0,
+      "total_tokens": 3981,
+      "config": "data/raw/artifacts/rafaself__cpp-wasm.simple-cad/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 1569,
+      "typedec_tokens": 1569,
+      "overhead_pct": 0.0,
+      "n_partitions": 12,
+      "n_constraints": 8,
+      "n_global_constraints": 0,
+      "total_tokens": 1569,
+      "config": "data/raw/artifacts/rudironsoni__rulesync-dotnet/.claude/skills/dotnet-cli-architecture/references/detailed-examples.md"
+    },
+    {
+      "baseline_tokens": 2483,
+      "typedec_tokens": 2483,
+      "overhead_pct": 0.0,
+      "n_partitions": 21,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 2483,
+      "config": "data/raw/artifacts/TooTallNate__nx.js/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 12801,
+      "typedec_tokens": 12801,
+      "overhead_pct": 0.0,
+      "n_partitions": 57,
+      "n_constraints": 25,
+      "n_global_constraints": 0,
+      "total_tokens": 12801,
+      "config": "data/raw/artifacts/demostheneslld__njclement-nextjs/.claude/skills/vercel-react-best-practices/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 1695,
+      "typedec_tokens": 1695,
+      "overhead_pct": 0.0,
+      "n_partitions": 12,
+      "n_constraints": 8,
+      "n_global_constraints": 0,
+      "total_tokens": 1695,
+      "config": "data/raw/artifacts/timelessco__better-forms/.claude/skills/adding-form-field-types/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1681,
+      "typedec_tokens": 1681,
+      "overhead_pct": 0.0,
+      "n_partitions": 53,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 1681,
+      "config": "data/raw/artifacts/Gomez12__GTINFinder/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 3011,
+      "typedec_tokens": 3011,
+      "overhead_pct": 0.0,
+      "n_partitions": 32,
+      "n_constraints": 5,
+      "n_global_constraints": 0,
+      "total_tokens": 3011,
+      "config": "data/raw/artifacts/mrlilholt__dreamagency/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 3186,
+      "typedec_tokens": 3186,
+      "overhead_pct": 0.0,
+      "n_partitions": 22,
+      "n_constraints": 9,
+      "n_global_constraints": 0,
+      "total_tokens": 3186,
+      "config": "data/raw/artifacts/Jamie-BitFlight__claude_skills/.claude/backlog/p1-implement-feature-orchestrator-bypasses-start-task-hooks-whe.md"
+    },
+    {
+      "baseline_tokens": 1540,
+      "typedec_tokens": 1540,
+      "overhead_pct": 0.0,
+      "n_partitions": 13,
+      "n_constraints": 7,
+      "n_global_constraints": 0,
+      "total_tokens": 1540,
+      "config": "data/raw/artifacts/lizTheDeveloper__ai_game_theory_simulation/.claude/coordination-brief.md"
+    },
+    {
+      "baseline_tokens": 2035,
+      "typedec_tokens": 2035,
+      "overhead_pct": 0.0,
+      "n_partitions": 11,
+      "n_constraints": 4,
+      "n_global_constraints": 0,
+      "total_tokens": 2035,
+      "config": "data/raw/artifacts/sukemaru-injp__emotion-snap/CLAUDE.md"
+    },
+    {
+      "baseline_tokens": 2960,
+      "typedec_tokens": 2960,
+      "overhead_pct": 0.0,
+      "n_partitions": 37,
+      "n_constraints": 10,
+      "n_global_constraints": 0,
+      "total_tokens": 2960,
+      "config": "data/raw/artifacts/maslennikov-ig__BuhBot/.claude/skills/rollback-changes/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1459,
+      "typedec_tokens": 1459,
+      "overhead_pct": 0.0,
+      "n_partitions": 11,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1459,
+      "config": "data/raw/artifacts/daeha76__RianFriends/.claude/rules/security-dotnet.md"
+    },
+    {
+      "baseline_tokens": 1537,
+      "typedec_tokens": 1537,
+      "overhead_pct": 0.0,
+      "n_partitions": 32,
+      "n_constraints": 16,
+      "n_global_constraints": 0,
+      "total_tokens": 1537,
+      "config": "data/raw/artifacts/NicktheQuickFTW__FlexTime/.claude/commands/BMad/tasks/risk-profile.md"
+    },
+    {
+      "baseline_tokens": 9929,
+      "typedec_tokens": 9929,
+      "overhead_pct": 0.0,
+      "n_partitions": 75,
+      "n_constraints": 19,
+      "n_global_constraints": 0,
+      "total_tokens": 9929,
+      "config": "data/raw/artifacts/SiliconEinstein__Gaia/.claude/skills/writing-skills/anthropic-best-practices.md"
+    },
+    {
+      "baseline_tokens": 1483,
+      "typedec_tokens": 1483,
+      "overhead_pct": 0.0,
+      "n_partitions": 29,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1483,
+      "config": "data/raw/artifacts/dougsimpsoncodes__MyAILandlord/.claude/agents/debugging-specialist.md"
+    },
+    {
+      "baseline_tokens": 601,
+      "typedec_tokens": 601,
+      "overhead_pct": 0.0,
+      "n_partitions": 6,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 601,
+      "config": "data/raw/artifacts/wootzapp__docusaurus-www/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 1224,
+      "typedec_tokens": 1224,
+      "overhead_pct": 0.0,
+      "n_partitions": 25,
+      "n_constraints": 8,
+      "n_global_constraints": 0,
+      "total_tokens": 1224,
+      "config": "data/raw/artifacts/benbrastmckie__ProofChecker/.claude/context/core/architecture/component-checklist.md"
+    },
+    {
+      "baseline_tokens": 1852,
+      "typedec_tokens": 1852,
+      "overhead_pct": 0.0,
+      "n_partitions": 30,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1852,
+      "config": "data/raw/artifacts/yassbaat__Windows_dual_apps/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 2601,
+      "typedec_tokens": 2633,
+      "overhead_pct": 1.23,
+      "n_partitions": 31,
+      "n_constraints": 6,
+      "n_global_constraints": 0,
+      "total_tokens": 2601,
+      "config": "data/raw/artifacts/0xHoneyJar__loa-beauvoir/.claude/protocols/synthesis-checkpoint.md"
+    },
+    {
+      "baseline_tokens": 1799,
+      "typedec_tokens": 1799,
+      "overhead_pct": 0.0,
+      "n_partitions": 27,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 1799,
+      "config": "data/raw/artifacts/bioepic-data__ecosim-co-scientist/.claude/skills/era5-download/SKILL.md"
+    },
+    {
+      "baseline_tokens": 2228,
+      "typedec_tokens": 2228,
+      "overhead_pct": 0.0,
+      "n_partitions": 15,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 2228,
+      "config": "data/raw/artifacts/nuri428__patent_board_full/.claude/agents/frontend-expert.md"
+    },
+    {
+      "baseline_tokens": 1473,
+      "typedec_tokens": 1473,
+      "overhead_pct": 0.0,
+      "n_partitions": 23,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1473,
+      "config": "data/raw/artifacts/ivangrynenko__cursorrules/CLAUDE.md"
+    },
+    {
+      "baseline_tokens": 1770,
+      "typedec_tokens": 1770,
+      "overhead_pct": 0.0,
+      "n_partitions": 33,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 1770,
+      "config": "data/raw/artifacts/kumaran-is__claude-code-onboarding/.claude/skills/voice-ai-engine-development/reference/common-pitfalls.md"
+    },
+    {
+      "baseline_tokens": 1494,
+      "typedec_tokens": 1494,
+      "overhead_pct": 0.0,
+      "n_partitions": 32,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 1494,
+      "config": "data/raw/artifacts/okeefeco__pyeye-mcp/.claude/agents/README-SELF-IMPROVEMENT.md"
+    },
+    {
+      "baseline_tokens": 3394,
+      "typedec_tokens": 3394,
+      "overhead_pct": 0.0,
+      "n_partitions": 22,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 3394,
+      "config": "data/raw/artifacts/phranck__TUIkit/.claude/plans/done/2026-02-10-bundle-resource-loading.md"
+    },
+    {
+      "baseline_tokens": 5169,
+      "typedec_tokens": 5190,
+      "overhead_pct": 0.41,
+      "n_partitions": 14,
+      "n_constraints": 5,
+      "n_global_constraints": 0,
+      "total_tokens": 5169,
+      "config": "data/raw/artifacts/weunica__payboxCLI-App/.claude/skills/wix-cli-dashboard-page/references/DASHBOARD_API.md"
+    },
+    {
+      "baseline_tokens": 1086,
+      "typedec_tokens": 2494,
+      "overhead_pct": 129.65,
+      "n_partitions": 23,
+      "n_constraints": 5,
+      "n_global_constraints": 4,
+      "total_tokens": 1086,
+      "config": "data/raw/artifacts/budgie-at__budgie/.claude/agents/analyze.md"
+    },
+    {
+      "baseline_tokens": 2555,
+      "typedec_tokens": 2555,
+      "overhead_pct": 0.0,
+      "n_partitions": 20,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 2555,
+      "config": "data/raw/artifacts/mindless__claude-app-template/.claude/skills/expertise/iphone-apps/references/security.md"
+    },
+    {
+      "baseline_tokens": 751,
+      "typedec_tokens": 751,
+      "overhead_pct": 0.0,
+      "n_partitions": 6,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 751,
+      "config": "data/raw/artifacts/jordolang__Zanesville.Store/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 5351,
+      "typedec_tokens": 5437,
+      "overhead_pct": 1.61,
+      "n_partitions": 17,
+      "n_constraints": 9,
+      "n_global_constraints": 0,
+      "total_tokens": 5351,
+      "config": "data/raw/artifacts/wolvesfield__CIPHER-MCP/.claude/agents/analyst.md"
+    },
+    {
+      "baseline_tokens": 1973,
+      "typedec_tokens": 1973,
+      "overhead_pct": 0.0,
+      "n_partitions": 34,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 1973,
+      "config": "data/raw/artifacts/Stonelukas__Mouse-on-Numpad/.claude/skills/better-auth/references/advanced-features.md"
+    },
+    {
+      "baseline_tokens": 2066,
+      "typedec_tokens": 2066,
+      "overhead_pct": 0.0,
+      "n_partitions": 28,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 2066,
+      "config": "data/raw/artifacts/Prorise-cool__Claude-Code-Multi-Agent/.claude/skills/backend-specialist/references/cursor_rules_graphql.md"
+    },
+    {
+      "baseline_tokens": 1496,
+      "typedec_tokens": 1496,
+      "overhead_pct": 0.0,
+      "n_partitions": 15,
+      "n_constraints": 9,
+      "n_global_constraints": 0,
+      "total_tokens": 1496,
+      "config": "data/raw/artifacts/thebobhuff__Astromech_Agent/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 1066,
+      "typedec_tokens": 1066,
+      "overhead_pct": 0.0,
+      "n_partitions": 9,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 1066,
+      "config": "data/raw/artifacts/hyperpix__chatwoot/CLAUDE.md"
+    },
+    {
+      "baseline_tokens": 1070,
+      "typedec_tokens": 1070,
+      "overhead_pct": 0.0,
+      "n_partitions": 13,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1070,
+      "config": "data/raw/artifacts/rysweet__AzureHayMaker/.claude/skills/philosopher-analyst/QUICK_REFERENCE.md"
+    },
+    {
+      "baseline_tokens": 1312,
+      "typedec_tokens": 1346,
+      "overhead_pct": 2.59,
+      "n_partitions": 10,
+      "n_constraints": 11,
+      "n_global_constraints": 0,
+      "total_tokens": 1312,
+      "config": "data/raw/artifacts/jimador__arc-mem/.claude/skills/openspec-roadmap/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1364,
+      "typedec_tokens": 1450,
+      "overhead_pct": 6.3,
+      "n_partitions": 20,
+      "n_constraints": 15,
+      "n_global_constraints": 0,
+      "total_tokens": 1364,
+      "config": "data/raw/artifacts/johannesfritz__autonomous-orchestration/.claude/protocols/tpm-completion-checklist.md"
+    },
+    {
+      "baseline_tokens": 6164,
+      "typedec_tokens": 6164,
+      "overhead_pct": 0.0,
+      "n_partitions": 30,
+      "n_constraints": 6,
+      "n_global_constraints": 0,
+      "total_tokens": 6164,
+      "config": "data/raw/artifacts/piotroq__alubram-gmbh-wordpress/.github/instructions/ai-prompt-engineering-safety-best-practices.instructions.md"
+    },
+    {
+      "baseline_tokens": 2062,
+      "typedec_tokens": 2062,
+      "overhead_pct": 0.0,
+      "n_partitions": 23,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 2062,
+      "config": "data/raw/artifacts/EarthmanWeb__claude-flow-plugin/.claude/skills/v3-swarm-coordination/SKILL.md"
+    },
+    {
+      "baseline_tokens": 2012,
+      "typedec_tokens": 2012,
+      "overhead_pct": 0.0,
+      "n_partitions": 24,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 2012,
+      "config": "data/raw/artifacts/duonglx__chanmayfoods/.claude/skills/backend-development/references/backend-testing.md"
+    },
+    {
+      "baseline_tokens": 4233,
+      "typedec_tokens": 4574,
+      "overhead_pct": 8.06,
+      "n_partitions": 16,
+      "n_constraints": 18,
+      "n_global_constraints": 0,
+      "total_tokens": 4233,
+      "config": "data/raw/artifacts/Explorer1092__openclaw-zh/CLAUDE.md"
+    },
+    {
+      "baseline_tokens": 3446,
+      "typedec_tokens": 3446,
+      "overhead_pct": 0.0,
+      "n_partitions": 21,
+      "n_constraints": 6,
+      "n_global_constraints": 0,
+      "total_tokens": 3446,
+      "config": "data/raw/artifacts/BitYoungjae__ChalKak/.claude/skills/chalkak-release/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1394,
+      "typedec_tokens": 1394,
+      "overhead_pct": 0.0,
+      "n_partitions": 28,
+      "n_constraints": 10,
+      "n_global_constraints": 0,
+      "total_tokens": 1394,
+      "config": "data/raw/artifacts/tidemann__st44-home/.claude/skills/frontend/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1841,
+      "typedec_tokens": 1865,
+      "overhead_pct": 1.3,
+      "n_partitions": 13,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 1841,
+      "config": "data/raw/artifacts/dennislee928__Ethic-Latex/.claude/skills/tanstack-table/references/server-side-patterns.md"
+    },
+    {
+      "baseline_tokens": 4177,
+      "typedec_tokens": 4903,
+      "overhead_pct": 17.38,
+      "n_partitions": 34,
+      "n_constraints": 12,
+      "n_global_constraints": 1,
+      "total_tokens": 4177,
+      "config": "data/raw/artifacts/hoanghd218__landing-page-ai-kientruc-a-Ninh/.claude/skills/document-skills/pptx/html2pptx.md"
+    },
+    {
+      "baseline_tokens": 1769,
+      "typedec_tokens": 1769,
+      "overhead_pct": 0.0,
+      "n_partitions": 31,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 1769,
+      "config": "data/raw/artifacts/Balkonsen__HA_AI_Gen_Workflow/.claude/skills/update-llms/SKILL.md"
+    },
+    {
+      "baseline_tokens": 2013,
+      "typedec_tokens": 2013,
+      "overhead_pct": 0.0,
+      "n_partitions": 27,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 2013,
+      "config": "data/raw/artifacts/wildcard__caro/.claude/recommendations/telemetry-integration-guide.md"
+    },
+    {
+      "baseline_tokens": 3955,
+      "typedec_tokens": 3955,
+      "overhead_pct": 0.0,
+      "n_partitions": 41,
+      "n_constraints": 5,
+      "n_global_constraints": 0,
+      "total_tokens": 3955,
+      "config": "data/raw/artifacts/thunderbird-esq__stylesnprofiles/.claude/commands/blue-green-deployment.md"
+    },
+    {
+      "baseline_tokens": 2213,
+      "typedec_tokens": 2271,
+      "overhead_pct": 2.62,
+      "n_partitions": 25,
+      "n_constraints": 11,
+      "n_global_constraints": 0,
+      "total_tokens": 2213,
+      "config": "data/raw/artifacts/refined-prun__refined-prun/.claude/skills/review-pr/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1994,
+      "typedec_tokens": 2716,
+      "overhead_pct": 36.21,
+      "n_partitions": 39,
+      "n_constraints": 10,
+      "n_global_constraints": 1,
+      "total_tokens": 1994,
+      "config": "data/raw/artifacts/LopeWale__dev_ignition/.claude/commands/dev/incremental-feature-build.md"
+    },
+    {
+      "baseline_tokens": 2210,
+      "typedec_tokens": 2210,
+      "overhead_pct": 0.0,
+      "n_partitions": 26,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 2210,
+      "config": "data/raw/artifacts/EasyCorp__EasyAdminBundle/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 829,
+      "typedec_tokens": 942,
+      "overhead_pct": 13.63,
+      "n_partitions": 9,
+      "n_constraints": 8,
+      "n_global_constraints": 0,
+      "total_tokens": 829,
+      "config": "data/raw/artifacts/BytedotGit__Bytewar/.github/instructions/testing.instructions.md"
+    },
+    {
+      "baseline_tokens": 2005,
+      "typedec_tokens": 2005,
+      "overhead_pct": 0.0,
+      "n_partitions": 22,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 2005,
+      "config": "data/raw/artifacts/LucaDeLeo__ASTN/.claude/skills/auth-setup/SKILL.md"
+    },
+    {
+      "baseline_tokens": 2206,
+      "typedec_tokens": 2610,
+      "overhead_pct": 18.31,
+      "n_partitions": 18,
+      "n_constraints": 15,
+      "n_global_constraints": 0,
+      "total_tokens": 2206,
+      "config": "data/raw/artifacts/microsoft__vscode/.github/copilot-instructions.md"
+    },
+    {
+      "baseline_tokens": 1025,
+      "typedec_tokens": 1510,
+      "overhead_pct": 47.32,
+      "n_partitions": 6,
+      "n_constraints": 4,
+      "n_global_constraints": 0,
+      "total_tokens": 1025,
+      "config": "data/raw/artifacts/pablo-albaladejo__kaiord/.claude/plugins/frontend-design/skills/frontend-design/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1281,
+      "typedec_tokens": 2034,
+      "overhead_pct": 58.78,
+      "n_partitions": 6,
+      "n_constraints": 7,
+      "n_global_constraints": 0,
+      "total_tokens": 1281,
+      "config": "data/raw/artifacts/refactory-lang__typescript-to-rust/.claude/commands/speckit.constitution.md"
+    },
+    {
+      "baseline_tokens": 1379,
+      "typedec_tokens": 1673,
+      "overhead_pct": 21.32,
+      "n_partitions": 11,
+      "n_constraints": 20,
+      "n_global_constraints": 0,
+      "total_tokens": 1379,
+      "config": "data/raw/artifacts/santosomar__AI-agents-for-cybersecurity/.github/instructions/codeguard-0-iac-security.instructions.md"
+    },
+    {
+      "baseline_tokens": 3171,
+      "typedec_tokens": 3171,
+      "overhead_pct": 0.0,
+      "n_partitions": 36,
+      "n_constraints": 12,
+      "n_global_constraints": 0,
+      "total_tokens": 3171,
+      "config": "data/raw/artifacts/styleframe-dev__styleframe/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 2087,
+      "typedec_tokens": 2573,
+      "overhead_pct": 23.29,
+      "n_partitions": 10,
+      "n_constraints": 14,
+      "n_global_constraints": 3,
+      "total_tokens": 2087,
+      "config": "data/raw/artifacts/hotriluan__alkana_kpi/.claude/commands-archived/code.md"
+    },
+    {
+      "baseline_tokens": 3050,
+      "typedec_tokens": 3050,
+      "overhead_pct": 0.0,
+      "n_partitions": 39,
+      "n_constraints": 5,
+      "n_global_constraints": 0,
+      "total_tokens": 3050,
+      "config": "data/raw/artifacts/michaelversus__SwiftFindRefs/.claude/skills/swift-concurrency/references/actors.md"
+    },
+    {
+      "baseline_tokens": 1678,
+      "typedec_tokens": 1678,
+      "overhead_pct": 0.0,
+      "n_partitions": 25,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 1678,
+      "config": "data/raw/artifacts/HeadySystems__Heady-Main/.windsurf/workflows/headylens-zero-defect-protocol.md"
+    },
+    {
+      "baseline_tokens": 2174,
+      "typedec_tokens": 2548,
+      "overhead_pct": 17.2,
+      "n_partitions": 23,
+      "n_constraints": 6,
+      "n_global_constraints": 1,
+      "total_tokens": 2174,
+      "config": "data/raw/artifacts/MyIndustriesLLC__Addicted-Lifestyle-Brands/CLAUDE.md"
+    },
+    {
+      "baseline_tokens": 1765,
+      "typedec_tokens": 1765,
+      "overhead_pct": 0.0,
+      "n_partitions": 15,
+      "n_constraints": 4,
+      "n_global_constraints": 0,
+      "total_tokens": 1765,
+      "config": "data/raw/artifacts/khalilKhasseb__qard/.claude/agents/auth-agent.md"
+    },
+    {
+      "baseline_tokens": 2331,
+      "typedec_tokens": 3915,
+      "overhead_pct": 67.95,
+      "n_partitions": 19,
+      "n_constraints": 2,
+      "n_global_constraints": 1,
+      "total_tokens": 2331,
+      "config": "data/raw/artifacts/gokdeniz-cakir__claudeOS/CLAUDE.md"
+    },
+    {
+      "baseline_tokens": 1546,
+      "typedec_tokens": 1546,
+      "overhead_pct": 0.0,
+      "n_partitions": 19,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 1546,
+      "config": "data/raw/artifacts/ramirosales52__clientes-app/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 2069,
+      "typedec_tokens": 2069,
+      "overhead_pct": 0.0,
+      "n_partitions": 18,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 2069,
+      "config": "data/raw/artifacts/yarang__chatbot_ai_assistant_v2/.claude/skills/moai-platform-firebase-auth/reference.md"
+    },
+    {
+      "baseline_tokens": 2648,
+      "typedec_tokens": 2648,
+      "overhead_pct": 0.0,
+      "n_partitions": 20,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 2648,
+      "config": "data/raw/artifacts/tatimblin__sonos-sdk/.claude/skills/implement-service-sdk/references/property-handle-patterns.md"
+    },
+    {
+      "baseline_tokens": 1728,
+      "typedec_tokens": 3084,
+      "overhead_pct": 78.47,
+      "n_partitions": 8,
+      "n_constraints": 22,
+      "n_global_constraints": 0,
+      "total_tokens": 1728,
+      "config": "data/raw/artifacts/lprior-repo__centralized-docs/CLAUDE.md"
+    },
+    {
+      "baseline_tokens": 2429,
+      "typedec_tokens": 2429,
+      "overhead_pct": 0.0,
+      "n_partitions": 44,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 2429,
+      "config": "data/raw/artifacts/pr-pm__prpm/.claude/skills/creating-cursor-commands/SKILL.md"
+    },
+    {
+      "baseline_tokens": 2958,
+      "typedec_tokens": 2958,
+      "overhead_pct": 0.0,
+      "n_partitions": 39,
+      "n_constraints": 5,
+      "n_global_constraints": 0,
+      "total_tokens": 2958,
+      "config": "data/raw/artifacts/goencoder__iloppis-app/.github/copilot-instructions.md"
+    },
+    {
+      "baseline_tokens": 1325,
+      "typedec_tokens": 1325,
+      "overhead_pct": 0.0,
+      "n_partitions": 27,
+      "n_constraints": 5,
+      "n_global_constraints": 0,
+      "total_tokens": 1325,
+      "config": "data/raw/artifacts/tbrandenburg__made/.claude/PRPs/issues/completed/investigation-codex-yaml-frontmatter.md"
+    },
+    {
+      "baseline_tokens": 1834,
+      "typedec_tokens": 1834,
+      "overhead_pct": 0.0,
+      "n_partitions": 39,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1834,
+      "config": "data/raw/artifacts/rysweet__RustyClawd/.claude/skills/context-management/examples/rehydration_levels.md"
+    },
+    {
+      "baseline_tokens": 1286,
+      "typedec_tokens": 1508,
+      "overhead_pct": 17.26,
+      "n_partitions": 8,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 1286,
+      "config": "data/raw/artifacts/rolivencia__sistemas-de-gestion-2025/.claude/references/guiding-principles.md"
+    },
+    {
+      "baseline_tokens": 2481,
+      "typedec_tokens": 2481,
+      "overhead_pct": 0.0,
+      "n_partitions": 17,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 2481,
+      "config": "data/raw/artifacts/rysweet__amplihack/.claude/templates/diagrams/COMPONENT_RELATIONSHIPS.md"
+    },
+    {
+      "baseline_tokens": 1210,
+      "typedec_tokens": 1210,
+      "overhead_pct": 0.0,
+      "n_partitions": 12,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1210,
+      "config": "data/raw/artifacts/kyldvs__setup/.claude/skills/create-agent-skills/SKILL.md"
+    },
+    {
+      "baseline_tokens": 1111,
+      "typedec_tokens": 1111,
+      "overhead_pct": 0.0,
+      "n_partitions": 12,
+      "n_constraints": 3,
+      "n_global_constraints": 0,
+      "total_tokens": 1111,
+      "config": "data/raw/artifacts/zeyxx__CYNIC/.claude/commands/cynic-burn.md"
+    },
+    {
+      "baseline_tokens": 1278,
+      "typedec_tokens": 1278,
+      "overhead_pct": 0.0,
+      "n_partitions": 18,
+      "n_constraints": 1,
+      "n_global_constraints": 0,
+      "total_tokens": 1278,
+      "config": "data/raw/artifacts/oimiragieo__agent-studio/.claude/skills/project-analyzer/references/route-patterns.md"
+    },
+    {
+      "baseline_tokens": 3136,
+      "typedec_tokens": 3136,
+      "overhead_pct": 0.0,
+      "n_partitions": 44,
+      "n_constraints": 19,
+      "n_global_constraints": 0,
+      "total_tokens": 3136,
+      "config": "data/raw/artifacts/arsusbravo__amyshouse/AGENTS.md"
+    },
+    {
+      "baseline_tokens": 2569,
+      "typedec_tokens": 2569,
+      "overhead_pct": 0.0,
+      "n_partitions": 19,
+      "n_constraints": 8,
+      "n_global_constraints": 0,
+      "total_tokens": 2569,
+      "config": "data/raw/artifacts/karstenheld3__SharePoint-GPT-Middleware/.windsurf/workflows/verify.md"
+    },
+    {
+      "baseline_tokens": 2439,
+      "typedec_tokens": 2439,
+      "overhead_pct": 0.0,
+      "n_partitions": 44,
+      "n_constraints": 2,
+      "n_global_constraints": 0,
+      "total_tokens": 2439,
+      "config": "data/raw/artifacts/BlackBeltTechnology__judo-meta-psm/.claude/skills/openspec-onboard/SKILL.md"
+    }
+  ]
+}

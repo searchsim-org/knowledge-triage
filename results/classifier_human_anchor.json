@@ -1,0 +1,13 @@
+{
+  "name": "v4_classifier_human_anchor_audit",
+  "n": 200,
+  "judge_a": "gpt-5.4-mini (paper reference)",
+  "judge_b": "claude-opus-4-7 (independent human-style)",
+  "kappa_5class": 0.4515,
+  "agreement_5class": 0.63,
+  "constraint_binary_kappa": 0.7925,
+  "gpt_recall_vs_claude_ref": {
+    "constraint": 0.8846,
+    "procedural": 0.5446
+  }
+}

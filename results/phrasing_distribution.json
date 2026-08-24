@@ -1,0 +1,4185 @@
+{
+  "name": "v4_phrasing_distribution",
+  "openFDA": {
+    "n": 564,
+    "imperative_pct": 22.5,
+    "declarative_pct": 49.8,
+    "conditional_pct": 6.4,
+    "passive_pct": 21.3,
+    "other_pct": 0.0
+  },
+  "LegalBench": {
+    "n": 36,
+    "imperative_pct": 22.2,
+    "declarative_pct": 61.1,
+    "conditional_pct": 0.0,
+    "passive_pct": 16.7,
+    "other_pct": 0.0
+  },
+  "per_sentence": [
+    {
+      "source": "openFDA",
+      "drug": "warfarin",
+      "field": "boxed_warning",
+      "text": "WARNING: BLEEDING RISK Warfarin sodium can cause major or fatal bleeding [see Warnings and Precautions ( 5.1 )] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "warfarin",
+      "field": "boxed_warning",
+      "text": "Perform regular monitoring of INR in all treated patients [see Dosage and Administration ( 2.1 )] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "warfarin",
+      "field": "boxed_warning",
+      "text": "Drugs, dietary changes, and other factors affect INR levels achieved with warfarin sodium therapy [see Drug Interactions ( 7 )] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "warfarin",
+      "field": "boxed_warning",
+      "text": "Instruct patients about prevention measures to minimize risk of bleeding and to report signs and symptoms of bleeding [see Patient Counseling Information ( 17 )] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "warfarin",
+      "field": "boxed_warning",
+      "text": "WARNING: BLEEDING RISK See full prescribing information for complete boxed warning.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "warfarin",
+      "field": "boxed_warning",
+      "text": "Warfarin sodium can cause major or fatal bleeding.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "warfarin",
+      "field": "contraindications",
+      "text": "Warfarin sodium can cause fetal harm when administered to a pregnant woman.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "warfarin",
+      "field": "contraindications",
+      "text": "Warfarin sodium exposure during pregnancy causes a recognized pattern of major congenital malformations (warfarin embryopathy and fetotoxicity), fatal fetal hemorrhage, and an increased risk of spontaneous abortion and fetal mortality.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "warfarin",
+      "field": "contraindications",
+      "text": "If warfarin sodium is used during pregnancy or if the patient becomes pregnant while taking this drug, the patient should be apprised of the potential hazard to a fetus [see Use in Specific Populations ( 8.1 )] .",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "warfarin",
+      "field": "boxed_warning",
+      "text": "WARNING: BLEEDING RISK Warfarin Sodium can cause major or fatal bleeding [see Warnings and Precautions (5.1) ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "warfarin",
+      "field": "boxed_warning",
+      "text": "Perform regular monitoring of INR in all treated patients [see Dosage and Administration (2.1) ].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "warfarin",
+      "field": "boxed_warning",
+      "text": "Drugs, dietary changes, and other factors affect INR levels achieved with Warfarin Sodium therapy [see Drug Interactions (7) ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "warfarin",
+      "field": "boxed_warning",
+      "text": "Instruct patients about prevention measures to minimize risk of bleeding and to report signs and symptoms of bleeding [see Patient Counseling Information (17) ].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "warfarin",
+      "field": "boxed_warning",
+      "text": "Warfarin Sodium can cause major or fatal bleeding.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "warfarin",
+      "field": "contraindications",
+      "text": "JANTOVEN can cause fetal harm when administered to a pregnant woman.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "warfarin",
+      "field": "contraindications",
+      "text": "JANTOVEN exposure during pregnancy causes a recognized pattern of major congenital malformations (warfarin embryopathy and fetotoxicity), fatal fetal hemorrhage, and an increased risk of spontaneous abortion and fetal mortality.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "warfarin",
+      "field": "contraindications",
+      "text": "If JANTOVEN is used during pregnancy or if the patient becomes pregnant while taking this drug, the patient should be apprised of the potential hazard to a fetus [see Use in Specific Populations (8.1) ].",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "boxed_warning",
+      "text": "WARNING: PULMONARY, HEPATIC and CARDIAC TOXICITY Pacerone is intended for use only in patients with the indicated life-threatening arrhythmias because its use is accompanied by substantial toxicity [see Indications and Usage (1) ] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "boxed_warning",
+      "text": "Pacerone can cause pulmonary toxicity (hypersensitivity pneumonitis or interstitial/alveolar pneumonitis) that has resulted in clinically manifest disease at rates as high as 17% in some series of patients.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "boxed_warning",
+      "text": "Pulmonary toxicity has been fatal about 10% of the time .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "boxed_warning",
+      "text": "Obtain a baseline chest X-ray and pulmonary-function tests, including diffusion capacity, when Pacerone therapy is initiated.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "boxed_warning",
+      "text": "Repeat history, physical exam, and chest X-ray every 3 to 6 months [see Warnings and Precautions 5.2) ] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "boxed_warning",
+      "text": "Pacerone can cause hepatoxicity, which can be fatal.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "boxed_warning",
+      "text": "Obtain baseline and periodic liver transaminases and discontinue or reduce dose if the increase exceeds three times normal, or doubles in a patient with an elevated baseline.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "boxed_warning",
+      "text": "Discontinue Pacerone if the patient experiences signs or symptoms of clinical liver injury [see Warnings and Precautions (5.3) ] .",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "boxed_warning",
+      "text": "Pacerone can exacerbate arrhythmias.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "boxed_warning",
+      "text": "Initiate amiodarone hydrochloride in a clinical setting where continuous electrocardiograms and cardiac resuscitation are available [see Warnings and Precautions (5.4) ] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "boxed_warning",
+      "text": "WARNING: PULMONARY, HEPATIC, and CARDIAC TOXICITY See full prescribing information for complete boxed warning.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "boxed_warning",
+      "text": "Reserve Pacerone for patients with the indicated life-threatening arrhythmias because its use is accompanied by substantial toxicity, some also life-threatening.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "boxed_warning",
+      "text": "Utilize alternative agents first.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "boxed_warning",
+      "text": "Initiate under hospital or specialist supervision.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Cardiogenic shock.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "contraindications",
+      "text": "Sick sinus syndrome, second- or third-degree atrioventricular block, bradycardia leading to syncope without a functioning pacemaker.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "contraindications",
+      "text": "Known hypersensitivity to the drug or to any of its components, including iodine.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "contraindications",
+      "text": "Pacerone is contraindicated in patients with ( 4 ): Cardiogenic shock.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "contraindications",
+      "text": "Sick sinus syndrome, second- or third-degree AV block, bradycardia leading to syncope without a functioning pacemaker.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "contraindications",
+      "text": "Known hypersensitivity to the drug or any of its components.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Amiodarone is contraindicated in patients with: • Known hypersensitivity to any of the components of Amiodarone Hydrochloride Injection, USP, including iodine.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "contraindications",
+      "text": "4 Contraindications Amiodarone is contraindicated in patients with: Known hypersensitivity to any of the components of amiodarone, including iodine.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "contraindications",
+      "text": "Second- or third-degree atrio-ventricular (AV) block unless a functioning pacemaker is available.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "amiodarone",
+      "field": "contraindications",
+      "text": "Amiodarone is contraindicated in patients with (4): Known hypersensitivity to any of the components of amiodarone, including iodine Cardiogenic shock Marked sinus bradycardia Second- or third-degree atrio-ventricular (AV) block unless a functioning pacemaker is available.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "boxed_warning",
+      "text": "WARNINGS SERIOUS DERMATOLOGIC REACTIONS AND HLA-B*1502 ALLELE SERIOUS AND SOMETIMES FATAL DERMATOLOGIC REACTIONS, INCLUDING TOXIC EPIDERMAL NECROLYSIS (TEN) AND STEVENS-JOHNSON SYNDROME (SJS), HAVE BEEN REPORTED DURING TREATMENT WITH CARBAMAZEPINE.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "boxed_warning",
+      "text": "THESE REACTIONS ARE ESTIMATED TO OCCUR IN 1 TO 6 PER 10,000 NEW USERS IN COUNTRIES WITH MAINLY CAUCASIAN POPULATIONS, BUT THE RISK IN SOME ASIAN COUNTRIES IS ESTIMATED TO BE ABOUT 10 TIMES HIGHER.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "boxed_warning",
+      "text": "STUDIES IN PATIENTS OF CHINESE ANCESTRY HAVE FOUND A STRONG ASSOCIATION BETWEEN THE RISK OF DEVELOPING SJS/TEN AND THE PRESENCE OF HLA-B*1502, AN INHERITED ALLELIC VARIANT OF THE HLA-B GENE.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "boxed_warning",
+      "text": "HLA-B*1502 IS FOUND ALMOST EXCLUSIVELY IN PATIENTS WITH ANCESTRY ACROSS BROAD AREAS OF ASIA.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "boxed_warning",
+      "text": "PATIENTS WITH ANCESTRY IN GENETICALLY AT-RISK POPULATIONS SHOULD BE SCREENED FOR THE PRESENCE OF HLA-B*1502 PRIOR TO INITIATING TREATMENT WITH CARBAMAZEPINE.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "boxed_warning",
+      "text": "PATIENTS TESTING POSITIVE FOR THE ALLELE SHOULD NOT BE TREATED WITH CARBAMAZEPINE UNLESS THE BENEFIT CLEARLY OUTWEIGHS THE RISK (SEE WARNINGS AND PRECAUTIONS , LABORATORY TESTS).",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "boxed_warning",
+      "text": "APLASTIC ANEMIA AND AGRANULOCYTOSIS APLASTIC ANEMIA AND AGRANULOCYTOSIS HAVE BEEN REPORTED IN ASSOCIATION WITH THE USE OF CARBAMAZEPINE.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "boxed_warning",
+      "text": "DATA FROM A POPULATION-BASED CASE CONTROL STUDY DEMONSTRATE THAT THE RISK OF DEVELOPING THESE REACTIONS IS 5 TO 8 TIMES GREATER THAN IN THE GENERAL POPULATION.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "boxed_warning",
+      "text": "HOWEVER, THE OVERALL RISK OF THESE REACTIONS IN THE UNTREATED GENERAL POPULATION IS LOW, APPROXIMATELY SIX PATIENTS PER ONE MILLION POPULATION PER YEAR FOR AGRANULOCYTOSIS AND TWO PATIENTS PER ONE MILLION POPULATION PER YEAR FOR APLASTIC ANEMIA.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "boxed_warning",
+      "text": "ALTHOUGH REPORTS OF TRANSIENT OR PERSISTENT DECREASED PLATELET OR WHITE BLOOD CELL COUNTS ARE NOT UNCOMMON IN ASSOCIATION WITH THE USE OF CARBAMAZEPINE, DATA ARE NOT AVAILABLE TO ESTIMATE ACCURATELY THEIR INCIDENCE OR OUTCOME.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "boxed_warning",
+      "text": "HOWEVER, THE VAST MAJORITY OF THE CASES OF LEUKOPENIA HAVE NOT PROGRESSED TO THE MORE SERIOUS CONDITIONS OF APLASTIC ANEMIA OR AGRANULOCYTOSIS.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "boxed_warning",
+      "text": "BECAUSE OF THE VERY LOW INCIDENCE OF AGRANULOCYTOSIS AND APLASTIC ANEMIA, THE VAST MAJORITY OF MINOR HEMATOLOGIC CHANGES OBSERVED IN MONITORING OF PATIENTS ON CARBAMAZEPINE ARE UNLIKELY TO SIGNAL THE OCCURRENCE OF EITHER ABNORMALITY.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "boxed_warning",
+      "text": "NONETHELESS, COMPLETE PRETREATMENT HEMATOLOGICAL TESTING SHOULD BE OBTAINED AS A BASELINE.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "boxed_warning",
+      "text": "IF A PATIENT IN THE COURSE OF TREATMENT EXHIBITS LOW OR DECREASED WHITE BLOOD CELL OR PLATELET COUNTS, THE PATIENT SHOULD BE MONITORED CLOSELY.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "boxed_warning",
+      "text": "DISCONTINUATION OF THE DRUG SHOULD BE CONSIDERED IF ANY EVIDENCE OF SIGNIFICANT BONE MARROW DEPRESSION DEVELOPS.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "contraindications",
+      "text": "Likewise, on theoretical grounds its use with monoamine oxidase (MAO) inhibitors is not recommended.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "contraindications",
+      "text": "Before administration of carbamazepine, MAO inhibitors should be discontinued for a minimum of 14 days, or longer if the clinical situation permits.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "contraindications",
+      "text": "Coadministration of carbamazepine and nefazodone may result in insufficient plasma concentrations of nefazodone and its active metabolite to achieve a therapeutic effect.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "contraindications",
+      "text": "Coadministration of carbamazepine with nefazodone is contraindicated.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "boxed_warning",
+      "text": "PATIENTS TESTING POSITIVE FOR THE ALLELE SHOULD NOT BE TREATED WITH CARBAMAZEPINE UNLESS THE BENEFIT CLEARLY OUTWEIGHS THE RISK (SEE WARNINGS AND PRECAUTIONS, LABORATORY TESTS ).",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "boxed_warning",
+      "text": "WARNING SERIOUS DERMATOLOGIC REACTIONS AND HLA-B*1502 ALLELE SERIOUS AND SOMETIMES FATAL DERMATOLOGIC REACTIONS, INCLUDING TOXIC EPIDERMAL NECROLYSIS (TEN) AND STEVENS-JOHNSON SYNDROME (SJS), HAVE BEEN REPORTED DURING TREATMENT WITH CARBAMAZEPINE.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "boxed_warning",
+      "text": "PATIENTS WITH ANCESTRY IN GENETICALLY AT-RISK POPULATIONS SHOULD BE SCREENED FOR THE PRESENCE OF HLA-B*1502 PRIOR TO INITIATING TREATMENT WITH CARBAMAZEPINE EXTENDED-RELEASE CAPSULES.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "boxed_warning",
+      "text": "PATIENTS TESTING POSITIVE FOR THE ALLELE SHOULD NOT BE TREATED WITH CARBAMAZEPINE EXTENDED-RELEASE CAPSULES UNLESS THE BENEFIT CLEARLY OUTWEIGHS THE RISK ( SEE WARNINGS AND PRECAUTIONS/LABORATORY TESTS ).",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "boxed_warning",
+      "text": "DATA FROM A POPULATION-BASED CASE-CONTROL STUDY DEMONSTRATE THAT THE RISK OF DEVELOPING THESE REACTIONS IS 5 to 8 TIMES GREATER THAN IN THE GENERAL POPULATION.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "contraindications",
+      "text": "Likewise, on theoretical grounds its use with monoamine oxidase inhibitors is not recommended.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "carbamazepine",
+      "field": "contraindications",
+      "text": "Coadministration of carbamazepine is contraindicated with delavirdine due to the potential for loss of virologic response and possible resistance to delavirdine or to the class of non-nucleoside reverse transcriptase inhibitors.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Prior to initiating Clozapine ODT treatment, obtain baseline ANC(s).",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Clozapine ODT initiation is not recommended in patients with a baseline ANC less than 1500/µL (less than 1000/µL for those with Benign Ethnic Neutropenia (also known as Duffy-null associated neutrophil count)).",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "See recommendations for dosage modifications based on ANC levels during Clozapine ODT treatment [see Dosage and Administration (2.4 , 2.5) ] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Consider a hematology consultation before initiating Clozapine ODT or during Clozapine ODT treatment [see Warnings and Precautions (5.1) ] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Orthostatic Hypotension, Bradycardia, Syncope Orthostatic hypotension, bradycardia, syncope, and cardiac arrest have occurred with clozapine treatment.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "The risk is highest during the initial titration period, particularly with rapid dose escalation.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "These reactions can occur with the first dose, with doses as low as 12.5 mg per day, or when restarting patients who have had even a brief interruption in treatment with Clozapine ODT.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Initiate treatment at 12.5 mg once or twice daily; titrate slowly; and use divided dosages to minimize risk.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Use Clozapine ODT cautiously in patients with cardiovascular or cerebrovascular disease or conditions predisposing to hypotension (e.g., dehydration, use of antihypertensive medications) [see Dosage and Administration (2.3 and 2.6) , Warnings and Precautions (5.2) ] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Seizures Seizures have occurred with clozapine treatment.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Initiate treatment at 12.5 mg, titrate gradually, and use divided dosing.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Use caution when administering Clozapine ODT to patients with a history of seizures or other predisposing risk factors for seizure (CNS pathology, medications that lower the seizure threshold, alcohol abuse).",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Caution patients about engaging in any activity where sudden loss of consciousness could cause serious risk to themselves or others [see Dosage and Administration (2.3) , Warnings and Precautions (5.4) ] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Myocarditis, Pericarditis, Cardiomyopathy and Mitral Valve Incompetence Fatal myocarditis and cardiomyopathy have occurred with clozapine treatment.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Discontinue Clozapine ODT and obtain a cardiac evaluation upon suspicion of these reactions.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Generally, patients with clozapine-related myocarditis or cardiomyopathy should not be rechallenged with Clozapine ODT.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Consider the possibility of myocarditis, pericarditis, or cardiomyopathy if chest pain, tachycardia, palpitations, dyspnea, fever, flu-like symptoms, hypotension, or ECG changes occur [see Warnings and Precautions (5.5) ] .",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Increased Mortality in Elderly Patients with Dementia-Related Psychosis Elderly patients with dementia-related psychosis treated with antipsychotic drugs are at an increased risk of death.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Clozapine ODT is not approved for use in patients with dementia-related psychosis [see Warnings and Precautions (5.6) ] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "WARNING: SEVERE NEUTROPENIA; ORTHOSTATIC HYPOTENSION, BRADYCARDIA, AND SYNCOPE; SEIZURE; MYOCARDITIS, PERICARDITIS, AND CARDIOMYOPATHY; INCREASED MORTALITY IN ELDERLY PATIENTS WITH DEMENTIA-RELATED PSYCHOSIS See full prescribing information for complete boxed warning.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Severe Neutropenia: Clozapine has caused severe neutropenia, which is associated with an increased risk of serious and fatal infections.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Prior to initiating Clozapine Orally Disintegrating Tablets (Clozapine ODT) treatment, obtain baseline ANC(s).",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Clozapine ODT initiation is not recommended in patients with a baseline ANC less than 1500/μL (less than 1000/μL for those with Benign Ethnic Neutropenia (also known as Duffy-null associated neutrophil count)).",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "See recommendations for dosage modifications based on ANC levels during Clozapine ODT treatment.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Titrate gradually and use divided dosages.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Titrate gradually and use divided doses.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Use with caution in patients with history of seizure or risk factors for seizure.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Discontinue and obtain cardiac evaluation if findings suggest these cardiac reactions.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Clozapine ODT is contraindicated in patients with a history of hypersensitivity to clozapine (e.g., photosensitivity, vasculitis, erythema multiforme, or Stevens-Johnson Syndrome) or any other component of Clozapine ODT [see Adverse Reactions (6.2) ] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "contraindications",
+      "text": "Known hypersensitivity to clozapine or any other component of Clozapine ODT ( 4 )",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Prior to initiating clozapine tablets treatment, obtain baseline ANC(s).",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Clozapine tablets initiation is not recommended in patients with a baseline ANC less than 1500/μL (less than 1000/μL for those with Benign Ethnic Neutropenia (also known as Duffy-null associated neutrophil count)).",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "See recommendations for dosage modifications based on ANC levels during clozapine tablets treatment [see Dosage and Administration (2.3 , 2.4) ] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Consider a hematology consultation before initiating clozapine tablets or during clozapine tablets treatment [see Warnings and Precautions (5.1) ] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Orthostatic Hypotension, Bradycardia, Syncope Orthostatic hypotension, bradycardia, syncope, and cardiac arrest have occurred with clozapine tablets treatment.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "These reactions can occur with the first dose, with doses as low as 12.5 mg per day, or when restarting patients who have had even a brief interruption in treatment with clozapine tablets.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Use clozapine tablets cautiously in patients with cardiovascular or cerebrovascular disease or conditions predisposing to hypotension (e.g., dehydration, use of antihypertensive medications) [see Dosage and Administration (2.2 , 2.6) , Warnings and Precautions (5.2) ] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Seizures Seizures have occurred with clozapine tablets treatment.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Use caution when administering clozapine tablets to patients with a history of seizures or other predisposing risk factors for seizure (CNS pathology, medications that lower the seizure threshold, alcohol abuse).",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Caution patients about engaging in any activity where sudden loss of consciousness could cause serious risk to themselves or others [see, Warnings and Precautions (5.4) ] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Myocarditis, Pericarditis, Cardiomyopathy and Mitral Valve Incompetence Fatal myocarditis and cardiomyopathy have occurred with clozapine tablets treatment.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Discontinue clozapine tablets and obtain a cardiac evaluation upon suspicion of these reactions.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Generally, patients with clozapine tablets-related myocarditis or cardiomyopathy should not be rechallenged with clozapine tablets.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Clozapine tablets are not approved for use in patients with dementia-related psychosis [see Warnings and Precautions (5.6) ] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Severe Neutropenia: Clozapine tablets have caused severe neutropenia, which is associated with an increased risk of serious and fatal infections.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "See recommendations for dosage modifications based on ANC levels during clozapine tablets treatment ( 2.3 , 2.4 , 5.1 ).",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Orthostatic Hypotension, Bradycardia, and Syncope: Risk is dose-related.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "contraindications",
+      "text": "Known hypersensitivity to clozapine or any other component of clozapine tablets.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Prior to initiating VERSACLOZ treatment, obtain baseline ANC(s).",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "VERSACLOZ initiation is not recommended in patients with a baseline ANC less than 1500/µL (less than 1000/µL for those with Benign Ethnic Neutropenia (also known as Duffy-null associated neutrophil count)).",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "See recommendations for dosage modifications based on ANC levels during VERSACLOZ treatment [see Dosage and Administration (2.4, 2.5)] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Consider a hematology consultation before initiating VERSACLOZ or during VERSACLOZ treatment [see Warnings ad Precautions (5.1)] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "These reactions can occur with the first dose, with doses as low as 12.5 mg per day, or when restarting patients who have had even a brief interruption in treatment with Versacloz.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Use VERSACLOZ cautiously in patients with cardiovascular or cerebrovascular disease or conditions predisposing to hypotension (e.g., dehydration, use of antihypertensive medications) [see Dosage and Administration (2.2, 2.7), Warnings and Precautions (5.2)].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Use caution when administering VERSACLOZ to patients with a history of seizures or other predisposing risk factors for seizure (CNS pathology, medications that lower the seizure threshold, alcohol abuse).",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Caution patients about engaging in any activity where sudden loss of consciousness could cause serious risk to themselves or others [see Dosage and Administration (2.2) and Warnings and Precautions (5.4)].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Discontinue VERSACLOZ and obtain a cardiac evaluation upon suspicion of these reactions.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Generally, patients with VERSACLOZ-related myocarditis or cardiomyopathy should not be rechallenged with VERSACLOZ.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Consider the possibility of myocarditis, pericarditis, or cardiomyopathy if chest pain, tachycardia, palpitations, dyspnea, fever, flu-like symptoms, hypotension, or ECG changes occur.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "[ see Warnings and Precautions (5.5)] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "VERSACLOZ is not approved for use in patients with dementia- related psychosis [see Warnings and Precautions (5.6 )].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "WARNING: SEVERE NEUTROPENIA; ORTHOSTATIC HYPOTENSION, BRADYCARDIA, AND SYNCOPE; SEIZURE; MYOCARDITIS, PERICARDITIS AND CARDIOMYOPATHY; INCREASED MORTALITY IN ELDERLY PATIENTS WITH DEMENTIA-RELATED PSYCHOSIS See full prescribing information for complete boxed warning.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Severe Neutropenia: Clozapine can cause severe neutropenia, which can lead to serious and fatal infections.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Patients initiating and continuing treatment with VERSACLOZ must have a baseline blood absolute neutrophil count (ANC) measured before treatment initiation and regular ANC monitoring during treatment ( 2.1 , 5.1 ).",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "VERSACLOZ is available only through a restricted program called the Clozapine REMS ( 5.2 ).",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Titrate gradually and use divided dosages ( 2.2 , 2.6 , 5.3 ).",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Use with caution in patients with history of seizure or risk factors for seizure ( 2.2 , 5.5 ).",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Myocarditis, Pericarditis, Cardiomyopathy and Mitral Valve Incompetence : Can be fatal.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Discontinue and obtain cardiac evaluation if findings suggest these cardiac reactions ( 5.6 ).",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "boxed_warning",
+      "text": "Increased Mortality in Elderly Patients with Dementia-Related Psychosis: VERSACLOZ is not approved for this condition ( 5.7 ).",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS VERSACLOZ is contraindicated in patients with a history of hypersensitivity to clozapine (e.g., photosensitivity, vasculitis, erythema multiforme, or Stevens-Johnson Syndrome) or any other component of VERSACLOZ [see Adverse Reactions (6.2) ] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "clozapine",
+      "field": "contraindications",
+      "text": "Known hypersensitivity to clozapine or any other component of VERSACLOZ ( 4 ).",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "WARNING: LIFE THREATENING ADVERSE REACTIONS WARNING: LIFE THREATENING ADVERSE REACTIONS See full prescribing information for complete boxed warning.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "• Hepatotoxicity, including fatalities, usually during the first 6 months of treatment.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "Children under the age of two years and patients with mitochondrial disorders are at higher risk.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "These incidents usually have occurred during the first six months of treatment.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "Serious or fatal hepatotoxicity may be preceded by non-specific symptoms such as malaise, weakness, lethargy, facial edema, anorexia, and vomiting.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "In patients with epilepsy, a loss of seizure control may also occur.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "Patients should be monitored closely for appearance of these symptoms.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "Serum liver tests should be performed prior to therapy and at frequent intervals thereafter, especially during the first six months [see Warnings and Precautions ( 5.1 )] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "When valproate sodium injection is used in this patient group, it should be used with extreme caution and as a sole agent.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "The benefits of therapy should be weighed against the risks.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "The incidence of fatal hepatotoxicity decreases considerably in progressively older patient groups.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "Patients with Mitochondrial Disease: There is an increased risk of valproate-induced acute liver failure and resultant deaths in patients with hereditary neurometabolic syndromes caused by DNA mutations of the mitochondrial DNA Polymerase γ (POLG) gene (e.g.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "Valproate sodium injection is contraindicated in patients known to have mitochondrial disorders caused by POLG mutations and children under two years of age who are clinically suspected of having a mitochondrial disorder [see Contraindications ( 4 )].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "In patients over two years of age who are clinically suspected of having a hereditary mitochondrial disease, valproate sodium injection should only be used after other anticonvulsants have failed.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "This older group of patients should be closely monitored during treatment with valproate sodium injection for the development of acute liver injury with regular clinical assessments and serum liver testing.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "POLG mutation screening should be performed in accordance with current clinical practice [see Warnings and Precautions ( 5.1 )].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "Fetal Risk Valproate can cause major congenital malformations, particularly neural tube defects (e.g., spina bifida).",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "In addition, valproate can cause decreased IQ scores and neurodevelopmental disorders following in utero exposure.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "Valproate is therefore contraindicated for prophylaxis of migraine headaches in pregnant women and in women of childbearing potential who are not using effective contraception [see Contraindications ( 4 )].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "Valproate should not be used to treat women with epilepsy or bipolar disorder who are pregnant or who plan to become pregnant unless other medications have failed to provide adequate symptom control or are otherwise unacceptable.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "Valproate should not be administered to a woman of childbearing potential unless other medications have failed to provide adequate symptom control or are otherwise unacceptable.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "In such situations, effective contraception should be used [see Warnings and Precautions ( 5.2 , 5.3 , 5.4 ) and Patient Counseling Information ( 17 )].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "Pancreatitis Cases of life-threatening pancreatitis have been reported in both children and adults receiving valproate.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "Some of the cases have been described as hemorrhagic with a rapid progression from initial symptoms to death.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "Cases have been reported shortly after initial use as well as after several years of use.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "Patients and guardians should be warned that abdominal pain, nausea, vomiting, and/or anorexia can be symptoms of pancreatitis that require prompt medical evaluation.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "If pancreatitis is diagnosed, valproate should ordinarily be discontinued.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "Alternative treatment for the underlying medical condition should be initiated as clinically indicated [see Warnings and Precautions ( 5.5 )].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS • Valproate sodium injection should not be administered to patients with hepatic disease or significant hepatic dysfunction [see Warnings and Precautions ( 5.1 )] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "contraindications",
+      "text": "• Valproate sodium injection is contraindicated in patients with known hypersensitivity to the drug [see Warnings and Precautions ( 5.11 )] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "contraindications",
+      "text": "• Valproate sodium injection is contraindicated in patients with known urea cycle disorders [see Warnings and Precautions ( 5.6 )] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "WARNING: LIFE THREATENING ADVERSE REACTIONS Hepatotoxicity General Population: Hepatic failure resulting in fatalities has occurred in patients receiving valproate and its derivatives.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "Serum liver tests should be performed prior to therapy and at frequent intervals thereafter, especially during the first six months [see WARNINGS AND PRECAUTIONS ( 5.1 )].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "When Valproate Sodium Injection is used in this patient group, it should be used with extreme caution and as a sole agent.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "Valproate Sodium Injection is contraindicated in patients known to have mitochondrial disorders caused by POLG mutations and children under two years of age who are clinically suspected of having a mitochondrial disorder [see CONTRAINDICATIONS ( 4 )].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "In patients over two years of age who are clinically suspected of having a hereditary mitochondrial disease, Valproate Sodium Injection should only be used after other anticonvulsants have failed.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "This older group of patients should be closely monitored during treatment with Valproate Sodium Injection for the development of acute liver injury with regular clinical assessments and serum liver testing.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "POLG mutation screening should be performed in accordance with current clinical practice [see WARNINGS AND PRECAUTIONS ( 5.1 )].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "Valproate is therefore contraindicated for prophylaxis of migraine headaches in pregnant women and in women of childbearing potential who are not using effective contraception [see CONTRAINDICATIONS (4)].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "In such situations, effective contraception should be used [see WARNINGS AND PRECAUTIONS ( 5.2 , 5.3 , 5.4 ) and PATIENT COUNSELING INFORMATION ( 17 )].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "Alternative treatment for the underlying medical condition should be initiated as clinically indicated [see WARNINGS AND PRECAUTIONS ( 5.5 )].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "WARNING: LIFE THREATENING ADVERSE REACTIONS See full prescribing information for complete boxed warning Hepatotoxicity, including fatalities, usually during the first 6 months of treatment.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Valproate Sodium Injection should not be administered to patients with hepatic disease or significant hepatic dysfunction [see WARNINGS AND PRECAUTIONS ( 5.1 ) ].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "contraindications",
+      "text": "Valproate Sodium Injection is contraindicated in patients with known hypersensitivity to the drug [see WARNINGS AND PRECAUTIONS ( 5.11 ) ].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "contraindications",
+      "text": "Valproate Sodium Injection is contraindicated in patients with known urea cycle disorders [see WARNINGS AND PRECAUTIONS ( 5.6 ) ].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "contraindications",
+      "text": "For use in prophylaxis of migraine headaches: Valproate is contraindicated in women who are pregnant and in women of childbearing potential who are not using effective contraception [see WARNINGS AND PRECAUTIONS ( 5.2 , 5.3 , 5.4 ) and USE IN SPECIFIC POPULATIONS ( 8.1 )].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "WARNING: LIFE THREATENING ADVERSE REACTIONS WARNING: LIFE THREATENING ADVERSE REACTIONS See full prescribing information for complete boxed warning Hepatotoxicity, including fatalities, usually during the first 6 months of treatment.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "Valproate Sodium Injection is contraindicated in patients known to have mitochondrial disorders caused by POLG mutations and children under two years of age who are clinically suspected of having a mitochondrial disorder [see Contraindications ( 4 )] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "POLG mutation screening should be performed in accordance with current clinical practice [see Warnings and Precautions ( 5.1 )] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "boxed_warning",
+      "text": "Valproate is therefore contraindicated for prophylaxis of migraine headaches in pregnant women and in women of childbearing potential who are not using effective contraception [see Contraindications ( 4 )] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Valproate Sodium Injection should not be administered to patients with hepatic disease or significant hepatic dysfunction [see Warnings and Precautions ( 5.1 )] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "contraindications",
+      "text": "Valproate Sodium Injection is contraindicated in patients with known hypersensitivity to the drug [see Warnings and Precautions ( 5.11 )] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "contraindications",
+      "text": "Valproate Sodium Injection is contraindicated in patients with known urea cycle disorders [see Warnings and Precautions ( 5.6 )] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "valproate",
+      "field": "contraindications",
+      "text": "For use in prophylaxis of migraine headaches: Valproate is contraindicated in women who are pregnant and in women of childbearing potential who are not using effective contraception [see Warnings and Precautions ( 5.2 , 5.3 , 5.4 ) and Use in Specific Populations ( 8.1 )].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "WARNING: EMBRYO-FETAL TOXICITY, HYPERSENSITIVITY REACTIONS, and SEVERE ADVERSE REACTIONS • Methotrexate tablets can cause embryo-fetal toxicity, including fetal death.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "For non-neoplastic diseases, methotrexate tablets are contraindicated in pregnancy.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "For neoplastic diseases, advise females and males of reproductive potential to use effective contraception [see Contraindications (4), Warnings and Precautions (5.1), Use in Specific Populations (8.1, 8.3)].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "• Methotrexate tablets are contraindicated in patients with a history of severe hypersensitivity reactions to methotrexate, including anaphylaxis [Contraindications (4), Warnings and Precautions (5.2)].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "• Serious adverse reactions, including death, have been reported with methotrexate.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "Closely monitor for adverse reactions of the bone marrow, gastrointestinal tract, liver, lungs, skin, and kidneys.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "Withhold or discontinue methotrexate tablets as appropriate [Warnings and Precautions (5.3, 5.4, 5.5, 5.6, 5.7, 5.8)].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "WARNING: EMBRYO-FETAL TOXICITY, HYPERSENSITIVITY REACTIONS, and SEVERE ADVERSE REACTIONS See full prescribing information for complete boxed warning.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "• Methotrexate tablets can cause embryo-fetal toxicity, including fetal death.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "For non-neoplastic diseases, Methotrexate tablets are contraindicated in pregnancy.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "For neoplastic diseases, advise patients of reproductive potential of the potential risk to a fetus and to use effective contraception.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "Withhold or discontinue methotrexate tablets as appropriate.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Methotrexate tablets are contraindicated in: • Pregnant women receiving methotrexate tablets for treatment of non-neoplastic diseases [see Warnings and Precautions (5.1), and Use in Specific Populations (8.1, 8.3)].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "contraindications",
+      "text": "• Patients with a history of severe hypersensitivity reactions, including anaphylaxis, to methotrexate.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "contraindications",
+      "text": "[see Warnings and Precautions (5.2)].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "contraindications",
+      "text": "• In pregnancy for non-neoplastic diseases (4) • History of severe hypersensitivity to methotrexate (4)",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "WARNING: EMBRYO-FETAL TOXICITY, HYPERSENSITIVITY REACTIONS, SEVERE ADVERSE REACTIONS, and RISK OF MEDICATION ERRORS Methotrexate tablets can cause embryo-fetal toxicity, including fetal death.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "For neoplastic diseases, advise females and males of reproductive potential to use effective contraception [see Contraindications (4) , Warnings and Precautions (5.1) , Use in Specific Populations (8.1 , 8.3) ] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "Methotrexate tablets are contraindicated in patients with a history of severe hypersensitivity reactions to methotrexate, including anaphylaxis [ Contraindications (4) , Warnings and Precautions (5.2) ] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "Methotrexate tablets when inadvertently administered once daily have resulted in death (5.9) .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "Serious adverse reactions, including death, have been reported with methotrexate.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "Withhold or discontinue methotrexate tablets as appropriate [ Warnings and Precautions (5.3 , 5.4 , 5.5 , 5.6 , 5.7 , 5.8) ].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "WARNING: EMBRYO-FETAL TOXICITY, HYPERSENSITIVITY REACTIONS, SEVERE ADVERSE REACTIONS, and RISK OF MEDICATION ERRORS See full prescribing information for complete boxed warning.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "Methotrexate tablets can cause embryo-fetal toxicity, including fetal death.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "For neoplastic diseases, advise patients of reproductive potential of the potential risk to a fetus and to use effective contraception ( 4 , 5.1 , 8.1 , 8.3 ).",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "Methotrexate tablets are contraindicated in patients with a history of severe hypersensitivity reactions to methotrexate, including anaphylaxis ( 4 , 5.2 ).",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "Withhold or discontinue methotrexate tablets as appropriate ( 5.3 , 5.4 , 5.5 , 5.6 , 5.7 , 5.8 ).",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Methotrexate tablets are contraindicated in: Pregnant women receiving methotrexate tablets for treatment of non-neoplastic diseases [see Warnings and Precautions (5.1) , and Use in Specific Populations (8.1 , 8.3) ] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "contraindications",
+      "text": "Patients with a history of a severe hypersensitivity reactions, including anaphylaxis, to methotrexate.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "contraindications",
+      "text": "[see Warnings and Precautions (5.2) ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "contraindications",
+      "text": "In pregnancy for non-neoplastic diseases ( 4 ) History of severe hypersensitivity to methotrexate ( 4 )",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "WARNING: EMBRYO-FETAL TOXICITY, HYPERSENSITIVITY REACTIONS AND SEVERE ADVERSE REACTIONS • Methotrexate tablets can cause embryo-fetal toxicity, including fetal death.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "• Methotrexate tablets are contraindicated in patients with a history of severe hypersensitivity reactions to methotrexate, including anaphylaxis [see Contraindications (4) , Warnings and Precautions (5.2) ] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "Withhold or discontinue methotrexate tablets as appropriate [see Warnings and Precautions (5.3 , 5.4 , 5.5 , 5.6 , 5.7 , 5.8) ] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "boxed_warning",
+      "text": "• Methotrexate tablets are contraindicated in patients with a history of severe hypersensitivity reactions to methotrexate, including anaphylaxis ( 4 , 5.2 ).",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Methotrexate tablets are contraindicated in: • Pregnant women receiving methotrexate tablets for treatment of non-neoplastic diseases [see Warnings and Precautions (5.1) , and Use in Specific Populations (8.1 , 8.3) ] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "contraindications",
+      "text": "• Patients with a history of a severe hypersensitivity reactions, including anaphylaxis, to methotrexate [see Warnings and Precautions (5.2) ] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "methotrexate",
+      "field": "contraindications",
+      "text": "• In pregnancy for non-neoplastic diseases ( 4 ) • History of severe hypersensitivity to methotrexate ( 4 )",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "CONTRAINDICATIONS AND WARNINGS Isotretinoin capsules must not be used by patients who are or may become pregnant.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "There is an extremely high risk that life-threatening birth defects will result if pregnancy occurs while taking isotretinoin capsules in any amount, even for short periods of time.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "Potentially any fetus exposed during pregnancy can be affected.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "There are no accurate means of determining whether an exposed fetus has been affected.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "Birth defects which have been documented following isotretinoin capsules exposure include abnormalities of the face, eyes, ears, skull, central nervous system, cardiovascular system, and thymus and parathyroid glands.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "Cases of IQ scores less than 85 with or without other abnormalities have been reported.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "There is an increased risk of spontaneous abortion, and premature births have been reported.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "Documented external abnormalities include: skull abnormality; ear abnormalities (including anotia, micropinna, small or absent external auditory canals); eye abnormalities (including microphthalmia); facial dysmorphia; cleft palate.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "Documented internal abnormalities include: CNS abnormalities (including cerebral abnormalities, cerebellar malformation, hydrocephalus, microcephaly, cranial nerve deficit); cardiovascular abnormalities; thymus gland abnormality; parathyroid hormone deficiency.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "In some cases death has occurred with certain of the abnormalities previously noted.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "Special Prescribing Requirements Because of isotretinoin teratogenicity and to minimize fetal exposure, isotretinoin capsules approved for marketing only under a special restricted distribution program approved by the Food and Drug Administration.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "This REMS is called iPLEDGE ® .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "Isotretinoin capsules must only be prescribed by prescribers who are enrolled and activated with the iPLEDGE REMS.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "Isotretinoin capsule s must only be dispensed by a pharmacy enrolled and activated with iPLEDGE, and must only be dispensed to patients who are enrolled and meet all the requirements of iPLEDGE (see PRECAUTIONS ).",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "contraindications",
+      "text": "CONTRAINDICATIONS Pregnancy Category X See Boxed CONTRAINDICATIONS AND WARNINGS .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "contraindications",
+      "text": "Allergic Reactions Isotretinoin capsules are contraindicated in patients who are hypersensitive to this medication or to any of its components (see PRECAUTIONS: Hypersensitivity ).",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "WARNING: EMBRYO-FETAL TOXICITY – CONTRAINDICATED IN PREGNANCY Isotretinoin capsules can cause severe life-threatening birth defects and is contraindicated in pregnancy.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "There is an extremely high risk that life-threatening birth defects will result if pregnancy occurs while taking any amount of isotretinoin capsules even for short periods of time.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "There are no accurate means of determining prenatally whether an exposed fetus has been affected.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "Because of the risk of embryo-fetal toxicity, isotretinoin is available only through a restricted program under a Risk Evaluation and Mitigation Strategy (REMS) called the iPLEDGE REMS [see Warnings and Precautions (5.2) ] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "WARNING: EMBRYO-FETAL TOXICITY – CONTRAINDICATED IN PREGNANCY See full prescribing information for complete boxed warning.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "Isotretinoin capsules can cause life-threatening birth defects and is contraindicated in pregnancy.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Pregnancy ( 4.1 , 8.1 ) Hypersensitivity to this product or any of its components ( 4.2 , 5.15 ) 4.1 Pregnancy Isotretinoin capsules are contraindicated in pregnancy [see Warnings and Precautions (5.1) and Use in Specific Populations (8.1) ] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "WARNING: EMBRYO-FETAL TOXICITY – CONTRAINDICATED IN PREGNANCY Isotretinoin capsules can cause life-threatening birth defects and is contraindicated in pregnancy.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "Because of the risk of embryo-fetal toxicity, isotretinoin capsules are available only through a restricted program under a Risk Evaluation and Mitigation Strategy (REMS) called the iPLEDGE REMS [see Warnings and Precautions ( 5.2 )] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "boxed_warning",
+      "text": "WARNING: EMBRYO-FETAL TOXICITY - CONTRAINDICATED IN PREGNANCY See full prescribing information for complete boxed warning.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "isotretinoin",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Pregnancy ( 4.1 , 8.1 ) Hypersensitivity to this product or any of its components ( 4.2 , 5.14 ) 4.1 Pregnancy Isotretinoin is contraindicated in pregnancy [see Warnings and Precautions ( 5.1 ) and Use in Specific Populations ( 8.1 )] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Life-Threatening Respiratory Depression Serious, life-threatening, or fatal respiratory depression may occur with use of Fentanyl Citrate Injection, especially during initiation or following a dosage increase.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "To reduce the risk of respiratory depression, proper dosing and titration of Fentanyl Citrate Injection are essential [see Warnings and Precautions ( 5.2 )].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Risks From Concomitant Use With Benzodiazepines Or Other CNS Depressants Concomitant use of opioids with benzodiazepines or other central nervous system (CNS) depressants, including alcohol, may result in profound sedation, respiratory depression, coma, and death.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Reserve concomitant prescribing of Fentanyl Citrate Injection and benzodiazepines or other CNS depressants for use in patients for whom alternative treatment options are inadequate [see Warnings and Precautions ( 5.3 ), Drug Interactions ( 7 )].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "In addition, discontinuation of a concomitantly used cytochrome P450 3A4 inducer may result in an increase in fentanyl plasma concentration.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "• Fentanyl Citrate Injection exposes users to risks of addiction, abuse, and misuse, which can lead to overdose and death.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Assess patient’s risk before prescribing and monitor regularly for these behaviors and conditions ( 5.1 ) • Serious, life-threatening, or fatal respiratory depression may occur with use of Fentanyl Citrate Injection, especially during initiation or following a dose increase.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "To reduce the risk of respiratory depression, proper dosing and titration of Fentanyl Citrate Injection are essential.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Reserve concomitant prescribing for use in patients for whom alternative treatment options are inadequate.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Fentanyl Citrate Injection is contraindicated in patients with: • Hypersensitivity to fentanyl (e.g., anaphylaxis) [See Adverse Reactions ( 6 )] • Hypersensitivity to fentanyl ( 4 )",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "WARNING: SERIOUS AND LIFE-THREATENING RISKS FROM USE OF FENTANYL ‎CITRATE INJECTION WARNING: SERIOUS AND LIFE-THREATENING RISKS FROM USE OF FENTANYL ‎CITRATE INJECTION See full prescribing information for complete boxed warning.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Assess patient's risk before prescribing and reassess regularly for these behaviors and conditions.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Assess each patient's risk prior to prescribing and reassess all patients regularly for the development of these behaviors and conditions [see Warnings and Precautions (5.1) ] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Life-Threatening Respiratory Depression Serious, life-threatening, or fatal respiratory depression may occur with use of Fentanyl Citrate Injection especially during initiation or following a dosage increase‎.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "To reduce the risk of respiratory depression, proper dosing and titration of Fentanyl Citrate Injection are essential [see Warnings and Precautions (5.2) ] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Reserve concomitant prescribing of Fentanyl Citrate Injection and benzodiazepines or other CNS depressants for use in patients for whom alternative treatment options are inadequate [see Warnings and Precautions (5.3) , Drug Interactions (7) ] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Monitor patients receiving Fentanyl Citrate Injection and any CYP3A4 inhibitor or inducer [see Warnings and Precautions (5.4) , Drug Interactions (7) , Clinical Pharmacology (12.3) ] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Fentanyl Citrate Injection is contraindicated in patients with: • Hypersensitivity to fentanyl (e.g., anaphylaxis) [see Adverse Reactions (6) ].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "contraindications",
+      "text": "• Hypersensitivity to fentanyl.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "WARNING: SERIOUS AND LIFE-THREATENING RISKS FROM USE OF FENTANYL TRANSDERMAL SYSTEM .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "WARNING: SERIOUS AND LIFE-THREATENING RISKS FROM USE OF FENTANYL TRANSDERMAL SYSTEM See full prescribing information for complete boxed warning.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Fentanyl transdermal system exposes users to risks of addiction, abuse, and misuse, which can lead to overdose and death.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Assess patient's risk before prescribing and reasses regularly for these behaviors or conditions.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "To reduce the risk of respiratory depression, proper dosing and titration of fentanyl transdermal system are essential.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Ensure that management by neonatology experts will be available at delivery.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Warn patients to avoid exposing the fentanyl transdermal system application site and surrounding area to direct external heat sources.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Life-threatening Respiratory Depression Serious, life-threatening, or fatal respiratory depression may occur with use of fentanyl transdermal system, especially during initiation or following a dose increase.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "To reduce the risk of respiratory depression, proper dosing and titration of fentanyl transdermal system are essential [see Warnings and Precautions ( 5.2 ) ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Accidental Exposure Accidental exposure of even one dose of fentanyl transdermal system, especially in children, can result in a fatal overdose of fentanyl [see Warnings and Precautions ( 5.3 )] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Deaths due to an overdose of fentanyl have occurred when children and adults were accidentally exposed to fentanyl transdermal system.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Strict adherence to the recommended handling and disposal instructions is for the utmost importance to prevent accidental exposure [see Warnings and Precautions ( 5.3 ) ] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Risks from Concomitant Use with Benzodiazepines or Other CNS Depressants Concomitant use of opioids with benzodiazepines or other central nervous system (CNS) depressants, including alcohol, may result in profound sedation, respiratory depression, coma, and death.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Reserve concomitant prescribing of fentanyl transdermal system and benzodiazepines or other CNS depressants for use in patients for whom alternative treatment options are inadequate [see Warnings and Precautions ( 5.4 ), Drug Interactions ( 7 ) ].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Neonatal Opioid Withdrawal Syndrome (NOWS) Advise pregnant women using opioids for an extended period of time of the risk of Neonatal Opioid Withdrawal Syndrome, which may be life-threatening if not recognized and treated.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Ensure that management by neonatology experts will be available at delivery [ see Warnings and Precautions ( 5.5 ) ].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Monitor patients receiving fentanyl transdermal system and any CYP3A4 inhibitor or inducer [see Warnings and Precautions ( 5.7 ) and Clinical Pharmacology ( 12.3 ) ].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "boxed_warning",
+      "text": "Warn patients to avoid exposing the application site and surrounding area to direct external heat sources [see Warnings and Precautions ( 5.8 ) ].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Fentanyl transdermal system is contraindicated in: patients who are not opioid-tolerant.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "contraindications",
+      "text": "the management of acute or intermittent pain, or in patients who require opioid analgesia for a short period of time.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "contraindications",
+      "text": "the management of post-operative pain, including use after outpatient or day surgeries, (e.g., tonsillectomies).",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "contraindications",
+      "text": "patients with significant respiratory depression [see Warnings and Precautions ( 5.12 ) ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "contraindications",
+      "text": "patients with acute or severe bronchial asthma in an unmonitored setting or in the absence of resuscitative equipment [see Warnings and Precautions ( 5.12 ) ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "contraindications",
+      "text": "patients with known or suspected gastrointestinal obstruction, including paralytic ileus [see Warnings and Precautions ( 5.19 ) ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fentanyl",
+      "field": "contraindications",
+      "text": "patients with hypersensitivity to fentanyl (e.g., anaphylaxis) or any components of the transdermal system [see Adverse Reactions ( 6.2 ) ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Life-Threatening Respiratory Depression Serious, life-threatening, or fatal respiratory depression may occur with use of morphine sulfate tablets, especially during initiation or following a dosage increase.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "To reduce the risk of respiratory depression, proper dosing and titration of morphine sulfate tablets are essential [see Warnings and Precautions ( 5.2 )].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Accidental Ingestion Accidental ingestion of even one dose of morphine sulfate tablets, especially by children, can result in a fatal overdose of morphine [see Warnings and Precautions ( 5.2 )] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Reserve concomitant prescribing of morphine sulfate tablets and benzodiazepines or other CNS depressants for use in patients for whom alternative treatment options are inadequate [see Warnings and Precautions ( 5.3 ), Drug Interactions ( 7 )].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Neonatal Opioid Withdrawal Syndrome (NOWS) If opioid use is required for an extended period of time in a pregnant woman, advise the patient of the risk of NOWS, which may be life-threatening if not recognized and treated.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Ensure that management by neonatology experts will be available at delivery [see Warnings and Precautions ( 5.4 )].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "WARNING: SERIOUS AND LIFE-THREATENING RISKS FROM USE OF MORPHINE SULFATE TABLETS See full prescribing information for complete boxed warning.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Morphine sulfate tablets expose users to risks of addiction, abuse, and misuse, which can lead to overdose and death.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Assess patient’s risk before prescribing and regularly evaluate for these behaviors and conditions.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "To reduce the risk of respiratory depression, proper dosing and titration of morphine sulfate tablets are essential.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Morphine sulfate tablets are contraindicated in patients with: Significant respiratory depression [see Warnings and Precautions ( 5.2 )].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "contraindications",
+      "text": "Acute or severe bronchial asthma in an unmonitored setting or in the absence of resuscitative equipment [see Warnings and Precautions ( 5.7 )].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "contraindications",
+      "text": "Concurrent use of monoamine oxidase inhibitors (MAOIs) or use of MAOIs within the last 14 days [see Warnings and Precautions (5.8) and Drug Interactions ( 7 )].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "contraindications",
+      "text": "Known or suspected gastrointestinal obstruction, including paralytic ileus [see Warnings and Precautions ( 5.12 )].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "contraindications",
+      "text": "Hypersensitivity to morphine (e.g., anaphylaxis) [see Adverse Reactions ( 6 )].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "contraindications",
+      "text": "Significant respiratory depression.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Assess each patient’s risk prior to prescribing morphine sulfate extended-release tablets, and monitor all patients regularly for the development of these behaviors and conditions [see Warnings and Precautions (5.1)] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Under the requirements of the REMS, drug companies with approved opioid analgesic products must make REMS-compliant education programs available to healthcare providers.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Life-Threatening Respiratory Depression Serious, life-threatening, or fatal respiratory depression may occur with use of morphine sulfate.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Monitor for respiratory depression, especially during initiation of morphine sulfate or following a dose increase.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Instruct patients to swallow morphine sulfate extended-release tablets whole; crushing, chewing, or dissolving morphine sulfate extended-release tablets can cause rapid release and absorption of a potentially fatal dose of morphine [see Warnings and Precautions (5.3)] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Accidental Ingestion Accidental ingestion of even one dose of morphine sulfate, especially by children, can result in a fatal overdose of morphine [see Warnings and Precautions (5.3)] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "If opioid use is required for a prolonged period in a pregnant woman, advise the patient of the risk of neonatal opioid withdrawal syndrome and ensure that appropriate treatment will be available [see Warnings and Precautions (5.4)] .",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Reserve concomitant prescribing of morphine sulfate and benzodiazepines or other CNS depressants for use in patients for whom alternative treatment options are inadequate.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Limit dosages and durations to the minimum required.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Follow patients for signs and symptoms of respiratory depression and sedation.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Morphine sulfate exposes users to risks of addiction, abuse, and misuse, which can lead to overdose and death.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Assess patient’s risk before prescribing, and monitor regularly for these behaviors and conditions.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "To reduce the risk of respiratory depression, proper dosing and titration of morphine sulfate extended-release tablets are essential.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Instruct patients to swallow morphine sulfate extended-release tablets whole to avoid exposure to a potentially fatal dose of morphine.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "If prolonged opioid use is required in a pregnant woman, advise the patient of the risk of neonatal opioid withdrawal syndrome and ensure that appropriate treatment will be available.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Reserve concomitant prescribing for use in patients for whom alternative treatment options are inadequate; limit dosages and durations to the minimum required; and follow patients for signs and symptoms of respiratory depression and sedation.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Assess each patient’s risk prior to prescribing Morphine Sulfate Injection, and monitor all patients regularly for the development of these behaviors and conditions [ see Warnings and Precautions (5.1) ].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Life-Threatening Respiratory Depression Serious, life-threatening, or fatal respiratory depression may occur with use of Morphine Sulfate Injection.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Monitor for respiratory depression, especially during initiation of Morphine Sulfate Injection or following a dose increase.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Because of delay in maximum CNS effect with intravenously administered morphine (30 min), rapid IV administration may result in overdosing [ see Warnings and Precautions (5.2) ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "If opioid use is required for a prolonged period in a pregnant woman, advise the patient of the risk of neonatal opioid withdrawal syndrome and ensure that appropriate treatment will be available [ see Warnings and Precautions (5.3) ].",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Reserve concomitant prescribing of Morphine Sulfate Injection and benzodiazepines or other CNS depressants for use in patients for whom alternative treatment options are inadequate.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "WARNING: ADDICTION, ABUSE, AND MISUSE; LIFE-THREATENING RESPIRATORY DEPRESSION; NEONATAL OPIOID WITHDRAWAL SYNDROME; and RISKS FROM CONCOMITANT USE WITH BENZODIAZEPINES OR OTHER CNS DEPRESSANTS See full prescribing information for complete boxed warning.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Morphine Sulfate Injection exposes users to risks of addiction, abuse, and misuse, which can lead to overdose and death.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Assess patient’s risk before prescribing and monitor regularly for these behaviors and conditions.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "boxed_warning",
+      "text": "Monitor closely, especially upon initiation or following a dose increase.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "contraindications",
+      "text": "Concurrent use of monoamine oxidase inhibitors (MAOIs) or use of MAOIs within the last 14 days [ see Warnings and Precautions (5.7) ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "morphine",
+      "field": "contraindications",
+      "text": "Known or suspected gastrointestinal obstruction, including paralytic ileus [ see Warnings and Precautions (5.11) ] Hypersensitivity to morphine (e.g., anaphylaxis) [ see Adverse Reactions (6) ] Significant respiratory depression.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "lithium",
+      "field": "boxed_warning",
+      "text": "WARNING: LITHIUM TOXICITY Lithium toxicity is closely related to serum lithium concentrations, and can occur at doses close to therapeutic concentrations.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "lithium",
+      "field": "boxed_warning",
+      "text": "Facilities for prompt and accurate serum lithium determinations should be available before initiating treatment [see Dosage and Administration ( 2.3 ), Warnings and Precautions ( 5.1 )].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "lithium",
+      "field": "boxed_warning",
+      "text": "WARNING: LITHIUM TOXICITY See full prescribing information for complete boxed warning.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "lithium",
+      "field": "boxed_warning",
+      "text": "Lithium toxicity is closely related to serum lithium concentrations, and can occur at doses close to therapeutic concentrations.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "lithium",
+      "field": "boxed_warning",
+      "text": "Facilities for prompt and accurate serum lithium determinations should be available before initiating therapy ( 2.3 , 5.1 ).",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "lithium",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Lithium is contraindicated in patients with known hypersensitivity to any inactive ingredient in the lithium carbonate capsule or lithium citrate products [see Adverse Reactions ( 6 )].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "lithium",
+      "field": "contraindications",
+      "text": "Known hypersensitivity to any inactive ingredient in the drug product ( 4 )",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "phenytoin",
+      "field": "boxed_warning",
+      "text": "Careful cardiac monitoring is needed during and after administering intravenous Phenytoin Sodium Injection.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "phenytoin",
+      "field": "boxed_warning",
+      "text": "Although the risk of cardiovascular toxicity increases with infusion rates above the recommended infusion rate, these events have also been reported at or below the recommended infusion rate.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "phenytoin",
+      "field": "boxed_warning",
+      "text": "Reduction in rate of administration or discontinuation of dosing may be needed [see Dosage and Administration (2.1) and Warnings and Precautions (5.1) ] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "phenytoin",
+      "field": "boxed_warning",
+      "text": "W ARN ING: CARDIOVASCULAR RISK ASSOCIATED WITH RAPID INFUSION S ee full prescribing information for complete boxed warning .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "phenytoin",
+      "field": "boxed_warning",
+      "text": "The rate of intravenous Phenytoin Sodium Injection administration should not exceed 50 mg per minute in adults and 1 to 3 mg/kg/min (or 50 mg per minute, whichever is slower) in pediatric patients because of the risk of severe hypotension and cardiac arrhythmias.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "phenytoin",
+      "field": "boxed_warning",
+      "text": "Reduction in rate of administration or discontinuation of dosing may be needed ( 2.1 , 5.1 ).",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "phenytoin",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Phenytoin Sodium Injection is contraindicated in patients with: A history of hypersensitivity to phenytoin, its inactive ingredients, or other hydantoins [see Warnings and Precautions (5.5) ] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "phenytoin",
+      "field": "contraindications",
+      "text": "Sinus bradycardia, sino-atrial block, second and third degree A-V block, and Adams-Stokes syndrome because of the effect of parenteral phenytoin on ventricular automaticity.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "phenytoin",
+      "field": "contraindications",
+      "text": "A history of prior acute hepatotoxicity attributable to phenytoin [see Warnings and Precautions (5.6) ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "phenytoin",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Phenytoin chewable tablets are contraindicated in patients with: • A history of hypersensitivity to phenytoin, its inactive ingredients, or other hydantoins [see Warnings and Precautions (5.5) ] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "phenytoin",
+      "field": "contraindications",
+      "text": "Reactions have included angioedema.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "phenytoin",
+      "field": "contraindications",
+      "text": "• A history of prior acute hepatotoxicity attributable to phenytoin [see Warnings and Precautions (5.8) ] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "phenytoin",
+      "field": "contraindications",
+      "text": "• Coadministration with delavirdine because of the potential for loss of virologic response and possible resistance to delavirdine or to the class of non-nucleoside reverse transcriptase inhibitors.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "phenytoin",
+      "field": "contraindications",
+      "text": "• Hypersensitivity to phenytoin, its ingredients, or other hydantoins ( 4 , 5.5 ) • A history of prior acute hepatotoxicity attributable to phenytoin ( 4 , 5.8 ) • Coadministration with delavirdine ( 4 )",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "phenytoin",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Phenytoin oral suspension is contraindicated in patients with: A history of hypersensitivity to phenytoin, its inactive ingredients, or other hydantoins [see Warnings and Precautions (5.5) ] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "phenytoin",
+      "field": "contraindications",
+      "text": "A history of prior acute hepatotoxicity attributable to phenytoin [see Warnings and Precautions (5.8) ] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "phenytoin",
+      "field": "contraindications",
+      "text": "Coadministration with delavirdine because of the potential for loss of virologic response and possible resistance to delavirdine or to the class of non-nucleoside reverse transcriptase inhibitors.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "phenytoin",
+      "field": "contraindications",
+      "text": "Hypersensitivity to phenytoin, its ingredients, or other hydantoins ( 4 , 5.5 ) A history of prior acute hepatotoxicity attributable to phenytoin ( 4 , 5.8 ) Coadministration with delavirdine ( 4 )",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "digoxin",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Digoxin is contraindicated in patients with: Ventricular fibrillation [see Warnings and Precautions (5.1)] Known hypersensitivity to digoxin (reactions seen include unexplained rash, swelling of the mouth, lips or throat or a difficulty in breathing).",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "digoxin",
+      "field": "contraindications",
+      "text": "A hypersensitivity reaction to other digitalis preparations usually constitutes a contraindication to digoxin.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "digoxin",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Digoxin is contraindicated in patients with: • Ventricular fibrillation [see Warnings and Precautions (5.1)] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "digoxin",
+      "field": "contraindications",
+      "text": "• Known hypersensitivity to digoxin (reactions seen include unexplained rash, swelling of the mouth, lips or throat or a difficulty in breathing).",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "digoxin",
+      "field": "contraindications",
+      "text": "• Ventricular fibrillation (4) • Known hypersensitivity to digoxin or other forms of digitalis (4)",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "digoxin",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Allergy to digoxin is rare.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "digoxin",
+      "field": "contraindications",
+      "text": "Digoxin is contraindicated in patients with a known hypersensitivity to digoxin or other forms of digitalis.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "digoxin",
+      "field": "contraindications",
+      "text": "Digitalis glycosides, such as digoxin, are contraindicated in ventricular fibrillation.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "digoxin",
+      "field": "contraindications",
+      "text": "• Known hypersensitivity to digoxin or other forms of digitalis.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "ciprofloxacin",
+      "field": "contraindications",
+      "text": "CONTRAINDICATIONS A history of hypersensitivity to ciprofloxacin or any other component of the medication is a contraindication to its use.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "ciprofloxacin",
+      "field": "contraindications",
+      "text": "A history of hypersensitivity to other quinolones may also contraindicate the use of ciprofloxacin.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "ciprofloxacin",
+      "field": "contraindications",
+      "text": "CONTRAINDICATIONS: A history of hypersensitivity to ciprofloxacin or any other component of the medication is a contraindication to its use.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "ciprofloxacin",
+      "field": "boxed_warning",
+      "text": "Fluoroquinolones, including ciprofloxacin, may exacerbate muscle weakness in patients with myasthenia gravis.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "ciprofloxacin",
+      "field": "boxed_warning",
+      "text": "Avoid ciprofloxacin in patients with known history of myasthenia gravis [see Warnings and Precautions (5.5) ] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "ciprofloxacin",
+      "field": "boxed_warning",
+      "text": "Avoid ciprofloxacin in patients with known history of myasthenia gravis.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "ciprofloxacin",
+      "field": "contraindications",
+      "text": "4.2 Tizanidine Concomitant administration with tizanidine is contraindicated [see Drug Interactions (7) ].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "boxed_warning",
+      "text": "WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behavior in children, adolescents, and young adults in short-term studies.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "boxed_warning",
+      "text": "These studies did not show an increase in the risk of suicidal thoughts and behavior with antidepressant use in patients over age 24; there was a reduction in risk with antidepressant use in patients aged 65 and older [see Warnings and Precautions (5.1) ] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "boxed_warning",
+      "text": "In patients of all ages who are started on antidepressant therapy, monitor closely for worsening and for emergence of suicidal thoughts and behaviors.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "boxed_warning",
+      "text": "Advise families and caregivers of the need for close observation and communication with the prescriber [see Warnings and Precautions (5.1) ] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "boxed_warning",
+      "text": "Fluoxetine is not approved for use in children less than 7 years of age [see Warnings and Precautions (5.1) and Use in Specific Populations (8.4) ] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "boxed_warning",
+      "text": "When using fluoxetine and olanzapine in combination, also refer to Boxed Warning section of the package insert for Symbyax.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "boxed_warning",
+      "text": "WARNING: SUICIDAL THOUGHTS AND BEHAVIORS See full prescribing information for complete boxed warning.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "boxed_warning",
+      "text": "Increased risk of suicidal thinking and behavior in children, adolescents, and young adults taking antidepressants ( 5.1 ).",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "boxed_warning",
+      "text": "Monitor for worsening and emergence of suicidal thoughts and behaviors ( 5.1 ).",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "boxed_warning",
+      "text": "If you take fluoxetine capsules, you should not take any other medicines that contain fluoxetine hydrochloride including : Symbyax Sarafem Prozac Weekly",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS When using fluoxetine capsules and olanzapine in combination, also refer to the Contraindications section of the package insert for Symbyax.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "contraindications",
+      "text": "Serotonin Syndrome and MAOIs: Do not use MAOIs intended to treat psychiatric disorders with fluoxetine or within 5 weeks of stopping treatment with fluoxetine.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "contraindications",
+      "text": "Do not use fluoxetine within 14 days of stopping an MAOI intended to treat psychiatric disorders.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "contraindications",
+      "text": "In addition, do not start fluoxetine in a patient who is being treated with linezolid or intravenous methylene blue ( 4.1 ) Pimozide: Do not use.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "contraindications",
+      "text": "Risk of QT prolongation and drug interaction ( 4.2 , 5.11 , 7.7 , 7.8 ) Thioridazine: Do not use.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "contraindications",
+      "text": "Risk of QT interval prolongation and elevated thioridazine plasma levels.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "contraindications",
+      "text": "Do not use thioridazine within 5 weeks of discontinuing fluoxetine.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "contraindications",
+      "text": "The use of fluoxetine within 14 days of stopping an MAOI intended to treat psychiatric disorders is also contraindicated [see Dosage and Administration (2.9) and Warnings and Precautions (5.2) ].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "contraindications",
+      "text": "Starting fluoxetine in a patient who is being treated with MAOIs such as linezolid or intravenous methylene blue is also contraindicated because of an increased risk of serotonin syndrome [see Dosage and Administration (2.10) and Warnings and Precautions (5.2) ].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "contraindications",
+      "text": "Fluoxetine can increase the levels of pimozide and thioridazine through inhibition of CYP2D6.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "contraindications",
+      "text": "Fluoxetine can also prolong the QT interval.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "boxed_warning",
+      "text": "These studies did not show an increase in the risk of suicidal thoughts and behavior with antidepressant use in patients over age 24; there was a reduction in risk with antidepressant use in patients aged 65 and older [see WARNINGS AND PRECAUTIONS (5.1)] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "boxed_warning",
+      "text": "Advise families and caregivers of the need for close observation and communication with the prescriber [see WARNINGS AND PRECAUTIONS (5.1)] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "boxed_warning",
+      "text": "Fluoxetine is not approved for use in children less than 7 years of age [see WARNINGS AND PRECAUTIONS (5.1) and USE IN SPECIFIC POPULATIONS (8.4)] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "contraindications",
+      "text": "When using fluoxetine capsules and olanzapine in combination, also refer to the Contraindications section of the package insert for Symbyax.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "contraindications",
+      "text": "4.1 Monoamine Oxidase Inhibitors (MAOIs) The use of MAOIs intended to treat psychiatric disorders with fluoxetine or within 5 weeks of stopping treatment with fluoxetine is contraindicated because of an increased risk of serotonin syndrome.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "contraindications",
+      "text": "The use of fluoxetine within 14 days of stopping an MAOI intended to treat psychiatric disorders is also contraindicated [see DOSAGE AND ADMINISTRATION (2.9) and WARNINGS AND PRECAUTIONS (5.2)].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "fluoxetine",
+      "field": "contraindications",
+      "text": "Starting fluoxetine in a patient who is being treated with MAOIs such as linezolid or intravenous methylene blue is also contraindicated because of an increased risk of serotonin syndrome [see DOSAGE AND ADMINISTRATION (2.10) and WARNINGS AND PRECAUTIONS (5.2)].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Life-Threatening Respiratory Depression Serious, life-threatening, or fatal respiratory depression may occur with use of tramadol hydrochloride extended-release tablets , especially during initiation or following a dosage increase.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "To reduce the risk of respiratory depression, proper dosing and titration of tramadol hydrochloride extended-release tablets are essential [see Warnings and Precautions (5.2)].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Instruct patients to swallow tramadol hydrochloride extended-release tablets whole to avoid exposure to a potentially fatal dose of tramadol [see Warnings and Precautions (5.2)].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Accidental Ingestion Accidental ingestion of even one dose of tramadol hydrochloride extended-release tablets , especially by children, can result in a fatal overdose of tramadol [see Warnings and Precautions (5.2)] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Reserve concomitant prescribing of tramadol hydrochloride extended-release tablets and benzodiazepines or other CNS depressants for use in patients for whom alternative treatment options are inadequate [see Warnings and Precautions (5.3), Drug Interactions (7)] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Ensure that management by neonatology experts will be available at delivery [see Warnings and Precautions (5.4)] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Ultra-Rapid Metabolism Of Tramadol And Other Risk Factors For Life-Threatening Respiratory Depression In Children Life-threatening respiratory depression and death have occurred in children who received tramadol.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Some of the reported cases followed tonsillectomy and/or adenoidectomy, and in at least one case, the child had evidence of being an ultra-rapid metabolizer of tramadol due to a CYP2D6 polymorphism [ see Warnings and Precautions (5.6) ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Tramadol hydrochloride extended-release tablets are contraindicated in children younger than 12 years of age and in children younger than 18 years of age following tonsillectomy and/or adenoidectomy [ see Contraindications (4) ] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Avoid the use of tramadol hydrochloride extended-release tablets in adolescents 12 to 18 years of age who have other risk factors that may increase their sensitivity to the respiratory depressant effects of tramadol.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "[see Warnings and Precautions (5.6)] Interactions with Drugs Affecting Cytochrome P450 Isoenzymes The effects of concomitant use or discontinuation of cytochrome P450 3A4 inducers, 3A4 inhibitors, or 2D6 inhibitors with tramadol are complex.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "WARNING: SERIOUS AND LIFE-THREATENING RISKS FROM USE OF TRAMADOL HYDROCHLORIDE EXTENDED-RELEASE TABLETS See full prescribing information for complete boxed warning .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Tramadol hydrochloride extended-release tablets expose users to risks of addiction, abuse, and misuse, which can lead to overdose and death.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Assess patient’s risk before prescribing and reassess regularly for these behaviors and conditions.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "To reduce the risk of respiratory depression, proper dosing and titration are essential.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Instruct patients to swallow tramadol hydrochloride extended-release tablets whole to avoid exposure to a potentially fatal dose of tramadol.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Tramadol hydrochloride extended-release tablets are contraindicated in children younger than 12 years of age and in children younger than 18 years of age following tonsillectomy and/or adenoidectomy.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Use of cytochrome P450 3A4 inducers, 3A4 inhibitors, or 2D6 inhibitors with tramadol hydrochloride extended-release tablets requires careful consideration of the effects on the parent drug, tramadol, and the active metabolite, M1 (5.7, 7)",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "contraindications",
+      "text": "Children younger than 12 years of age (4) Postoperative management in children younger than 18 years of age following tonsillectomy and/or adenoidectomy.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "LIFE-THREATENING RESPIRATORY DEPRESSION Serious, life-threatening, or fatal respiratory depression may occur with use of tramadol hydrochloride tablets, especially during initiation or following a dosage increase.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "To reduce the risk of respiratory depression, proper dosing and titration of tramadol hydrochloride tablets are essential [see Warnings and Precautions ( 5.2 )] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "ACCIDENTAL INGESTION Accidental ingestion of even one dose of tramadol hydrochloride tablets, especially by children, can result in a fatal overdose of tramadol [see Warnings and Precautions ( 5.2 )] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "RISKS FROM CONCOMITANT USE WITH BENZODIAZEPINES OR OTHER CNS DEPRESSANTS Concomitant use of opioids with benzodiazepines or other central nervous system (CNS) depressants, including alcohol, may result in profound sedation, respiratory depression, coma, and death.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Reserve concomitant prescribing of tramadol hydrochloride tablets and benzodiazepines or other CNS depressants for use in patients for whom alternative treatment options are inadequate [see Warnings and Precautions ( 5.3 ), Drug Interactions ( 7 )] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "NEONATAL OPIOID WITHDRAWAL SYNDROME (NOWS) Advise pregnant women using opioids for an extended period of time of the risk of Neonatal Opioid Withdrawal Syndrome, which may be life-threatening if not recognized and treated.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Ensure that management by neonatology experts will be available at delivery [see Warnings and Precautions ( 5.4 )] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "ULTRA-RAPID METABOLISM OF TRAMADOL AND OTHER RISK FACTORS FOR LIFE-THREATENING RESPIRATORY DEPRESSION IN CHILDREN Life-threatening respiratory Depression and death have occurred in children who received tramadol.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Some of the reported cases followed tonsillectomy and/or adenoidectomy; in at least once case, the child had evidence of being an ultra-rapid metabolizer of tramadol due to a CYP2D6 polymorphism [see Warnings and Precautions ( 5.6 )] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Tramadol hydrochloride tablets are contraindicated in children younger than 12 years of age and in children younger than 18 years of age following tonsillectomy and/or adenoidectomy [see Contraindications ( 4 )] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Avoid the use of tramadol hydrochloride tablets in adolescents 12 to 18 years of age who have other risk factors that may increase their sensitivity to the respiratory depressant effects of tramadol [see Warnings and Precautions ( 5.6 )] .",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "INTERACTIONS WITH DRUGS AFFECTING CYTOCHROME P450 ISOENZYMES The effects of concomitant use or discontinuation of cytochrome P450 3A4 inducers, 3A4 inhibitors, or 2D6 inhibitors with tramadol are complex.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Use of cytochrome P450 3A4 inducers, 3A4 inhibitors, or 2D6 inhibitors with tramadol hydrochloride tablets requires careful consideration of the effects on the parent drug, tramadol, and the active metabolite, M1 [see Warnings and Precautions ( 5.7 ); Drug Interactions ( 7 )] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "WARNING: SERIOUS AND LIFE-THREATENING RISKS FROM USE OF TRAMADOL HYDROCHLORIDE TABLETS See full prescribing information for complete boxed warning.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Tramadol hydrochloride tablets expose users to the risks of addiction, abuse and misuse, which can lead to overdose and death.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Assess each patient's risk prior to prescribing tramadol hydrochloride tablets, and monitor regularly for these behaviors or conditions.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Monitor closely, especially during initiation or following a dose increase.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Some of the reported cases followed tonsillectomy and/or adenoidectomy; in at least one case, the child had evidence of being an ultra-rapid metabolizer of tramadol due to a CYP2D6 polymorphism ( 5.4 ).",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Tramadol hydrochloride tablets are contraindicated in children younger than 12 years of age and in children younger than 18 years of age following tonsillectomy and/or adenoidectomy ( 4 ).",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Avoid the use of tramadol hydrochloride tablets in adolescents 12 to 18 years of age who have other risk factors that may increase their sensitivity to the respiratory depressant effects of tramadol.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Use of cytochrome P450 3A4 inducers, 3A4 inhibitors, or 2D6 inhibitors with tramadol hydrochloride tablets requires careful consideration of the effects on the parent drug, tramadol, and the active metabolite, M1.( 5.6 , 7 )",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Tramadol hydrochloride tablet is contraindicated for: all children younger than 12 years of age [see Warnings and Precautions ( 5.4 )].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "contraindications",
+      "text": "postoperative management in children younger than 18 years of age following tonsillectomy and/or adenoidectomy [see Warnings and Precautions ( 5.4 )] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "contraindications",
+      "text": "Tramadol hydrochloride tablet is also contraindicated in patients with: Significant respiratory depression [see Warnings and Precautions ( 5.3 )].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "contraindications",
+      "text": "Acute or severe bronchial asthma in an unmonitored setting or in the absence of resuscitative equipment [see Warnings and Precautions (5.12) ] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "contraindications",
+      "text": "Known or suspected gastrointestinal obstruction, including paralytic ileus [see Warnings and Precautions ( 5.15 )].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "contraindications",
+      "text": "Hypersensitivity to tramadol, any other component of this product or opioids [see Warnings and Precautions ( 5.16 )].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "contraindications",
+      "text": "Concurrent use of monoamine oxidase inhibitors (MAOIs) or use within the last 14 days [see Drug Interactions (7) ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "contraindications",
+      "text": "Children younger than 12 years of age ( 4 ).",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "contraindications",
+      "text": "Postoperative management in children younger than 18 years of age following tonsillectomy and/or adenoidectomy ( 4 ).",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "contraindications",
+      "text": "Significant respiratory depression ( 4 ).",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "contraindications",
+      "text": "Acute or severe bronchial asthma in an unmonitored setting or in the absence of resuscitative equipment ( 4 ).",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "contraindications",
+      "text": "Known or suspected gastrointestinal obstruction, including paralytic ileus ( 4 ).",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "contraindications",
+      "text": "Hypersensitivity to tramadol, any other component of this product or opioids ( 4 ).",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "contraindications",
+      "text": "Concurrent use of monoamine oxidase inhibitors (MAOIs) or use of MAOIs within the last 14 days ( 4 ).",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Assess each patient's risk prior to prescribing tramadol hydrochloride extended-release tablets, and monitor all patients regularly for the development of these behaviors and conditions [ see Warnings and Precautions (5.1) ].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Life-Threatening Respiratory Depression Serious, life-threatening, or fatal respiratory depression may occur with use of tramadol hydrochloride extended-release tablets.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Monitor for respiratory depression, especially during initiation of tramadol hydrochloride extended-release tablets or following a dose increase.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Instruct patients to swallow tramadol hydrochloride extended-release tablets intact, and not to cut, break, chew, crush, or dissolve the tablets to avoid exposure to a potentially fatal dose of tramadol [ see Warnings and Precautions (5.3) ].",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Accidental Ingestion Accidental ingestion of even one dose of tramadol hydrochloride extended-release tablet, especially by children, can result in a fatal overdose of tramadol [ see Warnings and Precautions (5.3) ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Some of the reported cases followed tonsillectomy and/or adenoidectomy; in at least one case, the child had evidence of being an ultra-rapid metabolizer of tramadol due to a CYP2D6 polymorphism [ see Warnings and Precautions (5.4) ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Tramadol hydrochloride extended-release tablets are contraindicated in children younger than 12 years of age and in children younger than 18 years of age following tonsillectomy and/or adenoidectomy [ see Contraindications (4) ].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "If opioid use is required for a prolonged period in a pregnant woman, advise the patient of the risk of neonatal opioid withdrawal syndrome and ensure that appropriate treatment will be available [ see Warnings and Precautions (5.5) ].",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Interactions with Drugs Affecting Cytochrome P450 Isoenzymes The effects of concomitant use or discontinuation of cytochrome P450 3A4 inducers, 3A4 inhibitors, or 2D6 inhibitors with tramadol are complex.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "• Reserve concomitant prescribing of tramadol hydrochloride extended-release injection and benzodiazepines or other CNS depressants for use in patients for whom alternative treatment options are inadequate.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "• Limit dosages and durations to the minimum required.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "• Follow patients for signs and symptoms of respiratory depression and sedation.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "• Tramadol hydrochloride extended-release tablets expose users to risks of addiction, abuse, and misuse, which can lead to overdose and death.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Instruct patients to swallow tramadol hydrochloride extended-release tablets intact, and not to cut, break, chew, crush, or dissolve the tablets to avoid exposure to a potentially fatal dose of tramadol.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "Tramadol hydrochloride extended-release tablets are contraindicated in children younger than 12 years of age and in children younger than 18 years of age following tonsillectomy and/or adenoidectomy ( 4 ) .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "boxed_warning",
+      "text": "[see Warnings and Precautions ( 5.4 )] • Prolonged use of tramadol hydrochloride extended-release tablets during pregnancy can result in neonatal opioid withdrawal syndrome, which may be life-threatening if not recognized and treated.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "tramadol",
+      "field": "contraindications",
+      "text": "• Children younger than 12 years of age (4) • Postoperative management in children younger than 18 years of age following tonsillectomy and/or adenoidectomy.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "atenolol",
+      "field": "contraindications",
+      "text": "CONTRAINDICATIONS Atenolol tablets are contraindicated in sinus bradycardia, heart block greater than first degree, cardiogenic shock, and overt cardiac failure.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "atenolol",
+      "field": "boxed_warning",
+      "text": "BOXED WARNING Cessation of Therapy with Atenolol Patients with coronary artery disease, who are being treated with atenolol, should be advised against abrupt discontinuation of therapy.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "atenolol",
+      "field": "boxed_warning",
+      "text": "Severe exacerbation of angina and the occurrence of myocardial infarction and ventricular arrhythmias have been reported in angina patients following the abrupt discontinuation of therapy with beta blockers.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "atenolol",
+      "field": "boxed_warning",
+      "text": "The last two complications may occur with or without preceding exacerbation of the angina pectoris.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "atenolol",
+      "field": "boxed_warning",
+      "text": "As with other beta blockers, when discontinuation of atenolol is planned, the patients should be carefully observed and advised to limit physical activity to a minimum.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "atenolol",
+      "field": "boxed_warning",
+      "text": "If the angina worsens or acute coronary insufficiency develops, it is recommended that atenolol be promptly reinstituted, at least temporarily.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "atenolol",
+      "field": "boxed_warning",
+      "text": "Because coronary artery disease is common and may be unrecognized, it may be prudent not to discontinue atenolol therapy abruptly even in patients treated only for hypertension.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "atenolol",
+      "field": "contraindications",
+      "text": "CONTRAINDICATIONS Atenolol is contraindicated in sinus bradycardia, heart block greater than first degree, cardiogenic shock, and overt cardiac failure (see WARNINGS ).",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "atenolol",
+      "field": "contraindications",
+      "text": "Atenolol is contraindicated in those patients with a history of hypersensitivity to the atenolol or any of the drug product's components",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "lisinopril",
+      "field": "boxed_warning",
+      "text": "WARNING: FETAL TOXICITY When pregnancy is detected, discontinue lisinopril and hydrochlorothiazide tablets as soon as possible.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "lisinopril",
+      "field": "boxed_warning",
+      "text": "Drugs that act directly on the renin-angiotensin system can cause injury and death to the developing fetus.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "lisinopril",
+      "field": "contraindications",
+      "text": "Because of the hydrochlorothiazide component, this product is contraindicated in patients with anuria or hypersensitivity to other sulfonamide-derived drugs.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "lisinopril",
+      "field": "contraindications",
+      "text": "Lisinopril and hydrochlorothiazide tablets are contraindicated in combination with a neprilysin inhibitor (e.g., sacubitril).",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "lisinopril",
+      "field": "contraindications",
+      "text": "Do not administer lisinopril and hydrochlorothiazide tablets within 36 hours of switching to or from sacubitril/valsartan, a neprilysin inhibitor (see WARNINGS ).",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "lisinopril",
+      "field": "contraindications",
+      "text": "Do not coadminister aliskiren with lisinopril and hydrochlorothiazide tablets in patients with diabetes.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "lisinopril",
+      "field": "boxed_warning",
+      "text": "WARNING: FETAL TOXICITY See full prescribing information for complete boxed warning.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "lisinopril",
+      "field": "boxed_warning",
+      "text": "When pregnancy is detected, discontinue lisinopril and hydrochlorothiazide as soon as possible.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "lisinopril",
+      "field": "contraindications",
+      "text": "Lisinopril and hydrochlorothiazide is contraindicated in combination with a neprilysin inhibitor (e.g., sacubitril).",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "lisinopril",
+      "field": "contraindications",
+      "text": "Do not administer Lisinopril and Hydrochlorothiazide tablets USP within 36 hours of switching to or from sacubitril/valsartan, a neprilysin inhibitor (see WARNINGS ).",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "lisinopril",
+      "field": "contraindications",
+      "text": "Do not co-administer aliskiren with lisinopril and hydrochlorothiazide in patients with diabetes (see PRECAUTIONS, Drug Interactions ).",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "WARNING: LACTIC ACIDOSIS WARNING: LACTIC ACIDOSIS See full prescribing information for complete boxed warning .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "Postmarketing cases of metformin-associated lactic acidosis have resulted in death, hypothermia, hypotension, and resistant bradyarrhythmias.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "Symptoms included malaise, myalgias, respiratory distress, somnolence, and abdominal pain.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "Laboratory abnormalities included elevated blood lactate levels, anion gap acidosis, increased lactate/pyruvate ratio, and metformin plasma levels generally >5 mcg/mL.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "Steps to reduce the risk of and manage metformin-associated lactic acidosis in these high-risk groups are provided in the Full Prescribing Information.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "Prompt hemodialysis is recommended.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "The onset of metformin-associated lactic acidosis is often subtle, accompanied only by nonspecific symptoms such as malaise, myalgias, respiratory distress, somnolence, and abdominal pain.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "If metformin-associated lactic acidosis is suspected, immediately discontinue ZITUVIMET and institute general supportive measures in a hospital setting.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "Prompt hemodialysis is recommended [see Warnings and Precautions ( 5.1 )] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Severe renal impairment: (eGFR below 30 mL/min/1.73 m 2 ) ( 4) Metabolic acidosis, including diabetic ketoacidosis.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "contraindications",
+      "text": "Acute or chronic metabolic acidosis, including diabetic ketoacidosis.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "contraindications",
+      "text": "History of a serious hypersensitivity reaction to sitagliptin, metformin, or any of the excipients in ZITUVIMET.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "contraindications",
+      "text": "Serious hypersensitivity reactions including anaphylaxis or angioedema have been reported.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "contraindications",
+      "text": "[see Warnings and Precautions ( 5.7 ) and Adverse Reactions ( 6.2 )].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "BOXED WARNING WARNING: LACTIC ACIDOSIS Postmarketing cases of metformin-associated lactic acidosis have resulted in death, hypothermia, hypotension, and resistant bradyarrhythmias.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "The onset of metformin­ associated lactic acidosis is often subtle, accompanied only by nonspecific symptoms such as malaise, myalgias, respiratory distress, somnolence, and abdominal pain.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "Risk factors for metformin-associated lactic acidosis include renal impairment, concomitant use of certain drugs (e.g.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "carbonic anhydrase inhibitors such as topiramate), age 65 years old or greater, having a radiological study with contrast, surgery and other procedures, hypoxic states (e.g., acute congestive heart failure), excessive alcohol intake, and hepatic impairment.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "Steps to reduce the risk of and manage metformin-associated lactic acidosis in these high risk groups are provided [see Dosage and Administration (2.3), (2.7 ) , C ontraindications (4) , Warnings and Precautions (5.1) ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "If metformin-associated lactic acidosis is suspected, immediately discontinue metformin hydrochloride tablets and institute general supportive measures in a hospital setting.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "Prompt hemodialysis is recommended [ see Warnings and Precautions (5.1 ) ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "WARNING: LACTIC ACIDOSIS See full prescribing information for complete boxed warning.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "Laboratory abnormalities included elevated blood lactate levels, anion gap acidosis, increased lactate/pyruvate ratio; and metformin plasma levels generally >5 mcg/mL.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "Steps to reduce the risk of and manage metformin­ associated lactic acidosis in these high risk groups are provided in the Full Prescribing Information.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Metformin hydrochloride tablets are contraindicated in patients with: Severe renal impairment (eGFR below 30 mL/min/1.73 m 2 ) [ see Warnings and Precautions (5.1) ].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "contraindications",
+      "text": "Acute or chronic metabolic acidosis, including diabetic ketoacidosis, with or without coma.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "contraindications",
+      "text": "Severe renal impairment (eGFR below 30 mL/min/1.73 m 2 ) ( 4 , 5.1 ) Hypersensitivity to metformin ( 4 ) Acute or chronic metabolic acidosis, including diabetic ketoacidosis, with or without coma.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "WARNING: LACTIC ACIDOSIS Postmarketing cases of metformin-associated lactic acidosis have resulted in death, hypothermia, hypotension, and resistant bradyarrhythmias.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "The onset of metformin- associated lactic acidosis is often subtle, accompanied only by nonspecific symptoms such as malaise, myalgias, respiratory distress, somnolence, and abdominal pain.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "Steps to reduce the risk of and manage metformin-associated lactic acidosis in these high risk groups are provided [ see Dosage and Administration ( 2.2 ), Contraindications ( 4 ), Warnings and Precautions ( 5.1 ) ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "If metformin-associated lactic acidosis is suspected, immediately discontinue metformin hydrochloride extended-release tablets and institute general supportive measures in a hospital setting.",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "Prompt hemodialysis is recommended [ see Warnings and Precautions ( 5.1 ) ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "Laboratory abnormalities included elevated blood lactate levels, anion gap acidosis, increased lactate/pyruvate ratio; and metformin plasma levels generally > 5 mcg/mL.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "boxed_warning",
+      "text": "Steps to reduce the risk of and manage metformin- associated lactic acidosis in these high risk groups are provided in the Full Prescribing Information.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "metformin",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Metformin hydrochloride extended-release tablets are contraindicated in patients with: Severe renal impairment (eGFR below 30 mL/min/1.73 m 2 ) [ see Warnings and Precautions ( 5.1 ) ].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "ibuprofen",
+      "field": "boxed_warning",
+      "text": "Cardiovascular Thrombotic Events Nonsteroidal anti-inflammatory drugs (NSAIDs) cause an increased risk of serious cardiovascular thrombotic events, including myocardial infarction and stroke, which can be fatal.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "ibuprofen",
+      "field": "boxed_warning",
+      "text": "This risk may occur early in treatment and may increase with duration of use [see Warnings and Precautions ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "ibuprofen",
+      "field": "boxed_warning",
+      "text": "Ibuprofen tablets are contraindicated in the setting of coronary artery bypass graft (CABG) surgery [see Contraindications and Warnings ].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "ibuprofen",
+      "field": "boxed_warning",
+      "text": "Gastrointestinal Risk NSAIDs cause an increased risk of serious gastrointestinal adverse events including bleeding, ulceration, and perforation of the stomach or intestines, which can be fatal.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "ibuprofen",
+      "field": "boxed_warning",
+      "text": "These events can occur at any time during use and without warning symptoms.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "ibuprofen",
+      "field": "boxed_warning",
+      "text": "Elderly patients are at greater risk for serious gastrointestinal events (see WARNINGS ).",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "ibuprofen",
+      "field": "contraindications",
+      "text": "CONTRAINDICATIONS Ibuprofen tablets are contraindicated in patients with known hypersensitivity to Ibuprofen.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "ibuprofen",
+      "field": "contraindications",
+      "text": "Ibuprofen tablets should not be given to patients who have experienced asthma, urticaria, or allergic-type reactions after taking aspirin or other NSAIDs.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "ibuprofen",
+      "field": "contraindications",
+      "text": "Severe, rarely fatal, anaphylactic-like reactions to NSAIDs have been reported in such patients (see WARNINGS , Anaphylactoid Reactions , and PRECAUTIONS , Preexisting Asthma ).",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "ibuprofen",
+      "field": "contraindications",
+      "text": "In the setting of coronary artery bypass graft (CABG) surgery [see Warnings ]",
+      "form": "CONDITIONAL"
+    },
+    {
+      "source": "openFDA",
+      "drug": "rosuvastatin",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Rosuvastatin tablets is contraindicated in the following conditions: Acute liver failure or decompensated cirrhosis [see Warnings and Precautions ( 5.3 )] .",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "rosuvastatin",
+      "field": "contraindications",
+      "text": "Hypersensitivity to rosuvastatin or any excipients in rosuvastatin tablets.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "rosuvastatin",
+      "field": "contraindications",
+      "text": "Hypersensitivity reactions including rash, pruritus, urticaria, and angioedema have been reported with rosuvastatin [see Adverse Reactions ( 6.1 )] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "rosuvastatin",
+      "field": "contraindications",
+      "text": "Acute liver failure or decompensated cirrhosis.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "rosuvastatin",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Rosuvastatin tablets are contraindicated in the following conditions: Acute liver failure or decompensated cirrhosis [see Warnings and Precautions (5.3) ].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "rosuvastatin",
+      "field": "contraindications",
+      "text": "Hypersensitivity reactions including rash, pruritus, urticaria, and angioedema have been reported with rosuvastatin tablets [see Adverse Reactions (6.1) ] .",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "rosuvastatin",
+      "field": "contraindications",
+      "text": "4 CONTRAINDICATIONS Rosuvastatin tablets is contraindicated in the following conditions: • Patients with a known hypersensitivity to any component of this product.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "rosuvastatin",
+      "field": "contraindications",
+      "text": "Hypersensitivity reactions including rash, pruritus,urticaria, and angioedema have been reported with rosuvastatin tablets [ see Adverse Reactions (6.1) ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "rosuvastatin",
+      "field": "contraindications",
+      "text": "• Patients with active liver disease, which may include unexplained persistent elevations of hepatic transaminase levels [ see Warnings and Precautions ( 5.3 ) ].",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "rosuvastatin",
+      "field": "contraindications",
+      "text": "• Pregnancy [see Use in Specific Populations (8.1, 8.3 )] • Lactation.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "rosuvastatin",
+      "field": "contraindications",
+      "text": "Limited data indicate that rosuvastatin tablets is present in human milk.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "rosuvastatin",
+      "field": "contraindications",
+      "text": "Because statins have the potential for serious adverse reactions in nursing infants, women who require rosuvastatin tablets treatment should not breastfeed their infants [see Use in Specific Populations (8.2) ].",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "openFDA",
+      "drug": "rosuvastatin",
+      "field": "contraindications",
+      "text": "• Known hypersensitivity to product components ( 4 ) • Active liver disease, which may include unexplained persistent elevations in hepatic transaminase levels ( 4 ) • Pregnancy ( 4 , 8.1 , 8.3) • Lactation ( 4 , 8.2)",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "Confidential Information provided by Disclosing Party must be expressly marked or designated in writing by the Disclosing Party in a manner to indicate its confidential, proprietary or otherwise non-public nature.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "Tangible materials that disclose or embody Confidential Information shall be marked, to the extent practicable, by Discloser as \"Confidential,\" \"Proprietary\" or the substantial equivalent thereof.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "Failure to mark any of the Confidential Information as confidential or proprietary shall not affect its status as Confidential Information.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "a. What is included, \"Confidential information\" is non-public information, know-how and trade secrets in any form that:  Are designated as \"confidential\"; or  A reasonable person knows or reasonably should understand to be confidential.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "“confidential information” means any information disclosed by one party to the other party in connection with the purpose, which is of a confidential nature irrespective of whether it is marked as such.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "For convenience, the Disclosing Party may, but is not required to, mark written Confidential Information with the legend \"Confidential\" or an equivalent designation.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "For purposes of this agreement, CI shall mean any confidential, proprietary or trade secret information that is owned or controlled, or is specifically marked or identified as “Confidential”, by VELCO prior to disclosure to Recipient.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "The term \"Evaluation Materials\" includes information furnished to us orally or in writing (whatever the form or storage medium) or gathered by inspection, and regardless of whether such information is specifically identified as \"confidential\".",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "Confidential Information may be disclosed in oral/verbal or tangible form.  Discloser shall mark all Confidential Information disclosed in tangible form with a restrictive legend.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "1. \"Confidential Information\" shall mean all non-public proprietary information provided by the Furnishing Party to the Receiving Party, whether or not marked or otherwise specifically designated as confidential.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "The term “Evaluation Materials” includes information furnished to you orally or in writing (whatever the form or storage medium) or gathered by inspection, and regardless of whether such information is specifically identified as “confidential”.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "The parties will entrust confidential information solely to those employees, consultants and third party companies which are concerned with the processing of the order and which are legally or contractually obligated to secrecy.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "The Confidential Information remains at all times the property of the Discloser, and other than as provided in this agreement, no rights in respect of the Confidential Information are granted or conveyed to the Recipient.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "Recipient shall:  (d) not reproduce Confidential Information in any form except as required to accomplish the Purpose;",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "GSEnergy agrees that it will safeguard such Information maintaining it confidential and not using it except for the purposes of such review and analysis.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "The Disclosee will procure that prior to the disclosure to any other person (including any professional advisor) of any Confidential Information, such other person is made aware of the provisions of this Agreement and the fact that the Disclosee will be liable.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "Each Party shall be responsible for any breach of this Agreement by such Party, its employees, agents, officials, representatives or consultants acting within the scope of their engagement or employment.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "VENDOR, its employees, agents, contractors, and subcontractors shall use the Confidential Information solely in connection with performance by VENDOR of the services provided to UNIVERSITY and for no other purpose.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "(iii) either Party will be free to use for any purpose the residuals resulting from access to or work with Confidential Information disclosed hereunder.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "2.2 Confidential Information shall not include: iv) information developed or created by one Party independently of the other, without any part thereof having been developed or created with assistance or information received from the other Party; and",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "Furthermore, nothing contained hereunder shall be construed as creating, conveying, transferring, granting or conferring by one party on the other party any rights, license or authority in or to the information provided.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "The Parties undertake: v) to disclose the Confidential Information only to those of its directors, employees and consultants who need the Confidential Information to conduct tasks in relation to the purpose set out in Section 1;",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "The Recipient’s obligations under Section 2 hereof shall survive the return of such tangible embodiments of Confidential Information until termination of this Agreement.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "5. All confidential information remains the property of the disclosing contract party.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "The definition of Information shall not include information that: (e) is developed by the Receiving Party independently of Information disclosed by the Disclosing Party and without breach of this Agreement.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "(ii) \"Information\" means all oral, written, or other information whatsoever, including information in documents and other recording media and information embodied in any item, which in connection with the Matter, is",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "3. All right title and interest in and to the Confidential Information shall remain with Disclosing Party or its licensors.  Nothing in this Agreement is intended to grant any rights to Recipient under any patents, copyrights, trademarks, or trade secrets of Disclosing Party.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "Confidential Information shall only be disclosed to the Receiving Party’s employees and, even then, only to the extent that such employees have a specific need to know of the Confidential information, for the evaluation of the proposed transaction.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "3. The Recipient hereby recognizes and acknowledges the competitive value and confidential nature of the Confidential Information and the damage that would result to the Company, if any of the Confidential Information is disclosed to any third party.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "3.1. In consideration of the Disclosing Party disclosing Confidential Information to the Receiving Party, the Receiving Party undertakes that it shall: b) not use or exploit the Confidential Information in any way except for the Purpose;",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "Recipient shall use the Confidential Information exclusively for HySafe purposes, especially to advice the Governing Board of HySafe.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "Except as expressly authorized by prior written consent of the Disclosing Party, the Receiving Party shall: (e) use all Confidential Information received by it for the purposes described in subsection  (a) of this Section 2 and for no other purpose whatsoever.",
+      "form": "IMPERATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "5.5 Confidential Information will not include information which: (iv) is information which the receiving party can document was independently developed by the receiving party;",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "The Seller/s and/or the Business/es shall retain ownership of all their Confidential Information and/or Confidential Materials, which shall be deemed to be lent to the Buyer for the Purpose only.",
+      "form": "DECLARATIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "2.5 Neither party shall be required to keep confidential any information which is, or becomes, publicly available, is independently developed by either party outside the scope of this agreement, or is rightfully obtained from third parties.",
+      "form": "PASSIVE"
+    },
+    {
+      "source": "LegalBench",
+      "subset": "contract_nli_explicit_identification",
+      "text": "1. You and your Representatives will  (i) use the Evaluation Material solely for the purpose of evaluating a possible Transaction with the Company involving you and",
+      "form": "DECLARATIVE"
+    }
+  ]
+}

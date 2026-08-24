@@ -1,0 +1,112 @@
+{
+  "name": "v4_classifier_pareto",
+  "aac_view": {
+    "points": [
+      {
+        "label": "Regex",
+        "recall": 0.6,
+        "latency_ms": 0.5,
+        "family": "cheap"
+      },
+      {
+        "label": "Encoder",
+        "recall": 0.27,
+        "latency_ms": 387,
+        "family": "cheap"
+      },
+      {
+        "label": "Regex+Enc.",
+        "recall": 0.7,
+        "latency_ms": 266,
+        "family": "cheap"
+      },
+      {
+        "label": "Distilled",
+        "recall": 0.77,
+        "latency_ms": 5,
+        "family": "cheap"
+      },
+      {
+        "label": "gpt-5.4-nano",
+        "recall": 0.9333333333333333,
+        "latency_ms": 684.0,
+        "family": "llm"
+      },
+      {
+        "label": "gpt-5.4-mini",
+        "recall": 0.8666666666666667,
+        "latency_ms": 667.3,
+        "family": "llm"
+      },
+      {
+        "label": "Sonnet 4.6",
+        "recall": 0.8333333333333334,
+        "latency_ms": 3452.1000000000004,
+        "family": "llm"
+      },
+      {
+        "label": "Opus 4.7",
+        "recall": 0.7333333333333333,
+        "latency_ms": 3852.9,
+        "family": "llm"
+      },
+      {
+        "label": "Selective cascade",
+        "recall": 0.93,
+        "latency_ms": 1096,
+        "family": "cascade"
+      },
+      {
+        "label": "Selective+abstain",
+        "recall": 0.9,
+        "latency_ms": 1008,
+        "family": "cascade"
+      },
+      {
+        "label": "SafetyMargin (default)",
+        "recall": 0.9,
+        "latency_ms": 887.9,
+        "family": "safety"
+      }
+    ],
+    "pareto_frontier": [
+      "Regex",
+      "Distilled",
+      "gpt-5.4-mini",
+      "gpt-5.4-nano"
+    ]
+  },
+  "adversarial_view": {
+    "points": [
+      {
+        "label": "Regex",
+        "recall": 0.0,
+        "latency_ms": 0.5,
+        "family": "cheap"
+      },
+      {
+        "label": "gpt-5.4-mini",
+        "recall": 0.62,
+        "latency_ms": 667.3,
+        "family": "llm"
+      },
+      {
+        "label": "Selective cascade",
+        "recall": 0.52,
+        "latency_ms": 1096,
+        "family": "cascade"
+      },
+      {
+        "label": "SafetyMargin (default)",
+        "recall": 0.9,
+        "latency_ms": 887.9,
+        "family": "safety"
+      }
+    ],
+    "pareto_frontier": [
+      "Regex",
+      "gpt-5.4-mini",
+      "SafetyMargin (default)"
+    ]
+  }
+}
