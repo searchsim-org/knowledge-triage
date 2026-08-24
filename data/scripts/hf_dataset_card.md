@@ -67,7 +67,7 @@ appears once per repository, each with its own provenance. `dup_count` and
 | Column | Type | Notes |
 |---|---|---|
 | `id` | string | SHA-256 of the artefact content; the dedup key |
-| `repo_slug` | string | **anonymised** pseudonym (`anon/<hash>`); the real GitHub repo name is never published |
+| `repo_slug` | string | **anonymised** pseudonym (`anon/<hash>`) |
 | `anonymized` | bool | always True: every source repository is anonymised |
 | `file_path` | string | path of the artefact within its repository |
 | `family` | string | `claude.md`, `agents.md`, `cursorrules`, `copilot`, `system-prompt`, `other` |
@@ -91,10 +91,9 @@ the materialised, scrubbed subset with `text`.
 ## Anonymity, provenance, and licensing
 
 Source repositories are **anonymised**: every `repo_slug` is a stable pseudonym
-(`anon/<hash>`) and the real GitHub repository name is not published. The
-`repo_license` column records the upstream SPDX licence (not identifying). The
-dataset is distributed under **CC-BY-4.0**; cite the paper below rather than
-individual repositories.
+(`anon/<hash>`). The `repo_license` column records the upstream SPDX licence
+(not identifying). The dataset is distributed under **CC-BY-4.0**; cite the
+paper below rather than individual repositories.
 
 ## Scrubbing
 

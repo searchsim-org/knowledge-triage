@@ -16,9 +16,9 @@ Two outputs (default ``data/hf_release/``):
 Policy (set by the release owner):
   * Scope        : config families only (md / mdc / cursorrules by default);
                    junk paths (npm-cache, node_modules, .git, ...) are dropped.
-  * Anonymity    : EVERY repo_slug is anonymised to a stable pseudonym; the GitHub
-                   repo name is never published, regardless of licence. The only
-                   link back is a private anon_map written outside the upload dir.
+  * Anonymity    : EVERY repo_slug is anonymised to a stable pseudonym, regardless
+                   of licence. The only link back is a private anon_map written
+                   outside the upload dir.
   * Duplicates   : kept at occurrence level. Each row carries ``dup_count``
                    (occurrences sharing its content hash) and ``is_duplicate``
                    (False on the first occurrence, True on the rest).
@@ -114,13 +114,13 @@ def is_opted_out(slug: str, path: str, opt_outs) -> bool:
 
 
 def anon_slug(slug: str) -> str:
-    """Stable, non-identifying pseudonym for a repository (hides the GitHub name)."""
+    """Stable, non-identifying pseudonym for a repository."""
     return "anon/" + hashlib.sha256(slug.encode()).hexdigest()[:16]
 
 
 def manifest_row(rec: dict, *, dup_count: int, is_duplicate: bool, repo_license) -> dict:
-    """Metadata row (no text). Every ``repo_slug`` is anonymised: the GitHub repo name
-    is never published. ``repo_license`` (SPDX) is kept because it is not identifying."""
+    """Metadata row (no text). Every ``repo_slug`` is anonymised to a pseudonym.
+    ``repo_license`` (SPDX) is kept because it is not identifying."""
     stats = rec.get("content_stats") or {}
     return {
         "id": rec["artifact_id"],
@@ -241,7 +241,7 @@ def run_build(args):
     if CARD_TEMPLATE.exists():
         (args.out / "README.md").write_text(CARD_TEMPLATE.read_text())
     # The reverse map is the ONLY link from anon_slug back to the real repo. It is
-    # written OUTSIDE the upload dir so it is never published; maintainers keep it to
+    # written OUTSIDE the upload dir so it is not uploaded; maintainers keep it to
     # honour future opt-outs. Never add it to the Hugging Face dataset.
     args.anon_map.parent.mkdir(parents=True, exist_ok=True)
     args.anon_map.write_text(json.dumps(anon_map))
