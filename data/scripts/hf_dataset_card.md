@@ -51,11 +51,11 @@ Long-Running AI Agent Memory*.
 | Config | Contents | Use |
 |---|---|---|
 | `corpus` (default) | one row per artefact, with redacted `text` | training / analysis |
-| `manifest` | same rows without `text` (hash + metadata) | reconstruction from live GitHub, opt-out bookkeeping |
+| `manifest` | same rows without `text` (hash + metadata) | full index, dedup and opt-out bookkeeping |
 
 ```python
 from datasets import load_dataset
-ds = load_dataset("searchsim-org/AgentArtifactCorpus", "corpus", split="train")
+ds = load_dataset("searchsim/AgentArtifactCorpus", "corpus", split="train")
 ```
 
 ## Schema
@@ -66,8 +66,9 @@ appears once per repository, each with its own provenance. `dup_count` and
 
 | Column | Type | Notes |
 |---|---|---|
-| `id` | string | SHA-256 of the artefact content; the reconstruction / opt-out / dedup key |
-| `repo_slug` | string | `owner/repo` of the source repository (attribution) |
+| `id` | string | SHA-256 of the artefact content; the dedup key |
+| `repo_slug` | string | **anonymised** pseudonym (`anon/<hash>`); the real GitHub repo name is never published |
+| `anonymized` | bool | always True: every source repository is anonymised |
 | `file_path` | string | path of the artefact within its repository |
 | `family` | string | `claude.md`, `agents.md`, `cursorrules`, `copilot`, `system-prompt`, `other` |
 | `platform` | string | crawler platform: `claude`, `cursor`, `copilot`, `windsurf`, `continue`, `aider`, `universal` |
@@ -87,27 +88,28 @@ The `manifest` config carries every in-scope artefact (metadata only, no `text`)
 including artefacts whose body is not materialised. The `corpus` config carries
 the materialised, scrubbed subset with `text`.
 
-## Provenance, licensing, and attribution
+## Anonymity, provenance, and licensing
 
-The dataset is distributed under **CC-BY-4.0**; individual files retain their
-upstream repository licences (MIT, Apache-2.0, BSD, MPL-2.0, ISC, CC0,
-Unlicense, 0BSD). Attribution to the source repository is required for any
-republication: use `repo_slug`.
+Source repositories are **anonymised**: every `repo_slug` is a stable pseudonym
+(`anon/<hash>`) and the real GitHub repository name is not published. The
+`repo_license` column records the upstream SPDX licence (not identifying). The
+dataset is distributed under **CC-BY-4.0**; cite the paper below rather than
+individual repositories.
 
 ## Scrubbing
 
-Every artefact passes three filters before inclusion (see the code repository's
-`data/scripts/make_sample.py` and `build_full.py`):
+Every artefact passes these filters (see the code repository's `build_full.py`):
 
-1. **Licence gate** — the repository licence must be permissive.
-2. **Secret scan** — `gitleaks` / `trufflehog` / bearer-token shapes; any hit drops the file.
-3. **PII redaction** — emails, GitHub @handles, internal hostnames, IPs, user paths, and attribution front-matter lines are replaced with `<REDACTED_*>` placeholders.
+1. **Secret scan** — `gitleaks` / `trufflehog` / bearer-token shapes; any hit drops the file.
+2. **PII redaction** — emails, GitHub @handles, internal hostnames, IPs, user paths, and attribution front-matter lines are replaced with `<REDACTED_*>` placeholders.
+3. **Anonymisation** — the `repo_slug` is replaced with a pseudonym.
 
 ## Opt-out
 
 To have your repository removed, open a data-removal request on the code
-repository. Removals are matched by `repo_slug` against the manifest and the
-corpus, and a new gated revision (and Zenodo version) is published.
+repository. Because slugs are anonymised, maintainers resolve the request
+through a private map held off-Hub, then publish a new gated revision (and
+Zenodo version) with the matching rows removed.
 
 ## Citation
 

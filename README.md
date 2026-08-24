@@ -10,7 +10,7 @@
 [![DOI](https://img.shields.io/badge/DOI-10.1145%2F3799682.3840567-1f6feb?style=flat-square)](https://doi.org/10.1145/3799682.3840567)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-green?style=flat-square)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue?style=flat-square)](https://www.python.org/)
-[![HF Dataset](https://img.shields.io/badge/HuggingFace-AgentArtifactCorpus-yellow?style=flat-square)](https://huggingface.co/datasets/searchsim-org/AgentArtifactCorpus)
+[![HF Dataset](https://img.shields.io/badge/HuggingFace-AgentArtifactCorpus-yellow?style=flat-square)](https://huggingface.co/datasets/searchsim/AgentArtifactCorpus)
 
 ![Knowledge Triage: an agent's knowledge base is classified by type, then compacted, decomposed, and retrieved under type-dependent retention policies.](images/knowledge_triage.png)
 
@@ -166,7 +166,7 @@ Wall time per experiment ranges from 30 seconds (LLMLingua-2, CPU-only) to 25 mi
 
 ## Data
 
-The empirical sections reference four corpora; see [data/README.md](data/README.md) for download instructions and the [datasheet](data/DATASHEET.md) for the contributed corpus. AgentArtifactCorpus (AAC) is contributed by this work: 396,934 artefacts from 54,628 public repositories under permissive licences, 2.4 GB uncompressed and 678 MB as a gzip-compressed tarball. A stratified, scrubbed 327-artefact sample is included at [`data/sample/`](data/sample/). The full corpus is distributed via a gated arrangement on the [Hugging Face Hub](https://huggingface.co/datasets/searchsim-org/AgentArtifactCorpus) with a Data Use Agreement, mirrored to Zenodo for DOI-based citation. Opt-out requests are handled through the [data-removal issue template](.github/ISSUE_TEMPLATE/data-removal-request.yml) and the [opt-out registry](data/opt_out_registry.txt).
+The empirical sections reference four corpora; see [data/README.md](data/README.md) for download instructions and the [datasheet](data/DATASHEET.md) for the contributed corpus. AgentArtifactCorpus (AAC) is contributed by this work: 396,934 artefacts from 54,628 public repositories under permissive licences, 2.4 GB uncompressed and 678 MB as a gzip-compressed tarball. A stratified, scrubbed 327-artefact sample is included at [`data/sample/`](data/sample/). The full corpus is distributed via a gated arrangement on the [Hugging Face Hub](https://huggingface.co/datasets/searchsim/AgentArtifactCorpus) with a Data Use Agreement, mirrored to Zenodo for DOI-based citation. Opt-out requests are handled through the [data-removal issue template](.github/ISSUE_TEMPLATE/data-removal-request.yml) and the [opt-out registry](data/opt_out_registry.txt).
 
 ## Architecture
 

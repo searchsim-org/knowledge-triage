@@ -40,3 +40,5 @@ scripts/README_kt_compact.md
 # Hugging Face build artefacts (published to the Hub, not committed here)
 data/hf_release/
 data/repo_licenses.json
+# Private anon_slug -> real repo map: NEVER commit or upload (opt-out key only)
+data/anon_map.json

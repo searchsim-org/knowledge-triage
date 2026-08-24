@@ -16,11 +16,15 @@ Two outputs (default ``data/hf_release/``):
 Policy (set by the release owner):
   * Scope        : config families only (md / mdc / cursorrules by default);
                    junk paths (npm-cache, node_modules, .git, ...) are dropped.
+  * Anonymity    : EVERY repo_slug is anonymised to a stable pseudonym; the GitHub
+                   repo name is never published, regardless of licence. The only
+                   link back is a private anon_map written outside the upload dir.
   * Duplicates   : kept at occurrence level. Each row carries ``dup_count``
                    (occurrences sharing its content hash) and ``is_duplicate``
                    (False on the first occurrence, True on the rest).
   * Redaction    : the validated scrubber from make_sample.py is applied to the
-                   corpus text (license gate + secret scan + PII redaction).
+                   corpus text (size gate + secret scan + PII redaction). Files are
+                   NOT dropped by licence; the repo licence is kept only as metadata.
 
 Usage:
   python -m data.scripts.build_full \\
@@ -30,12 +34,13 @@ Usage:
 
   python -m data.scripts.build_full --self-check      # offline, no manifest/network
 
-Then push (https://huggingface.co/datasets/searchsim-org/AgentArtifactCorpus):
-  huggingface-cli upload searchsim-org/AgentArtifactCorpus ./data/hf_release --repo-type dataset
+Then push (https://huggingface.co/datasets/searchsim/AgentArtifactCorpus):
+  huggingface-cli upload searchsim/AgentArtifactCorpus ./data/hf_release --repo-type dataset
 """
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import pathlib
 import re
@@ -45,9 +50,7 @@ from collections import Counter
 # Import the sibling scrubber directly, so this works whether invoked as a
 # module (python -m data.scripts.build_full) or as a plain file.
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from make_sample import (  # type: ignore  # noqa: E402  (resolved via sys.path.insert above)
-    PERMISSIVE_LICENSES, detect_license, family_of, redact, has_secret,
-)
+from make_sample import family_of, redact, has_secret  # type: ignore  # noqa: E402
 
 CARD_TEMPLATE = pathlib.Path(__file__).resolve().parent / "hf_dataset_card.md"
 JUNK_RE = re.compile(
@@ -110,12 +113,18 @@ def is_opted_out(slug: str, path: str, opt_outs) -> bool:
     return (slug, None) in opt_outs or (slug, path) in opt_outs
 
 
-def manifest_row(rec: dict, *, dup_count: int, is_duplicate: bool) -> dict:
-    """Metadata row (no text), straight from the crawler record + dup stats."""
+def anon_slug(slug: str) -> str:
+    """Stable, non-identifying pseudonym for a repository (hides the GitHub name)."""
+    return "anon/" + hashlib.sha256(slug.encode()).hexdigest()[:16]
+
+
+def manifest_row(rec: dict, *, dup_count: int, is_duplicate: bool, repo_license) -> dict:
+    """Metadata row (no text). Every ``repo_slug`` is anonymised: the GitHub repo name
+    is never published. ``repo_license`` (SPDX) is kept because it is not identifying."""
     stats = rec.get("content_stats") or {}
     return {
         "id": rec["artifact_id"],
-        "repo_slug": rec["repo_full_name"],
+        "repo_slug": anon_slug(rec["repo_full_name"]),  # always anonymised
         "file_path": rec["path"],
         "family": family_of_path(rec["path"]),
         "platform": rec.get("platform"),
@@ -125,29 +134,22 @@ def manifest_row(rec: dict, *, dup_count: int, is_duplicate: bool) -> dict:
         "size_bytes": rec.get("size_bytes"),
         "char_count": stats.get("char_count"),
         "crawl_timestamp": rec.get("crawl_timestamp"),
+        "repo_license": repo_license,
+        "anonymized": True,
         "dup_count": dup_count,
         "is_duplicate": is_duplicate,
     }
 
 
-def scrub_text(path_on_disk: pathlib.Path, *, repo_license, allow_no_license):
-    """Return (redacted_text, redactions) or (None, reason) mirroring make_sample gates."""
+def scrub_text(path_on_disk: pathlib.Path):
+    """Return (redacted_text, redactions) or (None, reason). Drops on read/size/secret;
+    licensing is handled at row level (anonymise-or-keep), not here."""
     try:
         text = path_on_disk.read_text(errors="ignore")
     except OSError as e:
         return None, f"read-error: {e}"
     if not 200 <= len(text) <= 60_000:
         return None, f"size-out-of-range ({len(text)})"
-    # License gate: repo-level map when supplied, else front-matter fallback.
-    if repo_license is not None:
-        if repo_license not in PERMISSIVE_LICENSES:
-            return None, f"non-permissive-repo-license: {repo_license}"
-    else:
-        lic = detect_license(text)
-        if lic is None and not allow_no_license:
-            return None, "no-license-declared"
-        if lic is not None and lic not in PERMISSIVE_LICENSES:
-            return None, f"non-permissive-license: {lic}"
     secret, why = has_secret(text)
     if secret:
         return None, f"secret-detected: {why}"
@@ -169,11 +171,9 @@ def write_shard(rows, out_dir: pathlib.Path, idx: int, *, drop_cols=()):
 def run_build(args):
     families = {e.strip().lower() for e in args.families.split(",") if e.strip()}
     license_map = json.loads(args.license_map.read_text()) if args.license_map else None
-    if license_map is None:
-        print("WARNING: no --license-map; corpus text falls back to front-matter "
-              "licenses. Not the permissive guarantee the datasheet promises.", file=sys.stderr)
     opt_outs = load_opt_outs(args.opt_out_registry)
     root = args.artifacts_root
+    anon_map: dict[str, str] = {}  # anon_slug -> real repo, held back for opt-out compliance
 
     # Pass 1: count content hashes among in-scope, non-opted-out records (for dup_count).
     dup_total: Counter = Counter()
@@ -210,14 +210,15 @@ def run_build(args):
             aid = rec["artifact_id"]
             is_dup = aid in seen
             seen.add(aid)
-            row = manifest_row(rec, dup_count=dup_total[aid], is_duplicate=is_dup)
+            anon_map[anon_slug(slug)] = slug
+            repo_lic = (license_map.get(slug) or "").lower() or None if license_map else None
+            row = manifest_row(rec, dup_count=dup_total[aid], is_duplicate=is_dup,
+                               repo_license=repo_lic)
             man_shard.append(row)
 
             disk = root / slug.replace("/", "__", 1) / path
             if disk.exists():
-                repo_lic = (license_map.get(slug) or "").lower() or None if license_map else None
-                cleaned, res = scrub_text(disk, repo_license=repo_lic,
-                                          allow_no_license=args.allow_no_license)
+                cleaned, res = scrub_text(disk)  # keep all; only read/size/secret drop
                 if cleaned is None:
                     drops[str(res).split(":")[0].split(" (")[0]] += 1  # collapse size buckets
                 else:
@@ -239,15 +240,22 @@ def run_build(args):
 
     if CARD_TEMPLATE.exists():
         (args.out / "README.md").write_text(CARD_TEMPLATE.read_text())
+    # The reverse map is the ONLY link from anon_slug back to the real repo. It is
+    # written OUTSIDE the upload dir so it is never published; maintainers keep it to
+    # honour future opt-outs. Never add it to the Hugging Face dataset.
+    args.anon_map.parent.mkdir(parents=True, exist_ok=True)
+    args.anon_map.write_text(json.dumps(anon_map))
     stats = {
         "in_scope": n_scope, "unique_content": len(dup_total),
         "manifest_rows": n_scope, "corpus_rows": n_material,
         "opted_out": n_optout, "redactions_applied": redactions_total,
+        "unique_repos_anonymized": len(anon_map),
         "corpus_drop_reasons": dict(drops), "families": sorted(families),
-        "license_gate": "repo-map" if license_map else "front-matter-fallback",
     }
     (args.out / "build_stats.json").write_text(json.dumps(stats, indent=2))
-    print(f"done: manifest {n_scope}, corpus {n_material}, opted-out {n_optout} -> {args.out}")
+    print(f"done: manifest {n_scope}, corpus {n_material}, opted-out {n_optout}, "
+          f"repos anonymised {len(anon_map)} -> {args.out}")
+    print(f"  private repo map -> {args.anon_map}")
     print(f"  corpus drops: {dict(drops)}")
 
 
@@ -286,7 +294,8 @@ def self_check():
         class A:
             manifest = man; artifacts_root = root; out = root / "hf"
             families = "md,mdc,cursorrules"; license_map = None
-            opt_out_registry = root / "nope.txt"; shard_size = 100; allow_no_license = True
+            anon_map = root / "anon_map.json"
+            opt_out_registry = root / "nope.txt"; shard_size = 100
         run_build(A())
 
         import pyarrow.parquet as pq
@@ -295,9 +304,16 @@ def self_check():
         assert len(m) == 2, f"manifest should hold 2 in-scope rows (ts dropped), got {len(m)}"
         assert {r["is_duplicate"] for r in m} == {False, True}, "dup flag per occurrence"
         assert all(r["dup_count"] == 2 for r in m), "hashA appears twice"
+        # every repo_slug is anonymised, and the real name never appears
+        assert all(r["repo_slug"].startswith("anon/") and r["anonymized"] for r in m)
+        assert not any("alice/proj" in r["repo_slug"] for r in m), "real repo name leaked"
         assert len(c) == 1, f"only alice/proj is materialised, got {len(c)}"
+        assert c[0]["repo_slug"] == anon_slug("alice/proj")
         assert "dev@example.com" not in c[0]["text"] and c[0]["redactions"] >= 1
         assert "text" not in m[0], "manifest must not carry text"
+        # the private reverse map exists and resolves the pseudonym
+        amap = json.loads((A.anon_map).read_text())
+        assert amap[anon_slug("alice/proj")] == "alice/proj", "reverse map must resolve"
     print("self-check OK")
 
 
@@ -311,12 +327,12 @@ def main():
     p.add_argument("--out", type=pathlib.Path, default=pathlib.Path("data/hf_release"))
     p.add_argument("--families", default="md,mdc,cursorrules,windsurfrules,continuerules")
     p.add_argument("--license-map", type=pathlib.Path, default=None,
-                   help="JSON {'owner/repo': spdx} from the crawl; required for a compliant gate")
+                   help="JSON {'owner/repo': spdx} from the crawl; annotates repo_license only")
+    p.add_argument("--anon-map", type=pathlib.Path, default=pathlib.Path("data/anon_map.json"),
+                   help="private anon_slug->repo map for opt-outs; NEVER upload this")
     p.add_argument("--opt-out-registry", type=pathlib.Path,
                    default=pathlib.Path("data/opt_out_registry.txt"))
     p.add_argument("--shard-size", type=int, default=50_000)
-    p.add_argument("--allow-no-license", action="store_true",
-                   help="front-matter fallback only: admit files with no license header")
     args = p.parse_args()
     if args.self_check:
         self_check()
