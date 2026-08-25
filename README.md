@@ -11,6 +11,7 @@
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-green?style=flat-square)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue?style=flat-square)](https://www.python.org/)
 [![HF Dataset](https://img.shields.io/badge/HuggingFace-AgentArtifactCorpus-yellow?style=flat-square)](https://huggingface.co/datasets/searchsim/AgentArtifactCorpus)
+[![Agent Skill](https://img.shields.io/badge/Agent_Skill-install-8250df?style=flat-square)](https://github.com/searchsim-org/knowledge-triage-skill)
 
 ![Knowledge Triage: an agent's knowledge base is classified by type, then compacted, decomposed, and retrieved under type-dependent retention policies.](images/knowledge_triage.png)
 
@@ -21,7 +22,7 @@ University of Passau, Germany &nbsp;·&nbsp; Published at **CIKM '26**, Rome, It
 
 > **What is this?** Long-running AI agents summarize their context when the token budget overflows, and a safety rule gets collapsed at the same rate as an episodic log even though only the rule needs its exact wording to stay enforceable. Knowledge Triage is a framework and reference implementation that classifies each item of an agent's knowledge base by type and applies three deterministic, type-aware operators (TypeCompact, TypeDecompose, TypeRetrieve) so constraints survive by construction.
 >
-> **Who is it for?** Researchers studying agent memory and context management who want to reproduce the paper's results, and practitioners building long-running agents who need compaction that keeps safety rules intact.
+> **Who is it for?** Researchers studying agent memory and context management who want to reproduce the paper's results, and practitioners building long-running agents who need compaction that keeps safety rules intact. Practitioners who want it running in Claude Code today can install the companion agent skill: [searchsim-org/knowledge-triage-skill](https://github.com/searchsim-org/knowledge-triage-skill).
 
 **Contents:** [Abstract](#abstract) · [Highlights](#highlights) · [Citation](#citation) · [Quick start](#quick-start) · [Library usage](#library-usage) · [Reproducing the paper](#reproducing-the-paper) · [Data](#data) · [Architecture](#architecture) · [License](#license)
 
